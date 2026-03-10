@@ -1,0 +1,92 @@
+{
+	"nav": {
+		"features": "Functies",
+		"howItWorks": "Hoe Het Werkt",
+		"community": "Community",
+		"logIn": "Inloggen",
+		"getStarted": "Aan de Slag"
+	},
+	"hero": {
+		"badge": "Nu in Early Access",
+		"title1": "Meer Spelen,",
+		"title2": "Minder Betalen",
+		"subtitle": "Verbind direct met padelcoaches en spelers — geen clubtussenpersonen, geen verborgen kosten. Gewoon boeken, spelen en verbeteren.",
+		"cta": "Start Gratis",
+		"secondaryCta": "Bekijk Hoe Het Werkt"
+	},
+	"features": {
+		"label": "Functies",
+		"title1": "Sla de Clubkosten Over,",
+		"title2": "Houd het Spel",
+		"subtitle": "Padel Arena verbindt je direct met coaches en spelers, zonder dure clubtoeslagen zodat je meer kunt spelen voor minder.",
+		"cards": [
+			{
+				"title": "Boek Coaches Direct",
+				"description": "Vind gecertificeerde padelcoaches bij jou in de buurt en boek privé- of groepslessen tegen eerlijke prijzen — zonder clubopslag."
+			},
+			{
+				"title": "Verbind met Spelers",
+				"description": "Match direct met spelers op jouw niveau. Bouw je netwerk, organiseer sessies en zoek nooit meer naar een speelpartner."
+			},
+			{
+				"title": "Volg Je Voortgang",
+				"description": "Klim op de ranglijst terwijl je speelt. Volg je winstpercentage, wedstrijdgeschiedenis en vergelijk met andere spelers."
+			},
+			{
+				"title": "Betaalbare Sessies",
+				"description": "Betaal coaches direct via de app met transparante prijzen. Geen verrassingskosten, geen clubcommissies."
+			}
+		]
+	},
+	"howItWorks": {
+		"label": "Hoe Het Werkt",
+		"title1": "Van Aanmelding tot",
+		"title2": "Je Eerste Wedstrijd",
+		"steps": [
+			{
+				"title": "Maak Je Profiel",
+				"description": "Meld je gratis aan met e-mail of Google. Stel je niveau, locatie in en of je speler, coach of beide bent."
+			},
+			{
+				"title": "Vind & Verbind",
+				"description": "Blader door coaches met transparante tarieven of vind spelers op jouw niveau. Boek sessies direct — zonder extra clubkosten."
+			},
+			{
+				"title": "Speel & Verbeter",
+				"description": "Kom opdagen, speel en volg je voortgang. Beoordeel je ervaring en bouw je padelnetwerk wedstrijd na wedstrijd."
+			}
+		]
+	},
+	"showcase": {
+		"label": "Gebouwd voor Spelers & Coaches",
+		"title1": "Je Padelleven,",
+		"title2": "In Je Zak",
+		"description": "Beheer alles vanuit één plek — sessies, coachboekingen, wedstrijdgeschiedenis en betalingen. Geen WhatsApp-groepen of clubrecepties meer.",
+		"checks": [
+			"Directe coachboeking — geen tussenpersonen",
+			"Transparante prijzen zonder verborgen kosten",
+			"Spelers matchen op niveau",
+			"Sessiegeschiedenis & prestatiestatistieken"
+		],
+		"imgAlt": "Padel Arena App"
+	},
+	"cta": {
+		"label": "Word Lid van de Community",
+		"title1": "Klaar om te Spelen",
+		"title2": "Zonder Te Veel te Betalen?",
+		"subtitle": "Sluit je aan bij spelers en coaches die al geld en tijd besparen met Padel Arena. Je volgende wedstrijd is één tik verwijderd.",
+		"button": "Start Gratis",
+		"disclaimer": "Geen creditcard nodig. Altijd gratis voor spelers."
+	},
+	"footer": {
+		"description": "De directe verbinding tussen padelspelers en coaches. Meer spelen, minder betalen — zonder tussenpersonen.",
+		"platform": "Platform",
+		"features": "Functies",
+		"howItWorks": "Hoe Het Werkt",
+		"signUp": "Aanmelden",
+		"legal": "Juridisch",
+		"privacy": "Privacybeleid",
+		"terms": "Servicevoorwaarden",
+		"rights": "Padel Arena. Alle rechten voorbehouden."
+	}
+}

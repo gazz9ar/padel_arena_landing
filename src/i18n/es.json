@@ -1,0 +1,92 @@
+{
+	"nav": {
+		"features": "Funciones",
+		"howItWorks": "Cómo Funciona",
+		"community": "Comunidad",
+		"logIn": "Iniciar Sesión",
+		"getStarted": "Comenzar"
+	},
+	"hero": {
+		"badge": "Acceso Anticipado",
+		"title1": "Jugá Más,",
+		"title2": "Pagá Menos",
+		"subtitle": "Conectá directamente con coaches y jugadores de pádel — sin intermediarios de clubes, sin costos ocultos. Reservá, jugá y mejorá.",
+		"cta": "Empezá Gratis",
+		"secondaryCta": "Ver Cómo Funciona"
+	},
+	"features": {
+		"label": "Funciones",
+		"title1": "Evitá las Cuotas del Club,",
+		"title2": "Quedáte con el Juego",
+		"subtitle": "Padel Arena te conecta directamente con coaches y jugadores, eliminando los recargos de los clubes para que puedas jugar más por menos.",
+		"cards": [
+			{
+				"title": "Reservá Coaches Directo",
+				"description": "Encontrá coaches certificados cerca tuyo y reservá clases privadas o grupales a precios justos — sin recargo del club."
+			},
+			{
+				"title": "Conectá con Jugadores",
+				"description": "Encontrá jugadores de tu nivel al instante. Armá tu red, organizá partidos y nunca más te quedes sin compañero."
+			},
+			{
+				"title": "Seguí Tu Progreso",
+				"description": "Subí en el ranking mientras jugás. Seguí tu porcentaje de victorias, historial de partidos y compará con otros jugadores."
+			},
+			{
+				"title": "Sesiones Accesibles",
+				"description": "Pagale a los coaches directamente por la app con precios transparentes. Sin sorpresas, sin comisiones de club."
+			}
+		]
+	},
+	"howItWorks": {
+		"label": "Cómo Funciona",
+		"title1": "Del Registro a",
+		"title2": "Tu Primer Partido",
+		"steps": [
+			{
+				"title": "Creá Tu Perfil",
+				"description": "Registrate gratis con email o Google. Configurá tu nivel, ubicación y si sos jugador, coach o ambos."
+			},
+			{
+				"title": "Encontrá y Conectá",
+				"description": "Buscá coaches con tarifas transparentes o encontrá jugadores de tu nivel. Reservá sesiones directo — sin cuotas extra."
+			},
+			{
+				"title": "Jugá y Mejorá",
+				"description": "Presentate, jugá y seguí tu progreso. Calificá tu experiencia y construí tu red de pádel partido a partido."
+			}
+		]
+	},
+	"showcase": {
+		"label": "Para Jugadores y Coaches",
+		"title1": "Tu Vida de Pádel,",
+		"title2": "En Tu Bolsillo",
+		"description": "Gestioná todo desde un solo lugar — sesiones, reservas con coaches, historial de partidos y pagos. Chau grupos de WhatsApp y recepciones de clubes.",
+		"checks": [
+			"Reserva directa de coaches — sin intermediarios",
+			"Precios transparentes sin costos ocultos",
+			"Emparejamiento por nivel de juego",
+			"Historial de sesiones y estadísticas"
+		],
+		"imgAlt": "App Padel Arena"
+	},
+	"cta": {
+		"label": "Sumate a la Comunidad",
+		"title1": "¿Listo Para Jugar",
+		"title2": "Sin Pagar de Más?",
+		"subtitle": "Unite a jugadores y coaches que ya ahorran tiempo y plata con Padel Arena. Tu próximo partido está a un toque.",
+		"button": "Empezá Gratis",
+		"disclaimer": "Sin tarjeta de crédito. Gratis para siempre para jugadores."
+	},
+	"footer": {
+		"description": "La conexión directa entre jugadores y coaches de pádel. Jugá más, pagá menos — sin intermediarios.",
+		"platform": "Plataforma",
+		"features": "Funciones",
+		"howItWorks": "Cómo Funciona",
+		"signUp": "Registrarse",
+		"legal": "Legal",
+		"privacy": "Política de Privacidad",
+		"terms": "Términos de Servicio",
+		"rights": "Padel Arena. Todos los derechos reservados."
+	}
+}
