@@ -19,10 +19,10 @@ export const localeLabels: Record<Locale, string> = {
 	nl: 'NL',
 };
 
-export const localeFlagSrcs: Record<Locale, string> = {
-	en: '/assets/flag-gb.svg',
-	es: '/assets/flag-ar.svg',
-	nl: '/assets/flag-nl.svg',
+export const localeNames: Record<Locale, string> = {
+	en: 'EN (English)',
+	es: 'ES (Español)',
+	nl: 'NL (Nederlands)',
 };
 
 type Translations = typeof en;

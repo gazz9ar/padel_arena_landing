@@ -3,6 +3,7 @@
 		"features": "Functies",
 		"howItWorks": "Hoe Het Werkt",
 		"community": "Community",
+		"coaches": "Coaches",
 		"logIn": "Inloggen",
 		"getStarted": "Aan de Slag"
 	},
@@ -77,6 +78,63 @@
 		"subtitle": "Sluit je aan bij spelers en coaches die al geld en tijd besparen met Padel Arena. Je volgende wedstrijd is één tik verwijderd.",
 		"button": "Start Gratis",
 		"disclaimer": "Geen creditcard nodig. Altijd gratis voor spelers."
+	},
+	"coachCTA": {
+		"label": "Voor Coaches",
+		"title1": "Ben Jij een",
+		"title2": "Coach?",
+		"subtitle": "Verander je expertise in inkomen. Bepaal je eigen tarieven, beheer je agenda en word direct betaald — geen clubcommissies, geen achter betalingen aanjagen. Wij regelen de boekingen zodat jij je op het coachen kunt richten.",
+		"button": "Bekijk Hoe Het Werkt",
+		"perks": [
+			"Bepaal je eigen uurtarieven",
+			"Word veilig betaald via Stripe",
+			"Coach volgens je eigen agenda"
+		]
+	},
+	"coaching": {
+		"metaTitle": "Word Coach — Padel Arena",
+		"metaDescription": "Begin met coachen op Padel Arena in een paar simpele stappen. Stel je tarieven en beschikbaarheid in en word direct via de app betaald.",
+		"badge": "Coach met Padel Arena",
+		"title1": "Word Coach in",
+		"title2": "7 Simpele Stappen",
+		"subtitle": "Deel je spel, laat je klantenkring groeien en word direct betaald. Volg deze stap-voor-stap gids — elke stap heeft een korte uitlegvideo met voice-over.",
+		"cta": "Begin met Coachen",
+		"stepsLabel": "Stap voor stap",
+		"stepLabel": "Stap",
+		"videoCaption": "Uitleg met voice-over",
+		"steps": [
+			{
+				"title": "Maak een account aan",
+				"description": "Meld je in seconden aan — gebruik je e-mail en wachtwoord, of log gewoon in met je Google-account."
+			},
+			{
+				"title": "Word coach",
+				"description": "Vul een paar gegevens over jezelf in en kies het abonnement dat het beste bij je past."
+			},
+			{
+				"title": "Stel je betaalaccount in",
+				"description": "Ga naar je coaching-dashboard en koppel je Stripe-account zodat je betalingen kunt ontvangen."
+			},
+			{
+				"title": "Stel je tarieven in",
+				"description": "Bepaal in je coaching-dashboard hoeveel je per uur wilt rekenen. Jij hebt volledige controle over je tarieven."
+			},
+			{
+				"title": "Wekelijkse beschikbaarheid",
+				"description": "Bepaal hoeveel uur per week je wilt coachen en wanneer je beschikbaar bent. Jouw agenda, jouw regels."
+			},
+			{
+				"title": "Talen",
+				"description": "Geef aan welke talen je spreekt zodat spelers een coach vinden die ze perfect begrijpen."
+			},
+			{
+				"title": "Steden",
+				"description": "Kies de steden waar je beschikbaar bent zodat de juiste spelers je in de buurt kunnen boeken."
+			}
+		],
+		"finalTitle": "Klaar om te beginnen met coachen?",
+		"finalSubtitle": "Maak vandaag je account aan en verander je padelvaardigheden in inkomen.",
+		"finalButton": "Word Coach"
 	},
 	"footer": {
 		"description": "De directe verbinding tussen padelspelers en coaches. Meer spelen, minder betalen — zonder tussenpersonen.",

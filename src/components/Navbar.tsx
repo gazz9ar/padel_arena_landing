@@ -1,14 +1,29 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import {
-	useI18n,
-	localeLabels,
-	localeFlagSrcs,
-	type Locale,
-} from '@/i18n/i18n';
+import { useI18n, localeLabels, localeNames, type Locale } from '@/i18n/i18n';
 
 const APP_URL = 'https://app.padelarena.com';
 const locales: Locale[] = ['en', 'es', 'nl'];
+
+function GlobeIcon({ className }: { className?: string }) {
+	return (
+		<svg
+			className={className}
+			fill="none"
+			viewBox="0 0 24 24"
+			stroke="currentColor"
+			strokeWidth="2"
+			aria-hidden="true"
+		>
+			<circle cx="12" cy="12" r="9" />
+			<path
+				strokeLinecap="round"
+				strokeLinejoin="round"
+				d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"
+			/>
+		</svg>
+	);
+}
 
 export default function Navbar() {
 	const { t, locale, setLocale } = useI18n();
@@ -31,9 +46,10 @@ export default function Navbar() {
 	}, []);
 
 	const navLinks = [
-		{ label: t.nav.features, href: '#features' },
-		{ label: t.nav.howItWorks, href: '#how-it-works' },
-		{ label: t.nav.community, href: '#community' },
+		{ label: t.nav.features, href: '/#features' },
+		{ label: t.nav.howItWorks, href: '/#how-it-works' },
+		{ label: t.nav.coaches, href: '/coaching' },
+		{ label: t.nav.community, href: '/#community' },
 	];
 
 	return (
@@ -76,7 +92,7 @@ export default function Navbar() {
 							aria-label="Change language"
 							aria-expanded={langOpen}
 						>
-							<img src={localeFlagSrcs[locale]} alt="" className="h-4 w-4 rounded-sm object-cover" />
+							<GlobeIcon className="h-4 w-4" />
 							<span>{localeLabels[locale]}</span>
 							<svg
 								className={`h-3.5 w-3.5 transition-transform ${langOpen ? 'rotate-180' : ''}`}
@@ -109,15 +125,15 @@ export default function Navbar() {
 												setLocale(l);
 												setLangOpen(false);
 											}}
-											className={`flex w-full items-center gap-2.5 px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
+											className={`flex w-full items-center gap-2.5 whitespace-nowrap px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
 												locale === l
 													? 'text-[#00ffaa]'
 													: 'text-gray-300'
 											}`}
 										>
-											<img src={localeFlagSrcs[l]} alt="" className="h-4 w-4 rounded-sm object-cover" />
+											<GlobeIcon className="h-4 w-4" />
 											<span>
-												{localeLabels[l]}
+												{localeNames[l]}
 											</span>
 										</button>
 									))}
@@ -148,7 +164,7 @@ export default function Navbar() {
 							className="flex items-center gap-1 rounded-full border border-white/10 px-2.5 py-1.5 text-sm text-gray-300"
 							aria-label="Change language"
 						>
-							<img src={localeFlagSrcs[locale]} alt="" className="h-4 w-4 rounded-sm object-cover" />
+							<GlobeIcon className="h-4 w-4" />
 							<span className="text-xs">
 								{localeLabels[locale]}
 							</span>
@@ -170,15 +186,15 @@ export default function Navbar() {
 												setLocale(l);
 												setLangOpen(false);
 											}}
-											className={`flex w-full items-center gap-2.5 px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
+											className={`flex w-full items-center gap-2.5 whitespace-nowrap px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
 												locale === l
 													? 'text-[#00ffaa]'
 													: 'text-gray-300'
 											}`}
 										>
-											<img src={localeFlagSrcs[l]} alt="" className="h-4 w-4 rounded-sm object-cover" />
+											<GlobeIcon className="h-4 w-4" />
 											<span>
-												{localeLabels[l]}
+												{localeNames[l]}
 											</span>
 										</button>
 									))}

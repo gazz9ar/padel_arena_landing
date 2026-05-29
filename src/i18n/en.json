@@ -3,6 +3,7 @@
 		"features": "Features",
 		"howItWorks": "How It Works",
 		"community": "Community",
+		"coaches": "Coaches",
 		"logIn": "Log In",
 		"getStarted": "Get Started"
 	},
@@ -77,6 +78,63 @@
 		"subtitle": "Join players and coaches already saving money and time with Padel Arena. Your next match is just a tap away.",
 		"button": "Get Started — It's Free",
 		"disclaimer": "No credit card required. Free forever for players."
+	},
+	"coachCTA": {
+		"label": "For Coaches",
+		"title1": "Are You a",
+		"title2": "Coach?",
+		"subtitle": "Turn your expertise into income. Set your own rates, manage your schedule, and get paid directly — no club cuts, no chasing payments. We handle the bookings so you can focus on coaching.",
+		"button": "See How It Works",
+		"perks": [
+			"Set your own hourly rates",
+			"Get paid securely via Stripe",
+			"Coach on your own schedule"
+		]
+	},
+	"coaching": {
+		"metaTitle": "Become a Coach — Padel Arena",
+		"metaDescription": "Start coaching on Padel Arena in a few simple steps. Set your rates, availability, and get paid directly through the app.",
+		"badge": "Coach with Padel Arena",
+		"title1": "Become a Coach in",
+		"title2": "7 Simple Steps",
+		"subtitle": "Share your game, grow your client base, and get paid directly. Follow this step-by-step guide — each step has a short walkthrough video with voiceover.",
+		"cta": "Start Coaching",
+		"stepsLabel": "Step-by-step",
+		"stepLabel": "Step",
+		"videoCaption": "Walkthrough with voiceover",
+		"steps": [
+			{
+				"title": "Register an account",
+				"description": "Sign up in seconds — use your email and password, or just log in with your Google account."
+			},
+			{
+				"title": "Become a coach",
+				"description": "Fill in a few details about yourself and select the subscription plan that fits you best."
+			},
+			{
+				"title": "Set up your payments account",
+				"description": "Head to your coaching dashboard and connect your Stripe account so you can start receiving payments."
+			},
+			{
+				"title": "Set up your pricing",
+				"description": "In your coaching dashboard, set how much you want to charge per hour. You're in full control of your rates."
+			},
+			{
+				"title": "Weekly availability",
+				"description": "Decide how many hours per week you want to coach and when you're available. Your schedule, your rules."
+			},
+			{
+				"title": "Languages",
+				"description": "Set which languages you speak so players can find a coach they'll understand perfectly."
+			},
+			{
+				"title": "Cities",
+				"description": "Choose the cities where you'll be available so the right players can book you nearby."
+			}
+		],
+		"finalTitle": "Ready to start coaching?",
+		"finalSubtitle": "Create your account today and turn your padel skills into income.",
+		"finalButton": "Become a Coach"
 	},
 	"footer": {
 		"description": "The direct connection between padel players and coaches. Play more, pay less — no club middlemen.",

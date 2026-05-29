@@ -37,18 +37,7 @@ export default function Hero() {
 
 			<div className="relative z-10 mx-auto px-4 md:px-6">
 				<div className="mx-auto max-w-4xl text-center">
-					<motion.div
-						custom={0}
-						variants={fadeUpVariants}
-						initial="hidden"
-						animate="visible"
-						className="mb-8 inline-flex items-center gap-2 rounded-full border border-[#00ffaa]/25 bg-black/40 px-4 py-1.5 backdrop-blur-sm md:mb-12"
-					>
-						<span className="h-2 w-2 rounded-full bg-[#00ffaa] shadow-[0_0_8px_rgba(0,255,170,0.6)]" />
-						<span className="text-sm tracking-wide text-[#00ffaa]/90">
-							{t.hero.badge}
-						</span>
-					</motion.div>
+				
 
 					<motion.div
 						custom={1}

@@ -4,6 +4,7 @@ import Hero from './Hero';
 import Features from './Features';
 import HowItWorks from './HowItWorks';
 import Showcase from './Showcase';
+import CoachCTA from './CoachCTA';
 import CTA from './CTA';
 import Footer from './Footer';
 
@@ -16,6 +17,7 @@ export default function App() {
 				<Features />
 				<HowItWorks />
 				<Showcase />
+				<CoachCTA />
 				<CTA />
 			</main>
 			<Footer />
