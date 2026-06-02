@@ -96,12 +96,11 @@
 		"metaDescription": "Begin met coachen op Padel Arena in een paar simpele stappen. Stel je tarieven en beschikbaarheid in en word direct via de app betaald.",
 		"badge": "Coach met Padel Arena",
 		"title1": "Word Coach in",
-		"title2": "7 Simpele Stappen",
-		"subtitle": "Deel je spel, laat je klantenkring groeien en word direct betaald. Volg deze stap-voor-stap gids — elke stap heeft een korte uitlegvideo met voice-over.",
+		"title2": "4 Simpele Stappen",
+		"subtitle": "Deel je spel, laat je klantenkring groeien en word direct betaald. Volg deze stap-voor-stap gids om te beginnen.",
 		"cta": "Begin met Coachen",
 		"stepsLabel": "Stap voor stap",
 		"stepLabel": "Stap",
-		"videoCaption": "Uitleg met voice-over",
 		"steps": [
 			{
 				"title": "Maak een account aan",
@@ -118,18 +117,6 @@
 			{
 				"title": "Stel je tarieven in",
 				"description": "Bepaal in je coaching-dashboard hoeveel je per uur wilt rekenen. Jij hebt volledige controle over je tarieven."
-			},
-			{
-				"title": "Wekelijkse beschikbaarheid",
-				"description": "Bepaal hoeveel uur per week je wilt coachen en wanneer je beschikbaar bent. Jouw agenda, jouw regels."
-			},
-			{
-				"title": "Talen",
-				"description": "Geef aan welke talen je spreekt zodat spelers een coach vinden die ze perfect begrijpen."
-			},
-			{
-				"title": "Steden",
-				"description": "Kies de steden waar je beschikbaar bent zodat de juiste spelers je in de buurt kunnen boeken."
 			}
 		],
 		"finalTitle": "Klaar om te beginnen met coachen?",

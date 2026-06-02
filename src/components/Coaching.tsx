@@ -24,9 +24,7 @@ export default function Coaching() {
 						animate={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.6 }}
 					>
-						<span className="mb-5 inline-block rounded-full border border-[#00ffaa]/30 bg-[#00ffaa]/10 px-4 py-1.5 text-sm font-medium text-[#00ffaa]">
-							{t.coaching.badge}
-						</span>
+					
 						<h1 className="mb-6 text-4xl font-bold text-white sm:text-5xl md:text-6xl">
 							{t.coaching.title1}
 							<br />
@@ -51,11 +49,7 @@ export default function Coaching() {
 			{/* Steps */}
 			<section className="relative bg-[#0a0a14] pb-24 md:pb-32">
 				<div className="mx-auto max-w-3xl px-6">
-					<div className="mb-16 text-center">
-						<span className="text-sm font-medium uppercase tracking-widest text-[#9b4dff]">
-							{t.coaching.stepsLabel}
-						</span>
-					</div>
+				
 
 					<div className="space-y-20 md:space-y-28">
 						{t.coaching.steps.map((step, index) => {
@@ -70,7 +64,7 @@ export default function Coaching() {
 									viewport={{ once: true, margin: '-80px' }}
 									transition={{ duration: 0.6 }}
 								>
-									<div className="mb-6 flex items-start gap-5">
+									<div className=" flex items-start gap-5">
 										<div
 											className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-[#12121e] text-xl font-bold"
 											style={{ color }}
@@ -78,12 +72,7 @@ export default function Coaching() {
 											{number}
 										</div>
 										<div>
-											<span
-												className="mb-1 block text-xs font-semibold uppercase tracking-widest"
-												style={{ color }}
-											>
-												{t.coaching.stepLabel} {index + 1}
-											</span>
+										
 											<h2 className="text-2xl font-bold text-white md:text-3xl">
 												{step.title}
 											</h2>
@@ -93,44 +82,6 @@ export default function Coaching() {
 									<p className="mb-8 max-w-2xl pl-0 text-base leading-relaxed text-gray-400 md:pl-[76px]">
 										{step.description}
 									</p>
-
-									<div className="md:pl-[76px]">
-										<div className="mx-auto w-full max-w-[300px] md:mx-0">
-											<div
-												className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-black shadow-2xl"
-												style={{
-													boxShadow: `0 20px 60px -20px ${color}25`,
-												}}
-											>
-												<video
-													className="aspect-[412/915] h-auto w-full bg-black object-contain"
-													controls
-													playsInline
-													preload="none"
-													poster="/assets/coaching/video-poster.svg"
-													src={`/assets/coaching/step-${index + 1}.mp4`}
-												>
-													{t.coaching.videoCaption}
-												</video>
-											</div>
-											<p className="mt-3 flex items-center gap-2 text-sm text-gray-500">
-											<svg
-												className="h-4 w-4"
-												fill="none"
-												viewBox="0 0 24 24"
-												stroke="currentColor"
-												strokeWidth="2"
-											>
-												<path
-													strokeLinecap="round"
-													strokeLinejoin="round"
-													d="M15.536 8.464a5 5 0 010 7.072M12 6a7.975 7.975 0 00-5.657 2.343m0 0L4 6m2.343 2.343A7.975 7.975 0 004 14M9 9v6l5-3-5-3z"
-												/>
-											</svg>
-											{t.coaching.videoCaption}
-											</p>
-										</div>
-									</div>
 								</motion.div>
 							);
 						})}

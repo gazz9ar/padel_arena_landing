@@ -96,12 +96,11 @@
 		"metaDescription": "Empezá a entrenar en Padel Arena en pocos pasos simples. Poné tus tarifas, tu disponibilidad y cobrá directo por la app.",
 		"badge": "Entrená con Padel Arena",
 		"title1": "Convertite en Coach en",
-		"title2": "7 Pasos Simples",
-		"subtitle": "Compartí tu juego, hacé crecer tu cartera de clientes y cobrá directo. Seguí esta guía paso a paso — cada paso tiene un video corto con explicación en voz.",
+		"title2": "4 Pasos Simples",
+		"subtitle": "Compartí tu juego, hacé crecer tu cartera de clientes y cobrá directo. Seguí esta guía paso a paso para empezar.",
 		"cta": "Empezá a Entrenar",
 		"stepsLabel": "Paso a paso",
 		"stepLabel": "Paso",
-		"videoCaption": "Explicación con voz en off",
 		"steps": [
 			{
 				"title": "Registrá una cuenta",
@@ -118,18 +117,6 @@
 			{
 				"title": "Configurá tus precios",
 				"description": "En tu panel de coaching, definí cuánto querés cobrar por hora. Vos tenés el control total de tus tarifas."
-			},
-			{
-				"title": "Disponibilidad semanal",
-				"description": "Decidí cuántas horas por semana querés entrenar y cuándo estás disponible. Tu agenda, tus reglas."
-			},
-			{
-				"title": "Idiomas",
-				"description": "Indicá qué idiomas hablás para que los jugadores encuentren un coach al que entiendan perfecto."
-			},
-			{
-				"title": "Ciudades",
-				"description": "Elegí las ciudades donde vas a estar disponible para que los jugadores correctos te reserven cerca."
 			}
 		],
 		"finalTitle": "¿Listo para empezar a entrenar?",
