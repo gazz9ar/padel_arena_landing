@@ -3,6 +3,7 @@ import {
 	useContext,
 	useState,
 	useCallback,
+	useEffect,
 	type ReactNode,
 } from 'react';
 import en from './en.json';
@@ -46,7 +47,13 @@ function getInitialLocale(): Locale {
 	return 'en';
 }
 
-export function I18nProvider({ children }: { children: ReactNode }) {
+export function I18nProvider({
+	children,
+	titleKey = 'homeTitle',
+}: {
+	children: ReactNode;
+	titleKey?: keyof Translations['meta'];
+}) {
 	const [locale, setLocaleState] = useState<Locale>(getInitialLocale);
 
 	const setLocale = useCallback((newLocale: Locale) => {
@@ -56,6 +63,11 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 	}, []);
 
 	const t = translations[locale];
+
+	useEffect(() => {
+		document.title = t.meta[titleKey];
+		document.documentElement.lang = locale === 'es' ? 'es-AR' : locale;
+	}, [t, titleKey, locale]);
 
 	return (
 		<I18nContext.Provider value={{ locale, setLocale, t }}>

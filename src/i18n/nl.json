@@ -1,4 +1,8 @@
 {
+	"meta": {
+		"homeTitle": "Padel Arena | Vind Coaches, Leer, Speel",
+		"coachingTitle": "Word Coach — Padel Arena"
+	},
 	"nav": {
 		"features": "Functies",
 		"howItWorks": "Hoe Het Werkt",
@@ -11,7 +15,7 @@
 		"badge": "Nu in Early Access",
 		"title1": "Meer Spelen,",
 		"title2": "Minder Betalen",
-		"subtitle": "Verbind direct met padelcoaches en spelers — geen clubtussenpersonen, geen verborgen kosten. Gewoon boeken, spelen en verbeteren.",
+		"subtitle": "De directe verbinding tussen padelspelers en coaches. Meer spelen, minder betalen — zonder tussenpersonen.",
 		"cta": "Start Gratis",
 		"secondaryCta": "Bekijk Hoe Het Werkt"
 	},
@@ -124,7 +128,7 @@
 		"finalButton": "Word Coach"
 	},
 	"footer": {
-		"description": "De directe verbinding tussen padelspelers en coaches. Meer spelen, minder betalen — zonder tussenpersonen.",
+		"description": "Verbind direct met padelcoaches en spelers — geen clubtussenpersonen, geen verborgen kosten. Gewoon boeken, spelen en verbeteren.",
 		"platform": "Platform",
 		"features": "Functies",
 		"howItWorks": "Hoe Het Werkt",

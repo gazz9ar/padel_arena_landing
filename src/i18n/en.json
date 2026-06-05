@@ -1,4 +1,8 @@
 {
+	"meta": {
+		"homeTitle": "Padel Arena | Find Coaches, Learn, Play",
+		"coachingTitle": "Become a Coach — Padel Arena"
+	},
 	"nav": {
 		"features": "Features",
 		"howItWorks": "How It Works",
@@ -11,7 +15,7 @@
 		"badge": "Now in Early Access",
 		"title1": "Play More,",
 		"title2": "Pay Less",
-		"subtitle": "Connect directly with padel coaches and players — no club middlemen, no hidden fees. Just book, play, and improve.",
+		"subtitle": "The direct connection between padel players and coaches. Play more, pay less — no club middlemen.",
 		"cta": "Start Playing Free",
 		"secondaryCta": "See How It Works"
 	},
@@ -124,7 +128,7 @@
 		"finalButton": "Become a Coach"
 	},
 	"footer": {
-		"description": "The direct connection between padel players and coaches. Play more, pay less — no club middlemen.",
+		"description": "Connect directly with padel coaches and players — no club middlemen, no hidden fees. Just book, play, and improve.",
 		"platform": "Platform",
 		"features": "Features",
 		"howItWorks": "How It Works",

@@ -5,7 +5,7 @@ import Footer from './Footer';
 
 export default function CoachingApp() {
 	return (
-		<I18nProvider>
+		<I18nProvider titleKey="coachingTitle">
 			<Navbar />
 			<main>
 				<Coaching />

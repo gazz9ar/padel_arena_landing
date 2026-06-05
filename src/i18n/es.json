@@ -1,4 +1,8 @@
 {
+	"meta": {
+		"homeTitle": "Padel Arena | Encontrá Coaches, Aprendé, Jugá",
+		"coachingTitle": "Convertite en Coach — Padel Arena"
+	},
 	"nav": {
 		"features": "Funciones",
 		"howItWorks": "Cómo Funciona",
@@ -11,7 +15,7 @@
 		"badge": "Acceso Anticipado",
 		"title1": "Jugá Más,",
 		"title2": "Pagá Menos",
-		"subtitle": "Conectá directamente con coaches y jugadores de pádel — sin intermediarios de clubes, sin costos ocultos. Reservá, jugá y mejorá.",
+		"subtitle": "La conexión directa entre jugadores y coaches de pádel. Jugá más, pagá menos — sin intermediarios.",
 		"cta": "Empezá Gratis",
 		"secondaryCta": "Ver Cómo Funciona"
 	},
@@ -124,7 +128,7 @@
 		"finalButton": "Convertite en Coach"
 	},
 	"footer": {
-		"description": "La conexión directa entre jugadores y coaches de pádel. Jugá más, pagá menos — sin intermediarios.",
+		"description": "Conectá directamente con coaches y jugadores de pádel — sin intermediarios de clubes, sin costos ocultos. Reservá, jugá y mejorá.",
 		"platform": "Plataforma",
 		"features": "Funciones",
 		"howItWorks": "Cómo Funciona",
