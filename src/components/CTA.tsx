@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useI18n } from '@/i18n/i18n';
 
-const APP_URL = 'https://app.padelarena.com';
+const APP_URL = 'https://app.padelxarena.com';
 
 export default function CTA() {
 	const { t } = useI18n();

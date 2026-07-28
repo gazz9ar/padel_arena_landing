@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useI18n, localeLabels, localeNames, type Locale } from '@/i18n/i18n';
 
-const APP_URL = 'https://app.padelarena.com';
+const APP_URL = 'https://app.padelxarena.com';
 const locales: Locale[] = ['en', 'es', 'nl'];
 
 function GlobeIcon({ className }: { className?: string }) {
