@@ -32,16 +32,9 @@ export default function Coaching() {
 								{t.coaching.title2}
 							</span>
 						</h1>
-						<p className="mx-auto mb-10 max-w-2xl text-lg leading-relaxed text-gray-400">
+						<p className="mx-auto max-w-2xl text-lg leading-relaxed text-gray-400">
 							{t.coaching.subtitle}
 						</p>
-						<a
-							href={`${APP_URL}/login`}
-							className="group relative inline-block rounded-full bg-[#00ffaa] px-8 py-4 text-base font-semibold text-[#0a0a14] transition-all hover:shadow-[0_0_30px_rgba(0,255,170,0.5)]"
-						>
-							{t.coaching.cta}
-							<span className="absolute inset-0 rounded-full bg-white/20 opacity-0 transition-opacity group-hover:opacity-100" />
-						</a>
 					</motion.div>
 				</div>
 			</section>

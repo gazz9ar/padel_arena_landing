@@ -1,7 +1,9 @@
 {
 	"meta": {
 		"homeTitle": "Padel Arena | Vind Coaches, Leer, Speel",
-		"coachingTitle": "Word Coach — Padel Arena"
+		"coachingTitle": "Word Coach — Padel Arena",
+		"privacyTitle": "Privacybeleid — Padel Arena",
+		"termsTitle": "Algemene Voorwaarden — Padel Arena"
 	},
 	"nav": {
 		"features": "Functies",
@@ -102,7 +104,6 @@
 		"title1": "Word Coach in",
 		"title2": "4 Simpele Stappen",
 		"subtitle": "Deel je spel, laat je klantenkring groeien en word direct betaald. Volg deze stap-voor-stap gids om te beginnen.",
-		"cta": "Begin met Coachen",
 		"stepsLabel": "Stap voor stap",
 		"stepLabel": "Stap",
 		"steps": [
@@ -126,6 +127,10 @@
 		"finalTitle": "Klaar om te beginnen met coachen?",
 		"finalSubtitle": "Maak vandaag je account aan en verander je padelvaardigheden in inkomen.",
 		"finalButton": "Word Coach"
+	},
+	"legal": {
+		"lastUpdated": "Laatst bijgewerkt:",
+		"englishNote": "Dit document is alleen beschikbaar in het Engels."
 	},
 	"footer": {
 		"description": "Verbind direct met padelcoaches en spelers — geen clubtussenpersonen, geen verborgen kosten. Gewoon boeken, spelen en verbeteren.",

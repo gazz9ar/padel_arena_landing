@@ -1,7 +1,9 @@
 {
 	"meta": {
 		"homeTitle": "Padel Arena | Find Coaches, Learn, Play",
-		"coachingTitle": "Become a Coach — Padel Arena"
+		"coachingTitle": "Become a Coach — Padel Arena",
+		"privacyTitle": "Privacy Policy — Padel Arena",
+		"termsTitle": "Terms & Conditions — Padel Arena"
 	},
 	"nav": {
 		"features": "Features",
@@ -102,7 +104,6 @@
 		"title1": "Become a Coach in",
 		"title2": "4 Simple Steps",
 		"subtitle": "Share your game, grow your client base, and get paid directly. Follow this step-by-step guide to get started.",
-		"cta": "Start Coaching",
 		"stepsLabel": "Step-by-step",
 		"stepLabel": "Step",
 		"steps": [
@@ -126,6 +127,10 @@
 		"finalTitle": "Ready to start coaching?",
 		"finalSubtitle": "Create your account today and turn your padel skills into income.",
 		"finalButton": "Become a Coach"
+	},
+	"legal": {
+		"lastUpdated": "Last updated:",
+		"englishNote": "This document is only available in English."
 	},
 	"footer": {
 		"description": "Connect directly with padel coaches and players — no club middlemen, no hidden fees. Just book, play, and improve.",

@@ -1,7 +1,9 @@
 {
 	"meta": {
 		"homeTitle": "Padel Arena | Encontrá Coaches, Aprendé, Jugá",
-		"coachingTitle": "Convertite en Coach — Padel Arena"
+		"coachingTitle": "Convertite en Coach — Padel Arena",
+		"privacyTitle": "Política de Privacidad — Padel Arena",
+		"termsTitle": "Términos y Condiciones — Padel Arena"
 	},
 	"nav": {
 		"features": "Funciones",
@@ -102,7 +104,6 @@
 		"title1": "Convertite en Coach en",
 		"title2": "4 Pasos Simples",
 		"subtitle": "Compartí tu juego, hacé crecer tu cartera de clientes y cobrá directo. Seguí esta guía paso a paso para empezar.",
-		"cta": "Empezá a Entrenar",
 		"stepsLabel": "Paso a paso",
 		"stepLabel": "Paso",
 		"steps": [
@@ -126,6 +127,10 @@
 		"finalTitle": "¿Listo para empezar a entrenar?",
 		"finalSubtitle": "Creá tu cuenta hoy y convertí tu juego de pádel en ingresos.",
 		"finalButton": "Convertite en Coach"
+	},
+	"legal": {
+		"lastUpdated": "Última actualización:",
+		"englishNote": "Este documento solo está disponible en inglés."
 	},
 	"footer": {
 		"description": "Conectá directamente con coaches y jugadores de pádel — sin intermediarios de clubes, sin costos ocultos. Reservá, jugá y mejorá.",
