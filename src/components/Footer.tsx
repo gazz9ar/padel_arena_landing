@@ -61,6 +61,14 @@ export default function Footer() {
 									{t.footer.signUp}
 								</a>
 							</li>
+							<li>
+								<a
+									href="/faq"
+									className="text-sm text-gray-500 transition-colors hover:text-white"
+								>
+									{t.footer.faq}
+								</a>
+							</li>
 						</ul>
 					</div>
 

@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FaqApp from '../components/FaqApp';
+import en from '../i18n/en.json';
+
+const description =
+	'Answers about booking coaches, joining matches, payments and refunds, coach subscriptions, and how Padel Arena handles your data.';
+
+// The structured data mirrors the English copy, without the [label](href) syntax.
+const stripLinks = (text: string) =>
+	text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+
+const faqSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'FAQPage',
+	mainEntity: en.faq.categories.flatMap((category) =>
+		category.items.map((item) => ({
+			'@type': 'Question',
+			name: item.q,
+			acceptedAnswer: {
+				'@type': 'Answer',
+				text: stripLinks(item.a),
+			},
+		})),
+	),
+};
+---
+
+<Layout title={en.meta.faqTitle} description={description}>
+	<FaqApp client:load />
+	<script
+		type="application/ld+json"
+		is:inline
+		set:html={JSON.stringify(faqSchema)}
+	/>
+</Layout>
