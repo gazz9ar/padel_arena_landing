@@ -1,11 +1,23 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import LegalApp from '../components/LegalApp';
+import { breadcrumbSchema } from '../lib/schema';
+
+const breadcrumbs = breadcrumbSchema([
+	{ name: 'Home', path: '/' },
+	{ name: 'Terms & Conditions', path: '/terms' },
+]);
 ---
 
 <Layout
 	title="Terms & Conditions — Padel Arena"
 	description="The terms governing your use of Padel Arena, the platform connecting independent padel coaches with players."
 >
+	<script
+		type="application/ld+json"
+		is:inline
+		slot="head"
+		set:html={JSON.stringify(breadcrumbs)}
+	/>
 	<LegalApp doc="terms" client:load />
 </Layout>

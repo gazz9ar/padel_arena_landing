@@ -1,32 +1,73 @@
 ---
 import '../styles/global.css';
+import '@fontsource-variable/inter';
+import interWoff2 from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 
 interface Props {
 	title?: string;
 	description?: string;
+	/** Preload the LCP image (home hero). */
+	preloadImage?: { imagesrcset: string; imagesizes: string };
 }
 
 const {
 	title = 'Padel Arena | Find Coaches, Learn, Play',
-	description = 'The ultimate padel platform. Book courts instantly, find top coaches, track your rankings, and join the community.',
+	description = 'Padel Arena connects padel players directly with independent coaches — book lessons at fair prices, find partners at your level, and track your progress. No club middlemen.',
+	preloadImage,
 } = Astro.props;
+
+const canonical = new URL(
+	Astro.url.pathname.replace(/\/$/, '') || '/',
+	Astro.site,
+);
+const ogImage = new URL('/og-image.png', Astro.site);
 ---
 
 <!doctype html>
 <html lang="en" class="dark">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/png" href="/assets/logo.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content={description} />
-		<meta name="theme-color" content="#0a0a14" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
-			rel="stylesheet"
-		/>
 		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={canonical} />
+		<meta name="theme-color" content="#0a0a14" />
+
+		<link rel="icon" href="/favicon.ico" sizes="32x32" />
+		<link rel="icon" type="image/png" href="/assets/logo.png" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="Padel Arena" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonical} />
+		<meta property="og:image" content={ogImage} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="Padel Arena — Play More, Pay Less" />
+		<meta name="twitter:card" content="summary_large_image" />
+
+		<link
+			rel="preload"
+			as="font"
+			type="font/woff2"
+			href={interWoff2}
+			crossorigin
+		/>
+		{
+			preloadImage && (
+				<link
+					rel="preload"
+					as="image"
+					type="image/avif"
+					imagesrcset={preloadImage.imagesrcset}
+					imagesizes={preloadImage.imagesizes}
+					fetchpriority="high"
+				/>
+			)
+		}
+		<slot name="head" />
 	</head>
 	<body>
 		<slot />

@@ -8,7 +8,7 @@
 	--color-dark-surface: #12121e;
 	--color-dark-card: #1a1a2e;
 
-	--font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+	--font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
@@ -28,5 +28,44 @@
 		font-family: var(--font-sans);
 		-webkit-font-smoothing: antialiased;
 		-moz-osx-font-smoothing: grayscale;
+	}
+}
+
+/* Hero entrance — CSS-only so the LCP image and headline paint before any JS.
+   The image animates transform only (never opacity): it must be an LCP
+   candidate from the very first paint. */
+@keyframes hero-zoom {
+	from {
+		transform: scale(1.08);
+	}
+	to {
+		transform: scale(1);
+	}
+}
+
+@keyframes hero-fade-up {
+	from {
+		opacity: 0;
+		transform: translateY(24px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+.animate-hero-zoom {
+	animation: hero-zoom 1.8s cubic-bezier(0.25, 0.4, 0.25, 1) both;
+}
+
+.animate-hero-fade-up {
+	animation: hero-fade-up 0.7s cubic-bezier(0.25, 0.4, 0.25, 1) both;
+	animation-delay: var(--hero-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.animate-hero-zoom,
+	.animate-hero-fade-up {
+		animation: none;
 	}
 }

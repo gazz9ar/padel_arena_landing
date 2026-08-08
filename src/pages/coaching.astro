@@ -1,11 +1,23 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CoachingApp from '../components/CoachingApp';
+import { breadcrumbSchema } from '../lib/schema';
+
+const breadcrumbs = breadcrumbSchema([
+	{ name: 'Home', path: '/' },
+	{ name: 'Become a Coach', path: '/coaching' },
+]);
 ---
 
 <Layout
 	title="Become a Coach — Padel Arena"
 	description="Start coaching on Padel Arena in a few simple steps. Set your rates, availability, and get paid directly through the app."
 >
+	<script
+		type="application/ld+json"
+		is:inline
+		slot="head"
+		set:html={JSON.stringify(breadcrumbs)}
+	/>
 	<CoachingApp client:load />
 </Layout>

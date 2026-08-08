@@ -1,7 +1,12 @@
 import { motion } from 'framer-motion';
 import { useI18n } from '@/i18n/i18n';
+import type { OptimizedImage } from '@/lib/images';
 
-export default function Showcase() {
+interface ShowcaseProps {
+	image: OptimizedImage;
+}
+
+export default function Showcase({ image }: ShowcaseProps) {
 	const { t } = useI18n();
 
 	return (
@@ -75,10 +80,15 @@ export default function Showcase() {
 							<div className="absolute -inset-4 rounded-3xl bg-gradient-to-r from-[#00ffaa]/20 via-[#9b4dff]/20 to-[#00bfff]/20 blur-2xl" />
 							<div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#12121e] shadow-2xl">
 								<img
-									src="https://storage.googleapis.com/padelxarena--bucket/landing-assets/coach-with-phone.png"
+									src={image.src}
+									srcSet={image.srcset}
+									sizes="(min-width: 768px) 384px, 90vw"
+									width={image.width}
+									height={image.height}
 									alt={t.showcase.imgAlt}
 									className="h-auto w-full"
 									loading="lazy"
+									decoding="async"
 								/>
 							</div>
 						</div>

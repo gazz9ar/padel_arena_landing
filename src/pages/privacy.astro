@@ -1,11 +1,23 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import LegalApp from '../components/LegalApp';
+import { breadcrumbSchema } from '../lib/schema';
+
+const breadcrumbs = breadcrumbSchema([
+	{ name: 'Home', path: '/' },
+	{ name: 'Privacy Policy', path: '/privacy' },
+]);
 ---
 
 <Layout
 	title="Privacy Policy — Padel Arena"
 	description="How Padel Arena collects, uses, and protects your personal data under the GDPR and Dutch data protection law."
 >
+	<script
+		type="application/ld+json"
+		is:inline
+		slot="head"
+		set:html={JSON.stringify(breadcrumbs)}
+	/>
 	<LegalApp doc="privacy" client:load />
 </Layout>

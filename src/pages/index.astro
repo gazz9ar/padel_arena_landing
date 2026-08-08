@@ -1,8 +1,65 @@
 ---
+import { getImage } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import App from '../components/App';
+import {
+	organizationSchema,
+	webSiteSchema,
+	softwareApplicationSchema,
+} from '../lib/schema';
+import type { OptimizedImage, PictureImage } from '../lib/images';
+
+const HERO_SRC =
+	'https://storage.googleapis.com/padelxarena--bucket/landing-assets/hero-bg.png';
+const SHOWCASE_SRC =
+	'https://storage.googleapis.com/padelxarena--bucket/landing-assets/coach-with-phone.png';
+const HERO_WIDTHS = [640, 960, 1440, 1920, 2560];
+
+const heroAvif = await getImage({
+	src: HERO_SRC,
+	inferSize: true,
+	format: 'avif',
+	widths: HERO_WIDTHS,
+});
+const heroWebp = await getImage({
+	src: HERO_SRC,
+	inferSize: true,
+	format: 'webp',
+	widths: HERO_WIDTHS,
+});
+const showcaseWebp = await getImage({
+	src: SHOWCASE_SRC,
+	inferSize: true,
+	format: 'webp',
+	widths: [384, 768],
+});
+
+const heroImage: PictureImage = {
+	src: heroWebp.src,
+	srcset: heroWebp.srcSet.attribute,
+	avifSrcset: heroAvif.srcSet.attribute,
+	width: heroWebp.attributes.width,
+	height: heroWebp.attributes.height,
+};
+
+const showcaseImage: OptimizedImage = {
+	src: showcaseWebp.src,
+	srcset: showcaseWebp.srcSet.attribute,
+	width: showcaseWebp.attributes.width,
+	height: showcaseWebp.attributes.height,
+};
+
+const homeSchema = [organizationSchema, webSiteSchema, softwareApplicationSchema];
 ---
 
-<Layout>
-	<App client:load />
+<Layout
+	preloadImage={{ imagesrcset: heroImage.avifSrcset, imagesizes: '100vw' }}
+>
+	<script
+		type="application/ld+json"
+		is:inline
+		slot="head"
+		set:html={JSON.stringify(homeSchema)}
+	/>
+	<App client:load heroImage={heroImage} showcaseImage={showcaseImage} />
 </Layout>

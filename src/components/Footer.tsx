@@ -39,7 +39,7 @@ export default function Footer() {
 						<ul className="space-y-3">
 							<li>
 								<a
-									href="#features"
+									href="/#features"
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
 									{t.footer.features}
@@ -47,7 +47,7 @@ export default function Footer() {
 							</li>
 							<li>
 								<a
-									href="#how-it-works"
+									href="/#how-it-works"
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
 									{t.footer.howItWorks}

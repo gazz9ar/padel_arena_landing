@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import FaqApp from '../components/FaqApp';
+import { breadcrumbSchema } from '../lib/schema';
 import en from '../i18n/en.json';
 
 const description =
@@ -24,13 +25,19 @@ const faqSchema = {
 		})),
 	),
 };
+
+const breadcrumbs = breadcrumbSchema([
+	{ name: 'Home', path: '/' },
+	{ name: 'FAQ', path: '/faq' },
+]);
 ---
 
 <Layout title={en.meta.faqTitle} description={description}>
-	<FaqApp client:load />
 	<script
 		type="application/ld+json"
 		is:inline
-		set:html={JSON.stringify(faqSchema)}
+		slot="head"
+		set:html={JSON.stringify([faqSchema, breadcrumbs])}
 	/>
+	<FaqApp client:load />
 </Layout>
