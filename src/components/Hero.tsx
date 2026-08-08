@@ -22,7 +22,7 @@ export default function Hero() {
 	return (
 		<section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#0a0a14]">
 			<motion.img
-				src="/assets/hero-bg.png"
+				src="https://storage.googleapis.com/padelxarena--bucket/landing-assets/hero-bg.png"
 				alt=""
 				role="presentation"
 				initial={{ scale: 1.1, opacity: 0 }}
