@@ -2,6 +2,15 @@
 import Layout from '../layouts/Layout.astro';
 import LegalApp from '../components/LegalApp';
 import { breadcrumbSchema } from '../lib/schema';
+import type { Locale } from '../i18n/i18n';
+
+// Legal documents are deliberately English-only (single binding text), so this
+// page has no locale variants; the language switcher points to localized homes.
+const localeUrls: Record<Locale, string> = {
+	en: '/privacy',
+	nl: '/nl',
+	es: '/es',
+};
 
 const breadcrumbs = breadcrumbSchema([
 	{ name: 'Home', path: '/' },
@@ -12,6 +21,7 @@ const breadcrumbs = breadcrumbSchema([
 <Layout
 	title="Privacy Policy — Padel Arena"
 	description="How Padel Arena collects, uses, and protects your personal data under the GDPR and Dutch data protection law."
+	noAlternates
 >
 	<script
 		type="application/ld+json"
@@ -19,5 +29,5 @@ const breadcrumbs = breadcrumbSchema([
 		slot="head"
 		set:html={JSON.stringify(breadcrumbs)}
 	/>
-	<LegalApp doc="privacy" client:load />
+	<LegalApp doc="privacy" client:load locale="en" localeUrls={localeUrls} />
 </Layout>

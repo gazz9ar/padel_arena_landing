@@ -8,6 +8,13 @@ import islandModulepreload from './integrations/island-modulepreload.mjs';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://padelxarena.com',
+  i18n: {
+    locales: ['en', 'nl', 'es'],
+    defaultLocale: 'en',
+    routing: {
+      prefixDefaultLocale: false,
+    },
+  },
   image: {
     // Allow build-time optimization of the GCS bucket originals into local AVIF/WebP.
     remotePatterns: [{ protocol: 'https', hostname: 'storage.googleapis.com' }],

@@ -1,9 +1,20 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useI18n, localeLabels, localeNames, type Locale } from '@/i18n/i18n';
+import {
+	useI18n,
+	locales,
+	localeLabels,
+	localeNames,
+	localePath,
+	type Locale,
+} from '@/i18n/i18n';
 
 const APP_URL = 'https://app.padelxarena.com';
-const locales: Locale[] = ['en', 'es', 'nl'];
+
+interface NavbarProps {
+	/** Current page's URL in every locale — switching language is a navigation. */
+	localeUrls: Record<Locale, string>;
+}
 
 function GlobeIcon({ className }: { className?: string }) {
 	return (
@@ -25,20 +36,55 @@ function GlobeIcon({ className }: { className?: string }) {
 	);
 }
 
-export default function Navbar() {
-	const { t, locale, setLocale } = useI18n();
+function LangDropdown({
+	locale,
+	localeUrls,
+}: {
+	locale: Locale;
+	localeUrls: Record<Locale, string>;
+}) {
+	return (
+		<motion.div
+			initial={{ opacity: 0, y: -8 }}
+			animate={{ opacity: 1, y: 0 }}
+			exit={{ opacity: 0, y: -8 }}
+			transition={{ duration: 0.15 }}
+			className="absolute right-0 top-full mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#12121e] shadow-xl"
+		>
+			{locales.map((l) => (
+				<a
+					key={l}
+					href={localeUrls[l]}
+					hrefLang={l}
+					className={`flex w-full items-center gap-2.5 whitespace-nowrap px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
+						locale === l ? 'text-[#00ffaa]' : 'text-gray-300'
+					}`}
+				>
+					<GlobeIcon className="h-4 w-4" />
+					<span>{localeNames[l]}</span>
+				</a>
+			))}
+		</motion.div>
+	);
+}
+
+export default function Navbar({ localeUrls }: NavbarProps) {
+	const { t, locale } = useI18n();
 	const [mobileOpen, setMobileOpen] = useState(false);
 	const [langOpen, setLangOpen] = useState(false);
-	const langRef = useRef<HTMLDivElement>(null);
+	const desktopLangRef = useRef<HTMLDivElement>(null);
+	const mobileLangRef = useRef<HTMLDivElement>(null);
 
 	useEffect(() => {
 		function handleClickOutside(e: MouseEvent) {
+			const target = e.target as Node;
 			if (
-				langRef.current &&
-				!langRef.current.contains(e.target as Node)
+				desktopLangRef.current?.contains(target) ||
+				mobileLangRef.current?.contains(target)
 			) {
-				setLangOpen(false);
+				return;
 			}
+			setLangOpen(false);
 		}
 		document.addEventListener('mousedown', handleClickOutside);
 		return () =>
@@ -46,23 +92,25 @@ export default function Navbar() {
 	}, []);
 
 	const navLinks = [
-		{ label: t.nav.features, href: '/#features' },
-		{ label: t.nav.howItWorks, href: '/#how-it-works' },
-		{ label: t.nav.coaches, href: '/coaching' },
-		{ label: t.nav.community, href: '/#community' },
+		{ label: t.nav.features, href: localePath(locale, '/#features') },
+		{ label: t.nav.howItWorks, href: localePath(locale, '/#how-it-works') },
+		{ label: t.nav.coaches, href: localePath(locale, '/coaching') },
+		{ label: t.nav.community, href: localePath(locale, '/#community') },
 	];
 
 	return (
 		<nav className="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-[#0a0a14]/80 backdrop-blur-xl">
 			<div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
 				<a
-					href="/"
+					href={localePath(locale, '/')}
 					className="flex items-center gap-3"
 					aria-label="Home"
 				>
 					<img
 						src="/assets/logo.png"
 						alt="Padel Arena"
+						width="32"
+						height="32"
 						className="h-8 w-8"
 					/>
 					<span className="text-lg font-bold text-white">
@@ -85,7 +133,7 @@ export default function Navbar() {
 
 				<div className="hidden items-center gap-4 md:flex">
 					{/* Language switcher */}
-					<div ref={langRef} className="relative">
+					<div ref={desktopLangRef} className="relative">
 						<button
 							onClick={() => setLangOpen(!langOpen)}
 							className="flex items-center gap-1.5 rounded-full border border-white/10 px-3 py-1.5 text-sm text-gray-300 transition-colors hover:border-white/20 hover:text-white"
@@ -111,33 +159,10 @@ export default function Navbar() {
 
 						<AnimatePresence>
 							{langOpen && (
-								<motion.div
-									initial={{ opacity: 0, y: -8 }}
-									animate={{ opacity: 1, y: 0 }}
-									exit={{ opacity: 0, y: -8 }}
-									transition={{ duration: 0.15 }}
-									className="absolute right-0 top-full mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#12121e] shadow-xl"
-								>
-									{locales.map((l) => (
-										<button
-											key={l}
-											onClick={() => {
-												setLocale(l);
-												setLangOpen(false);
-											}}
-											className={`flex w-full items-center gap-2.5 whitespace-nowrap px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
-												locale === l
-													? 'text-[#00ffaa]'
-													: 'text-gray-300'
-											}`}
-										>
-											<GlobeIcon className="h-4 w-4" />
-											<span>
-												{localeNames[l]}
-											</span>
-										</button>
-									))}
-								</motion.div>
+								<LangDropdown
+									locale={locale}
+									localeUrls={localeUrls}
+								/>
 							)}
 						</AnimatePresence>
 					</div>
@@ -158,11 +183,12 @@ export default function Navbar() {
 
 				{/* Mobile: lang + hamburger */}
 				<div className="flex items-center gap-3 md:hidden">
-					<div ref={langRef} className="relative">
+					<div ref={mobileLangRef} className="relative">
 						<button
 							onClick={() => setLangOpen(!langOpen)}
 							className="flex items-center gap-1 rounded-full border border-white/10 px-2.5 py-1.5 text-sm text-gray-300"
 							aria-label="Change language"
+							aria-expanded={langOpen}
 						>
 							<GlobeIcon className="h-4 w-4" />
 							<span className="text-xs">
@@ -172,33 +198,10 @@ export default function Navbar() {
 
 						<AnimatePresence>
 							{langOpen && (
-								<motion.div
-									initial={{ opacity: 0, y: -8 }}
-									animate={{ opacity: 1, y: 0 }}
-									exit={{ opacity: 0, y: -8 }}
-									transition={{ duration: 0.15 }}
-									className="absolute right-0 top-full mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#12121e] shadow-xl"
-								>
-									{locales.map((l) => (
-										<button
-											key={l}
-											onClick={() => {
-												setLocale(l);
-												setLangOpen(false);
-											}}
-											className={`flex w-full items-center gap-2.5 whitespace-nowrap px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
-												locale === l
-													? 'text-[#00ffaa]'
-													: 'text-gray-300'
-											}`}
-										>
-											<GlobeIcon className="h-4 w-4" />
-											<span>
-												{localeNames[l]}
-											</span>
-										</button>
-									))}
-								</motion.div>
+								<LangDropdown
+									locale={locale}
+									localeUrls={localeUrls}
+								/>
 							)}
 						</AnimatePresence>
 					</div>

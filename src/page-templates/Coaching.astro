@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CoachingApp from '../components/CoachingApp';
+import { getT, locales, localePath, type Locale } from '../i18n/i18n';
+import { breadcrumbSchema } from '../lib/schema';
+
+const locale = (Astro.currentLocale ?? 'en') as Locale;
+const t = getT(locale);
+const localeUrls = Object.fromEntries(
+	locales.map((l) => [l, localePath(l, '/coaching')]),
+) as Record<Locale, string>;
+
+const breadcrumbs = breadcrumbSchema([
+	{ name: 'Home', path: localePath(locale, '/') },
+	{ name: 'Become a Coach', path: localePath(locale, '/coaching') },
+]);
+---
+
+<Layout title={t.meta.coachingTitle} description={t.meta.coachingDescription}>
+	<script
+		type="application/ld+json"
+		is:inline
+		slot="head"
+		set:html={JSON.stringify(breadcrumbs)}
+	/>
+	<CoachingApp client:load locale={locale} localeUrls={localeUrls} />
+</Layout>

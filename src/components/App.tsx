@@ -1,4 +1,4 @@
-import { I18nProvider } from '@/i18n/i18n';
+import { I18nProvider, type Locale } from '@/i18n/i18n';
 import type { OptimizedImage, PictureImage } from '@/lib/images';
 import Navbar from './Navbar';
 import Hero from './Hero';
@@ -10,14 +10,21 @@ import CTA from './CTA';
 import Footer from './Footer';
 
 interface AppProps {
+	locale: Locale;
+	localeUrls: Record<Locale, string>;
 	heroImage: PictureImage;
 	showcaseImage: OptimizedImage;
 }
 
-export default function App({ heroImage, showcaseImage }: AppProps) {
+export default function App({
+	locale,
+	localeUrls,
+	heroImage,
+	showcaseImage,
+}: AppProps) {
 	return (
-		<I18nProvider>
-			<Navbar />
+		<I18nProvider locale={locale}>
+			<Navbar localeUrls={localeUrls} />
 			<main>
 				<Hero image={heroImage} />
 				<Features />

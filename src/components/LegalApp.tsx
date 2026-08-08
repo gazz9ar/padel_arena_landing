@@ -1,15 +1,19 @@
-import { I18nProvider } from '@/i18n/i18n';
+import { I18nProvider, type Locale } from '@/i18n/i18n';
 import Navbar from './Navbar';
 import Legal from './Legal';
 import Footer from './Footer';
 import type { LegalDocumentKey } from '@/data/legal';
 
-export default function LegalApp({ doc }: { doc: LegalDocumentKey }) {
+interface LegalAppProps {
+	doc: LegalDocumentKey;
+	locale: Locale;
+	localeUrls: Record<Locale, string>;
+}
+
+export default function LegalApp({ doc, locale, localeUrls }: LegalAppProps) {
 	return (
-		<I18nProvider
-			titleKey={doc === 'privacy' ? 'privacyTitle' : 'termsTitle'}
-		>
-			<Navbar />
+		<I18nProvider locale={locale}>
+			<Navbar localeUrls={localeUrls} />
 			<main>
 				<Legal doc={doc} />
 			</main>

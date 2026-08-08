@@ -1,12 +1,17 @@
-import { I18nProvider } from '@/i18n/i18n';
+import { I18nProvider, type Locale } from '@/i18n/i18n';
 import Navbar from './Navbar';
 import Coaching from './Coaching';
 import Footer from './Footer';
 
-export default function CoachingApp() {
+interface CoachingAppProps {
+	locale: Locale;
+	localeUrls: Record<Locale, string>;
+}
+
+export default function CoachingApp({ locale, localeUrls }: CoachingAppProps) {
 	return (
-		<I18nProvider titleKey="coachingTitle">
-			<Navbar />
+		<I18nProvider locale={locale}>
+			<Navbar localeUrls={localeUrls} />
 			<main>
 				<Coaching />
 			</main>

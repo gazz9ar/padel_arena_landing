@@ -1,11 +1,4 @@
-import {
-	createContext,
-	useContext,
-	useState,
-	useCallback,
-	useEffect,
-	type ReactNode,
-} from 'react';
+import { createContext, useContext, type ReactNode } from 'react';
 import en from './en.json';
 import es from './es.json';
 import nl from './nl.json';
@@ -13,6 +6,8 @@ import nl from './nl.json';
 export type Locale = 'en' | 'es' | 'nl';
 
 const translations = { en, es, nl } as const;
+
+export const locales: Locale[] = ['en', 'nl', 'es'];
 
 export const localeLabels: Record<Locale, string> = {
 	en: 'EN',
@@ -26,51 +21,45 @@ export const localeNames: Record<Locale, string> = {
 	nl: 'NL (Nederlands)',
 };
 
-type Translations = typeof en;
+export type Translations = typeof en;
+
+/** Translation table for a locale — usable from React and .astro frontmatter. */
+export function getT(locale: Locale): Translations {
+	return translations[locale] as Translations;
+}
+
+/**
+ * Prefix a site-internal path with the locale segment ('/faq' → '/nl/faq').
+ * The default locale lives at the root. Hash-only home anchors are supported
+ * ('/#features' → '/nl/#features').
+ */
+export function localePath(locale: Locale, path: string): string {
+	if (locale === 'en') return path;
+	if (path === '/') return `/${locale}`;
+	if (path.startsWith('/#')) return `/${locale}/${path.slice(1)}`;
+	return `/${locale}${path}`;
+}
 
 interface I18nContextValue {
 	locale: Locale;
-	setLocale: (locale: Locale) => void;
 	t: Translations;
 }
 
 const I18nContext = createContext<I18nContextValue | null>(null);
 
-function getInitialLocale(): Locale {
-	if (typeof window === 'undefined') return 'en';
-	const stored = localStorage.getItem('padel-arena-lang');
-	if (stored && stored in translations) return stored as Locale;
-
-	const browserLang = navigator.language.toLowerCase();
-	if (browserLang.startsWith('es')) return 'es';
-	if (browserLang.startsWith('nl')) return 'nl';
-	return 'en';
-}
-
+/**
+ * Locale is fixed per route (one build per locale) — switching languages is a
+ * plain navigation, so there is no client state, storage, or head mutation.
+ */
 export function I18nProvider({
+	locale,
 	children,
-	titleKey = 'homeTitle',
 }: {
+	locale: Locale;
 	children: ReactNode;
-	titleKey?: keyof Translations['meta'];
 }) {
-	const [locale, setLocaleState] = useState<Locale>(getInitialLocale);
-
-	const setLocale = useCallback((newLocale: Locale) => {
-		setLocaleState(newLocale);
-		localStorage.setItem('padel-arena-lang', newLocale);
-		document.documentElement.lang = newLocale === 'es' ? 'es-AR' : newLocale;
-	}, []);
-
-	const t = translations[locale];
-
-	useEffect(() => {
-		document.title = t.meta[titleKey];
-		document.documentElement.lang = locale === 'es' ? 'es-AR' : locale;
-	}, [t, titleKey, locale]);
-
 	return (
-		<I18nContext.Provider value={{ locale, setLocale, t }}>
+		<I18nContext.Provider value={{ locale, t: getT(locale) }}>
 			{children}
 		</I18nContext.Provider>
 	);

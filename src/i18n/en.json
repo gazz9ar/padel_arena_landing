@@ -1,10 +1,13 @@
 {
 	"meta": {
 		"homeTitle": "Padel Arena | Find Coaches, Learn, Play",
+		"homeDescription": "Padel Arena connects padel players directly with independent coaches — book lessons at fair prices, find partners at your level, and track your progress. No club middlemen.",
 		"coachingTitle": "Become a Coach — Padel Arena",
+		"coachingDescription": "Start coaching on Padel Arena in a few simple steps. Set your rates, availability, and get paid directly through the app.",
 		"privacyTitle": "Privacy Policy — Padel Arena",
 		"termsTitle": "Terms & Conditions — Padel Arena",
-		"faqTitle": "FAQ — Padel Arena"
+		"faqTitle": "FAQ — Padel Arena",
+		"faqDescription": "Answers about booking coaches, joining matches, payments and refunds, coach subscriptions, and how Padel Arena handles your data."
 	},
 	"nav": {
 		"features": "Features",

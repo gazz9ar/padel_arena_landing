@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FaqApp from '../components/FaqApp';
+import { getT, locales, localePath, type Locale } from '../i18n/i18n';
+import { breadcrumbSchema } from '../lib/schema';
+
+const locale = (Astro.currentLocale ?? 'en') as Locale;
+const t = getT(locale);
+const localeUrls = Object.fromEntries(
+	locales.map((l) => [l, localePath(l, '/faq')]),
+) as Record<Locale, string>;
+
+// The structured data mirrors the page copy, without the [label](href) syntax.
+const stripLinks = (text: string) =>
+	text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+
+const faqSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'FAQPage',
+	mainEntity: t.faq.categories.flatMap((category) =>
+		category.items.map((item) => ({
+			'@type': 'Question',
+			name: item.q,
+			acceptedAnswer: {
+				'@type': 'Answer',
+				text: stripLinks(item.a),
+			},
+		})),
+	),
+};
+
+const breadcrumbs = breadcrumbSchema([
+	{ name: 'Home', path: localePath(locale, '/') },
+	{ name: 'FAQ', path: localePath(locale, '/faq') },
+]);
+---
+
+<Layout title={t.meta.faqTitle} description={t.meta.faqDescription}>
+	<script
+		type="application/ld+json"
+		is:inline
+		slot="head"
+		set:html={JSON.stringify([faqSchema, breadcrumbs])}
+	/>
+	<FaqApp client:load locale={locale} localeUrls={localeUrls} />
+</Layout>

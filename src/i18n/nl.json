@@ -1,10 +1,13 @@
 {
 	"meta": {
 		"homeTitle": "Padel Arena | Vind Coaches, Leer, Speel",
+		"homeDescription": "Padel Arena verbindt padelspelers rechtstreeks met onafhankelijke padelcoaches — boek padellessen voor een eerlijke prijs, vind spelers van jouw niveau en volg je voortgang. Zonder tussenkomst van clubs.",
 		"coachingTitle": "Word Coach — Padel Arena",
+		"coachingDescription": "Begin in een paar simpele stappen met coachen op Padel Arena. Bepaal je tarieven en beschikbaarheid en word rechtstreeks betaald via de app.",
 		"privacyTitle": "Privacybeleid — Padel Arena",
 		"termsTitle": "Algemene Voorwaarden — Padel Arena",
-		"faqTitle": "Veelgestelde Vragen — Padel Arena"
+		"faqTitle": "Veelgestelde Vragen — Padel Arena",
+		"faqDescription": "Antwoorden over het boeken van coaches, meedoen aan wedstrijden, betalingen en terugbetalingen, coach-abonnementen en hoe Padel Arena met je gegevens omgaat."
 	},
 	"nav": {
 		"features": "Functies",

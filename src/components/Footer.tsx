@@ -1,9 +1,9 @@
-import { useI18n } from '@/i18n/i18n';
+import { useI18n, localePath } from '@/i18n/i18n';
 
 const APP_URL = 'https://app.padelxarena.com';
 
 export default function Footer() {
-	const { t } = useI18n();
+	const { t, locale } = useI18n();
 
 	return (
 		<footer className="border-t border-white/5 bg-[#0a0a14] py-12">
@@ -11,12 +11,15 @@ export default function Footer() {
 				<div className="grid grid-cols-1 gap-8 md:grid-cols-4">
 					<div className="md:col-span-2">
 						<a
-							href="/"
+							href={localePath(locale, '/')}
 							className="mb-4 inline-flex items-center gap-3"
 						>
 							<img
 								src="/assets/logo.png"
 								alt="Padel Arena"
+								width="32"
+								height="32"
+								loading="lazy"
 								className="h-8 w-8"
 							/>
 							<span className="text-lg font-bold text-white">
@@ -39,7 +42,7 @@ export default function Footer() {
 						<ul className="space-y-3">
 							<li>
 								<a
-									href="/#features"
+									href={localePath(locale, '/#features')}
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
 									{t.footer.features}
@@ -47,7 +50,7 @@ export default function Footer() {
 							</li>
 							<li>
 								<a
-									href="/#how-it-works"
+									href={localePath(locale, '/#how-it-works')}
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
 									{t.footer.howItWorks}
@@ -63,7 +66,7 @@ export default function Footer() {
 							</li>
 							<li>
 								<a
-									href="/faq"
+									href={localePath(locale, '/faq')}
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
 									{t.footer.faq}
