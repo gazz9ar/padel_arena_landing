@@ -1,15 +1,22 @@
-import { motion } from 'framer-motion';
-import { useI18n } from '@/i18n/i18n';
 import {
 	legalDocuments,
 	type LegalBlock,
 	type LegalDocumentKey,
 } from '@/data/legal';
+import type { Locale } from '@/i18n/locales';
+import type { Translations } from '@/i18n/translations';
 
 // Emails and bare domains inside the legal copy become links.
 const LINK_SOURCE = '[\\w.+-]+@[\\w.-]+\\.\\w+|www\\.[\\w.-]+\\.\\w+';
 const LINK_SPLIT = new RegExp(`(${LINK_SOURCE})`, 'g');
 const LINK_MATCH = new RegExp(`^(?:${LINK_SOURCE})$`);
+
+interface LegalProps {
+	doc: LegalDocumentKey;
+	locale: Locale;
+	t: Translations['legal'];
+	labels: { privacy: string; terms: string };
+}
 
 function linkify(text: string) {
 	return text.split(LINK_SPLIT).map((part, index) => {
@@ -64,8 +71,9 @@ function Block({ block }: { block: LegalBlock }) {
 	);
 }
 
-export default function Legal({ doc }: { doc: LegalDocumentKey }) {
-	const { t, locale } = useI18n();
+// Server-rendered only (no client directive): legal text ships as pure HTML —
+// no scroll-reveal animations, so the document JS never reaches the client.
+export default function Legal({ doc, locale, t, labels }: LegalProps) {
 	const legalDoc = legalDocuments[doc];
 	const other = doc === 'privacy' ? 'terms' : 'privacy';
 
@@ -79,25 +87,21 @@ export default function Legal({ doc }: { doc: LegalDocumentKey }) {
 				</div>
 
 				<div className="relative mx-auto max-w-3xl px-6">
-					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						animate={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.6 }}
-					>
+					<div className="animate-hero-fade-up">
 						<h1 className="mb-4 text-4xl font-bold sm:text-5xl">
 							<span className="bg-gradient-to-r from-[#00ffaa] via-[#00bfff] to-[#9b4dff] bg-clip-text text-transparent">
 								{legalDoc.title}
 							</span>
 						</h1>
 						<p className="text-sm text-gray-500">
-							{t.legal.lastUpdated} {legalDoc.lastUpdated}
+							{t.lastUpdated} {legalDoc.lastUpdated}
 						</p>
 						{locale !== 'en' && (
 							<p className="mt-4 rounded-xl border border-white/10 bg-[#12121e] px-4 py-3 text-sm text-gray-400">
-								{t.legal.englishNote}
+								{t.englishNote}
 							</p>
 						)}
-					</motion.div>
+					</div>
 				</div>
 			</section>
 
@@ -106,20 +110,14 @@ export default function Legal({ doc }: { doc: LegalDocumentKey }) {
 				<div className="mx-auto max-w-3xl px-6">
 					<div className="space-y-12">
 						{legalDoc.sections.map((section) => (
-							<motion.div
-								key={section.title}
-								initial={{ opacity: 0, y: 24 }}
-								whileInView={{ opacity: 1, y: 0 }}
-								viewport={{ once: true, margin: '-60px' }}
-								transition={{ duration: 0.5 }}
-							>
+							<div key={section.title}>
 								<h2 className="mb-4 text-xl font-bold text-white md:text-2xl">
 									{section.title}
 								</h2>
 								{section.blocks.map((block, index) => (
 									<Block key={index} block={block} />
 								))}
-							</motion.div>
+							</div>
 						))}
 					</div>
 
@@ -129,8 +127,8 @@ export default function Legal({ doc }: { doc: LegalDocumentKey }) {
 							className="text-sm text-gray-500 transition-colors hover:text-[#00ffaa]"
 						>
 							{other === 'terms'
-								? t.footer.terms
-								: t.footer.privacy}{' '}
+								? labels.terms
+								: labels.privacy}{' '}
 							&rarr;
 						</a>
 					</div>

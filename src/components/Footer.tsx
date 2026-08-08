@@ -1,10 +1,15 @@
-import { useI18n, localePath } from '@/i18n/i18n';
+import { localePath, type Locale } from '@/i18n/locales';
+import type { Translations } from '@/i18n/translations';
 
 const APP_URL = 'https://app.padelxarena.com';
 
-export default function Footer() {
-	const { t, locale } = useI18n();
+interface FooterProps {
+	locale: Locale;
+	t: Translations['footer'];
+}
 
+// Server-rendered only (no client directive) — keep free of hooks/handlers.
+export default function Footer({ locale, t }: FooterProps) {
 	return (
 		<footer className="border-t border-white/5 bg-[#0a0a14] py-12">
 			<div className="mx-auto max-w-7xl px-6">
@@ -24,20 +29,17 @@ export default function Footer() {
 							/>
 							<span className="text-lg font-bold text-white">
 								Padel
-								<span className="text-[#00ffaa]">
-									{' '}
-									Arena
-								</span>
+								<span className="text-[#00ffaa]"> Arena</span>
 							</span>
 						</a>
 						<p className="max-w-sm text-sm leading-relaxed text-gray-500">
-							{t.footer.description}
+							{t.description}
 						</p>
 					</div>
 
 					<div>
 						<h4 className="mb-4 text-sm font-semibold uppercase tracking-wider text-gray-400">
-							{t.footer.platform}
+							{t.platform}
 						</h4>
 						<ul className="space-y-3">
 							<li>
@@ -45,7 +47,7 @@ export default function Footer() {
 									href={localePath(locale, '/#features')}
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
-									{t.footer.features}
+									{t.features}
 								</a>
 							</li>
 							<li>
@@ -53,7 +55,7 @@ export default function Footer() {
 									href={localePath(locale, '/#how-it-works')}
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
-									{t.footer.howItWorks}
+									{t.howItWorks}
 								</a>
 							</li>
 							<li>
@@ -61,7 +63,7 @@ export default function Footer() {
 									href={`${APP_URL}/login`}
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
-									{t.footer.signUp}
+									{t.signUp}
 								</a>
 							</li>
 							<li>
@@ -69,7 +71,7 @@ export default function Footer() {
 									href={localePath(locale, '/faq')}
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
-									{t.footer.faq}
+									{t.faq}
 								</a>
 							</li>
 						</ul>
@@ -77,7 +79,7 @@ export default function Footer() {
 
 					<div>
 						<h4 className="mb-4 text-sm font-semibold uppercase tracking-wider text-gray-400">
-							{t.footer.legal}
+							{t.legal}
 						</h4>
 						<ul className="space-y-3">
 							<li>
@@ -85,7 +87,7 @@ export default function Footer() {
 									href="/privacy"
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
-									{t.footer.privacy}
+									{t.privacy}
 								</a>
 							</li>
 							<li>
@@ -93,7 +95,7 @@ export default function Footer() {
 									href="/terms"
 									className="text-sm text-gray-500 transition-colors hover:text-white"
 								>
-									{t.footer.terms}
+									{t.terms}
 								</a>
 							</li>
 						</ul>
@@ -102,8 +104,7 @@ export default function Footer() {
 
 				<div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/5 pt-8 md:flex-row">
 					<p className="text-xs text-gray-600">
-						&copy; {new Date().getFullYear()}{' '}
-						{t.footer.rights}
+						&copy; {new Date().getFullYear()} {t.rights}
 					</p>
 					<div className="flex gap-6">
 						<a

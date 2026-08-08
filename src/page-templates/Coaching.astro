@@ -1,7 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import CoachingApp from '../components/CoachingApp';
-import { getT, locales, localePath, type Locale } from '../i18n/i18n';
+import Navbar from '../components/Navbar';
+import Coaching from '../components/Coaching';
+import Footer from '../components/Footer';
+import { locales, localePath, type Locale } from '../i18n/locales';
+import { getT } from '../i18n/translations';
 import { breadcrumbSchema } from '../lib/schema';
 
 const locale = (Astro.currentLocale ?? 'en') as Locale;
@@ -23,5 +26,9 @@ const breadcrumbs = breadcrumbSchema([
 		slot="head"
 		set:html={JSON.stringify(breadcrumbs)}
 	/>
-	<CoachingApp client:load locale={locale} localeUrls={localeUrls} />
+	<Navbar client:load locale={locale} localeUrls={localeUrls} t={t.nav} />
+	<main>
+		<Coaching client:visible t={t.coaching} />
+	</main>
+	<Footer locale={locale} t={t.footer} />
 </Layout>

@@ -1,8 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import FaqApp from '../components/FaqApp';
-import { getT, locales, localePath, type Locale } from '../i18n/i18n';
+import Navbar from '../components/Navbar';
+import Faq from '../components/Faq';
+import Footer from '../components/Footer';
+import { locales, localePath, type Locale } from '../i18n/locales';
+import { getT } from '../i18n/translations';
 import { breadcrumbSchema } from '../lib/schema';
+import { CONTACT_EMAIL } from '../data/legal';
 
 const locale = (Astro.currentLocale ?? 'en') as Locale;
 const t = getT(locale);
@@ -42,5 +46,9 @@ const breadcrumbs = breadcrumbSchema([
 		slot="head"
 		set:html={JSON.stringify([faqSchema, breadcrumbs])}
 	/>
-	<FaqApp client:load locale={locale} localeUrls={localeUrls} />
+	<Navbar client:load locale={locale} localeUrls={localeUrls} t={t.nav} />
+	<main>
+		<Faq client:load t={t.faq} contactEmail={CONTACT_EMAIL} />
+	</main>
+	<Footer locale={locale} t={t.footer} />
 </Layout>

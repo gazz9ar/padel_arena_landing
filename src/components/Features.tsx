@@ -1,7 +1,11 @@
-import { motion } from 'framer-motion';
+import { MotionProvider, m } from '@/lib/motion';
 import { cn } from '@/lib/utils';
 import { GlowingEffect } from './GlowingEffect';
-import { useI18n } from '@/i18n/i18n';
+import type { Translations } from '@/i18n/translations';
+
+interface FeaturesProps {
+	t: Translations['features'];
+}
 
 interface FeatureCardProps {
 	icon: React.ReactNode;
@@ -19,7 +23,7 @@ function FeatureCard({
 	index,
 }: FeatureCardProps) {
 	return (
-		<motion.div
+		<m.div
 			className={cn('relative h-full min-h-[280px]', className)}
 			initial={{ opacity: 0, y: 30 }}
 			whileInView={{ opacity: 1, y: 0 }}
@@ -58,7 +62,7 @@ function FeatureCard({
 					</div>
 				</div>
 			</div>
-		</motion.div>
+		</m.div>
 	);
 }
 
@@ -121,49 +125,49 @@ const WalletIcon = () => (
 
 const icons = [<CoachIcon />, <PlayersIcon />, <RankingIcon />, <WalletIcon />];
 
-export default function Features() {
-	const { t } = useI18n();
-
+export default function Features({ t }: FeaturesProps) {
 	return (
-		<section
-			id="features"
-			className="relative bg-[#0a0a14] py-24 md:py-32"
-		>
-			<div className="mx-auto max-w-7xl px-6">
-				<motion.div
-					className="mb-16 text-center"
-					initial={{ opacity: 0, y: -20 }}
-					whileInView={{ opacity: 1, y: 0 }}
-					viewport={{ once: true }}
-					transition={{ duration: 0.6 }}
-				>
-					<span className="mb-4 inline-block text-sm font-medium uppercase tracking-widest text-[#00ffaa]">
-						{t.features.label}
-					</span>
-					<h2 className="mb-4 text-4xl font-bold text-white md:text-5xl">
-						{t.features.title1}
-						<br />
-						<span className="bg-gradient-to-r from-[#00ffaa] to-[#9b4dff] bg-clip-text text-transparent">
-							{t.features.title2}
+		<MotionProvider>
+			<section
+				id="features"
+				className="relative bg-[#0a0a14] py-24 md:py-32"
+			>
+				<div className="mx-auto max-w-7xl px-6">
+					<m.div
+						className="mb-16 text-center"
+						initial={{ opacity: 0, y: -20 }}
+						whileInView={{ opacity: 1, y: 0 }}
+						viewport={{ once: true }}
+						transition={{ duration: 0.6 }}
+					>
+						<span className="mb-4 inline-block text-sm font-medium uppercase tracking-widest text-[#00ffaa]">
+							{t.label}
 						</span>
-					</h2>
-					<p className="mx-auto max-w-2xl text-lg text-gray-400">
-						{t.features.subtitle}
-					</p>
-				</motion.div>
+						<h2 className="mb-4 text-4xl font-bold text-white md:text-5xl">
+							{t.title1}
+							<br />
+							<span className="bg-gradient-to-r from-[#00ffaa] to-[#9b4dff] bg-clip-text text-transparent">
+								{t.title2}
+							</span>
+						</h2>
+						<p className="mx-auto max-w-2xl text-lg text-gray-400">
+							{t.subtitle}
+						</p>
+					</m.div>
 
-				<div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-					{t.features.cards.map((card, index) => (
-						<FeatureCard
-							key={index}
-							index={index}
-							icon={icons[index]}
-							title={card.title}
-							description={card.description}
-						/>
-					))}
+					<div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+						{t.cards.map((card, index) => (
+							<FeatureCard
+								key={index}
+								index={index}
+								icon={icons[index]}
+								title={card.title}
+								description={card.description}
+							/>
+						))}
+					</div>
 				</div>
-			</div>
-		</section>
+			</section>
+		</MotionProvider>
 	);
 }

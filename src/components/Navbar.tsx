@@ -1,19 +1,20 @@
 import { useState, useRef, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
 import {
-	useI18n,
 	locales,
 	localeLabels,
 	localeNames,
 	localePath,
 	type Locale,
-} from '@/i18n/i18n';
+} from '@/i18n/locales';
+import type { Translations } from '@/i18n/translations';
 
 const APP_URL = 'https://app.padelxarena.com';
 
 interface NavbarProps {
+	locale: Locale;
 	/** Current page's URL in every locale — switching language is a navigation. */
 	localeUrls: Record<Locale, string>;
+	t: Translations['nav'];
 }
 
 function GlobeIcon({ className }: { className?: string }) {
@@ -44,13 +45,7 @@ function LangDropdown({
 	localeUrls: Record<Locale, string>;
 }) {
 	return (
-		<motion.div
-			initial={{ opacity: 0, y: -8 }}
-			animate={{ opacity: 1, y: 0 }}
-			exit={{ opacity: 0, y: -8 }}
-			transition={{ duration: 0.15 }}
-			className="absolute right-0 top-full mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#12121e] shadow-xl"
-		>
+		<div className="animate-fade-in-down absolute right-0 top-full mt-2 overflow-hidden rounded-xl border border-white/10 bg-[#12121e] shadow-xl">
 			{locales.map((l) => (
 				<a
 					key={l}
@@ -64,12 +59,13 @@ function LangDropdown({
 					<span>{localeNames[l]}</span>
 				</a>
 			))}
-		</motion.div>
+		</div>
 	);
 }
 
-export default function Navbar({ localeUrls }: NavbarProps) {
-	const { t, locale } = useI18n();
+// The always-hydrated island on every page — keep it free of framer-motion so
+// the critical JS path stays react-dom + this file only.
+export default function Navbar({ locale, localeUrls, t }: NavbarProps) {
 	const [mobileOpen, setMobileOpen] = useState(false);
 	const [langOpen, setLangOpen] = useState(false);
 	const desktopLangRef = useRef<HTMLDivElement>(null);
@@ -92,10 +88,10 @@ export default function Navbar({ localeUrls }: NavbarProps) {
 	}, []);
 
 	const navLinks = [
-		{ label: t.nav.features, href: localePath(locale, '/#features') },
-		{ label: t.nav.howItWorks, href: localePath(locale, '/#how-it-works') },
-		{ label: t.nav.coaches, href: localePath(locale, '/coaching') },
-		{ label: t.nav.community, href: localePath(locale, '/#community') },
+		{ label: t.features, href: localePath(locale, '/#features') },
+		{ label: t.howItWorks, href: localePath(locale, '/#how-it-works') },
+		{ label: t.coaches, href: localePath(locale, '/coaching') },
+		{ label: t.community, href: localePath(locale, '/#community') },
 	];
 
 	return (
@@ -157,27 +153,25 @@ export default function Navbar({ localeUrls }: NavbarProps) {
 							</svg>
 						</button>
 
-						<AnimatePresence>
-							{langOpen && (
-								<LangDropdown
-									locale={locale}
-									localeUrls={localeUrls}
-								/>
-							)}
-						</AnimatePresence>
+						{langOpen && (
+							<LangDropdown
+								locale={locale}
+								localeUrls={localeUrls}
+							/>
+						)}
 					</div>
 
 					<a
 						href={`${APP_URL}/login`}
 						className="text-sm font-medium text-white transition-colors hover:text-[#00ffaa]"
 					>
-						{t.nav.logIn}
+						{t.logIn}
 					</a>
 					<a
 						href={`${APP_URL}/login`}
 						className="rounded-full bg-[#00ffaa] px-5 py-2.5 text-sm font-semibold text-[#0a0a14] transition-all hover:bg-[#00ffaa]/90 hover:shadow-[0_0_20px_rgba(0,255,170,0.4)]"
 					>
-						{t.nav.getStarted}
+						{t.getStarted}
 					</a>
 				</div>
 
@@ -196,14 +190,12 @@ export default function Navbar({ localeUrls }: NavbarProps) {
 							</span>
 						</button>
 
-						<AnimatePresence>
-							{langOpen && (
-								<LangDropdown
-									locale={locale}
-									localeUrls={localeUrls}
-								/>
-							)}
-						</AnimatePresence>
+						{langOpen && (
+							<LangDropdown
+								locale={locale}
+								localeUrls={localeUrls}
+							/>
+						)}
 					</div>
 
 					<button
@@ -238,42 +230,35 @@ export default function Navbar({ localeUrls }: NavbarProps) {
 				</div>
 			</div>
 
-			<AnimatePresence>
-				{mobileOpen && (
-					<motion.div
-						initial={{ height: 0, opacity: 0 }}
-						animate={{ height: 'auto', opacity: 1 }}
-						exit={{ height: 0, opacity: 0 }}
-						className="overflow-hidden border-t border-white/5 bg-[#0a0a14]/95 backdrop-blur-xl md:hidden"
-					>
-						<div className="flex flex-col gap-4 px-6 py-6">
-							{navLinks.map((link) => (
-								<a
-									key={link.href}
-									href={link.href}
-									className="text-base text-gray-300 transition-colors hover:text-white"
-									onClick={() => setMobileOpen(false)}
-								>
-									{link.label}
-								</a>
-							))}
-							<hr className="border-white/10" />
+			{mobileOpen && (
+				<div className="animate-fade-in-down overflow-hidden border-t border-white/5 bg-[#0a0a14]/95 backdrop-blur-xl md:hidden">
+					<div className="flex flex-col gap-4 px-6 py-6">
+						{navLinks.map((link) => (
 							<a
-								href={`${APP_URL}/login`}
-								className="text-base font-medium text-white"
+								key={link.href}
+								href={link.href}
+								className="text-base text-gray-300 transition-colors hover:text-white"
+								onClick={() => setMobileOpen(false)}
 							>
-								{t.nav.logIn}
+								{link.label}
 							</a>
-							<a
-								href={`${APP_URL}/login`}
-								className="rounded-full bg-[#00ffaa] px-5 py-3 text-center text-base font-semibold text-[#0a0a14]"
-							>
-								{t.nav.getStarted}
-							</a>
-						</div>
-					</motion.div>
-				)}
-			</AnimatePresence>
+						))}
+						<hr className="border-white/10" />
+						<a
+							href={`${APP_URL}/login`}
+							className="text-base font-medium text-white"
+						>
+							{t.logIn}
+						</a>
+						<a
+							href={`${APP_URL}/login`}
+							className="rounded-full bg-[#00ffaa] px-5 py-3 text-center text-base font-semibold text-[#0a0a14]"
+						>
+							{t.getStarted}
+						</a>
+					</div>
+				</div>
+			)}
 		</nav>
 	);
 }

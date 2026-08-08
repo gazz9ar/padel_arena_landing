@@ -63,9 +63,27 @@
 	animation-delay: var(--hero-delay, 0s);
 }
 
+/* Navbar dropdown/menu entrance — CSS so the always-loaded navbar island
+   doesn't need framer-motion at all. */
+@keyframes fade-in-down {
+	from {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+.animate-fade-in-down {
+	animation: fade-in-down 0.15s ease-out both;
+}
+
 @media (prefers-reduced-motion: reduce) {
 	.animate-hero-zoom,
-	.animate-hero-fade-up {
+	.animate-hero-fade-up,
+	.animate-fade-in-down {
 		animation: none;
 	}
 }

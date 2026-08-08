@@ -1,18 +1,19 @@
-import type { CSSProperties } from 'react';
-import { useI18n } from '@/i18n/i18n';
+﻿import type { CSSProperties } from 'react';
+import type { Translations } from '@/i18n/translations';
 import type { PictureImage } from '@/lib/images';
 
 const APP_URL = 'https://app.padelxarena.com';
 
 interface HeroProps {
+	t: Translations['hero'];
 	image: PictureImage;
 }
 
 const delay = (s: number) => ({ '--hero-delay': `${s}s` }) as CSSProperties;
 
-export default function Hero({ image }: HeroProps) {
-	const { t } = useI18n();
-
+// Server-rendered only (no client directive) — this component must stay free
+// of hooks and event handlers so the hero ships zero JS.
+export default function Hero({ t, image }: HeroProps) {
 	return (
 		<section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#0a0a14]">
 			{/* LCP element: paints straight from SSR HTML — no JS, no opacity animation. */}
@@ -45,18 +46,18 @@ export default function Hero({ image }: HeroProps) {
 					<div className="animate-hero-fade-up" style={delay(0.1)}>
 						<h1 className="mb-6 text-5xl font-bold tracking-tight sm:text-6xl md:mb-8 md:text-8xl">
 							<span className="text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
-								{t.hero.title1}
+								{t.title1}
 							</span>
 							<br />
 							<span className="bg-gradient-to-r from-[#00ffaa] via-[#00ffaa] to-[#9b4dff] bg-clip-text text-transparent drop-shadow-[0_2px_20px_rgba(0,255,170,0.3)]">
-								{t.hero.title2}
+								{t.title2}
 							</span>
 						</h1>
 					</div>
 
 					<div className="animate-hero-fade-up" style={delay(0.25)}>
 						<p className="mx-auto mb-10 max-w-xl px-4 text-base font-light leading-relaxed tracking-wide text-white/70 drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)] sm:text-lg md:text-xl">
-							{t.hero.subtitle}
+							{t.subtitle}
 						</p>
 					</div>
 
@@ -68,14 +69,14 @@ export default function Hero({ image }: HeroProps) {
 							href={`${APP_URL}/login`}
 							className="group relative rounded-full bg-[#00ffaa] px-8 py-4 text-base font-semibold text-[#0a0a14] transition-all hover:shadow-[0_0_30px_rgba(0,255,170,0.5)]"
 						>
-							{t.hero.cta}
+							{t.cta}
 							<span className="absolute inset-0 rounded-full bg-white/20 opacity-0 transition-opacity group-hover:opacity-100" />
 						</a>
 						<a
 							href="#how-it-works"
 							className="rounded-full border border-white/30 bg-black/20 px-8 py-4 text-base font-medium text-white backdrop-blur-sm transition-all hover:border-white/50 hover:bg-white/10"
 						>
-							{t.hero.secondaryCta}
+							{t.secondaryCta}
 						</a>
 					</div>
 				</div>

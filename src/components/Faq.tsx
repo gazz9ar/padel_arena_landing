@@ -1,7 +1,11 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { useI18n } from '@/i18n/i18n';
-import { CONTACT_EMAIL } from '@/data/legal';
+import { MotionProvider, m } from '@/lib/motion';
+import type { Translations } from '@/i18n/translations';
+
+interface FaqProps {
+	t: Translations['faq'];
+	contactEmail: string;
+}
 
 // Answers may carry [label](href) links and bare emails; both become anchors.
 const RICH_SOURCE = '\\[[^\\]]+\\]\\([^)]+\\)|[\\w.+-]+@[\\w.-]+\\.\\w+';
@@ -103,36 +107,37 @@ function FaqItem({
 				</button>
 			</h3>
 
-			<AnimatePresence initial={false}>
-				{open && (
-					<motion.div
-						key="panel"
-						id={`${id}-panel`}
-						role="region"
-						aria-labelledby={`${id}-button`}
-						initial={{ height: 0, opacity: 0 }}
-						animate={{ height: 'auto', opacity: 1 }}
-						exit={{ height: 0, opacity: 0 }}
-						transition={{ duration: 0.25, ease: 'easeInOut' }}
-						className="overflow-hidden"
-					>
-						<p className="px-5 pb-5 text-base leading-relaxed text-gray-400 md:px-6 md:pb-6">
-							{renderRichText(answer)}
-						</p>
-					</motion.div>
-				)}
-			</AnimatePresence>
+			{/* Always mounted so every answer is part of the crawlable SSR HTML;
+			    the reveal is a CSS grid-template-rows transition. */}
+			<div
+				id={`${id}-panel`}
+				role="region"
+				aria-labelledby={`${id}-button`}
+				className="grid transition-[grid-template-rows] duration-300 ease-in-out"
+				style={{ gridTemplateRows: open ? '1fr' : '0fr' }}
+			>
+				<div
+					className="overflow-hidden"
+					style={{
+						visibility: open ? 'visible' : 'hidden',
+						transition: 'visibility 0.3s',
+					}}
+				>
+					<p className="px-5 pb-5 text-base leading-relaxed text-gray-400 md:px-6 md:pb-6">
+						{renderRichText(answer)}
+					</p>
+				</div>
+			</div>
 		</div>
 	);
 }
 
-export default function Faq() {
-	const { t } = useI18n();
+export default function Faq({ t, contactEmail }: FaqProps) {
 	const [openKey, setOpenKey] = useState<string | null>(null);
 
 	return (
-		<>
-			{/* Hero */}
+		<MotionProvider>
+			{/* Hero — CSS-only entrance so the h1 paints before hydration. */}
 			<section className="relative overflow-hidden bg-[#0a0a14] pt-32 pb-12 md:pt-40 md:pb-16">
 				<div className="absolute inset-0">
 					<div className="absolute left-1/4 top-0 h-72 w-72 rounded-full bg-[#00ffaa]/10 blur-[120px]" />
@@ -140,28 +145,24 @@ export default function Faq() {
 				</div>
 
 				<div className="relative mx-auto max-w-3xl px-6">
-					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						animate={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.6 }}
-					>
+					<div className="animate-hero-fade-up">
 						<span className="mb-5 inline-block rounded-full border border-white/10 bg-[#12121e] px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#00ffaa]">
-							{t.faq.badge}
+							{t.badge}
 						</span>
 						<h1 className="mb-4 text-4xl font-bold text-white sm:text-5xl">
-							{t.faq.title1}{' '}
+							{t.title1}{' '}
 							<span className="bg-gradient-to-r from-[#00ffaa] via-[#00bfff] to-[#9b4dff] bg-clip-text text-transparent">
-								{t.faq.title2}
+								{t.title2}
 							</span>
 						</h1>
 						<p className="text-base leading-relaxed text-gray-400 md:text-lg">
-							{t.faq.subtitle}
+							{t.subtitle}
 						</p>
 
 						{/* Category shortcuts */}
-						<nav aria-label={t.faq.jumpLabel} className="mt-8">
+						<nav aria-label={t.jumpLabel} className="mt-8">
 							<ul className="flex flex-wrap gap-2">
-								{t.faq.categories.map((category) => (
+								{t.categories.map((category) => (
 									<li key={category.id}>
 										<a
 											href={`#${category.id}`}
@@ -173,7 +174,7 @@ export default function Faq() {
 								))}
 							</ul>
 						</nav>
-					</motion.div>
+					</div>
 				</div>
 			</section>
 
@@ -181,13 +182,13 @@ export default function Faq() {
 			<section className="relative bg-[#0a0a14] pb-24 md:pb-32">
 				<div className="mx-auto max-w-3xl px-6">
 					<div className="space-y-14 md:space-y-16">
-						{t.faq.categories.map((category, categoryIndex) => {
+						{t.categories.map((category, categoryIndex) => {
 							const color =
 								categoryColors[
 									categoryIndex % categoryColors.length
 								];
 							return (
-								<motion.div
+								<m.div
 									key={category.id}
 									id={category.id}
 									className="scroll-mt-28"
@@ -230,13 +231,13 @@ export default function Faq() {
 											},
 										)}
 									</div>
-								</motion.div>
+								</m.div>
 							);
 						})}
 					</div>
 
 					{/* Contact */}
-					<motion.div
+					<m.div
 						className="mt-16 rounded-3xl border border-white/10 bg-[#12121e] p-8 text-center md:p-10"
 						initial={{ opacity: 0, y: 24 }}
 						whileInView={{ opacity: 1, y: 0 }}
@@ -244,23 +245,23 @@ export default function Faq() {
 						transition={{ duration: 0.5 }}
 					>
 						<h2 className="mb-3 text-2xl font-bold text-white md:text-3xl">
-							{t.faq.contactTitle}
+							{t.contactTitle}
 						</h2>
 						<p className="mx-auto mb-8 max-w-xl text-base leading-relaxed text-gray-400">
-							{t.faq.contactSubtitle}
+							{t.contactSubtitle}
 						</p>
 						<a
-							href={`mailto:${CONTACT_EMAIL}`}
+							href={`mailto:${contactEmail}`}
 							className="inline-block rounded-full bg-[#00ffaa] px-8 py-3.5 text-base font-semibold text-[#0a0a14] transition-all hover:shadow-[0_0_40px_rgba(0,255,170,0.5)]"
 						>
-							{t.faq.contactCta}
+							{t.contactCta}
 						</a>
 						<p className="mt-6 text-sm text-gray-500">
-							{renderRichText(t.faq.legalNote)}
+							{renderRichText(t.legalNote)}
 						</p>
-					</motion.div>
+					</m.div>
 				</div>
 			</section>
-		</>
+		</MotionProvider>
 	);
 }

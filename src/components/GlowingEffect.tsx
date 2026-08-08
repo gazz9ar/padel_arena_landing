@@ -109,6 +109,9 @@ export const GlowingEffect = memo(function GlowingEffect({
 
 	useEffect(() => {
 		if (disabled) return;
+		// Pointer-tracking glow only makes sense with a fine pointer; skip the
+		// scroll/pointermove listeners (and their per-frame work) on touch devices.
+		if (!window.matchMedia('(pointer: fine)').matches) return;
 
 		const handleScroll = () => handleMove();
 		const handlePointerMove = (e: PointerEvent) => handleMove(e);
@@ -164,7 +167,7 @@ export const GlowingEffect = memo(function GlowingEffect({
 						'glow h-full w-full rounded-[inherit]',
 						'after:content-[""] after:absolute after:inset-[calc(-1*var(--glowingeffect-border-width))] after:rounded-[inherit]',
 						'after:[border:var(--glowingeffect-border-width)_solid_transparent]',
-						'after:[background:var(--gradient)] after:[background-attachment:fixed]',
+						'after:[background:var(--gradient)]',
 						'after:opacity-[var(--active)] after:transition-opacity after:duration-500 after:ease-out',
 						'after:[mask-clip:padding-box,border-box]',
 						'after:[mask-composite:intersect]',
