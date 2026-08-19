@@ -19,9 +19,9 @@
 	},
 	"hero": {
 		"badge": "Now in Early Access",
-		"title1": "Play More Padel,",
-		"title2": "Pay Less",
-		"subtitle": "The direct connection between padel players and coaches. Play more, pay less — no club middlemen.",
+		"title1": "A New Way to",
+		"title2": "Coach & Learn",
+		"subtitle": "Train with real coaches during real matches — live feedback while you play, not just theory in a classroom.",
 		"cta": "Start Playing Free",
 		"secondaryCta": "See How It Works"
 	},
@@ -51,20 +51,20 @@
 	},
 	"howItWorks": {
 		"label": "How It Works",
-		"title1": "From Sign Up to",
-		"title2": "Your First Match",
+		"title1": "Not Your Average",
+		"title2": "Padel Lesson",
 		"steps": [
 			{
 				"title": "Create Your Profile",
-				"description": "Sign up for free with email or Google. Set your skill level, location, and whether you're a player, coach, or both."
+				"description": "Sign up for free and set your skill level, location, and goals."
 			},
 			{
-				"title": "Find & Connect",
-				"description": "Browse coaches with transparent rates or find players at your level. Book sessions directly — no club fees added on top."
+				"title": "Bring a Coach Into the Game",
+				"description": "Book a coach to play alongside you or watch from the sidelines during your match — real conditions, real pressure."
 			},
 			{
-				"title": "Play & Improve",
-				"description": "Show up, play, and track your progress. Rate your experience and build your padel network match after match."
+				"title": "Improve as You Play",
+				"description": "Get live tips during the match and a personalized breakdown of your game once it's over."
 			}
 		]
 	},

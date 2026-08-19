@@ -19,9 +19,9 @@
 	},
 	"hero": {
 		"badge": "Acceso Anticipado",
-		"title1": "Jugá Más Pádel,",
-		"title2": "Pagá Menos",
-		"subtitle": "La conexión directa entre jugadores y coaches de pádel. Jugá más, pagá menos — sin intermediarios.",
+		"title1": "Una Nueva Forma de",
+		"title2": "Entrenar y Aprender",
+		"subtitle": "Entrená con coaches reales durante partidos reales — feedback en vivo mientras jugás, no solo teoría en una clase.",
 		"cta": "Empezá Gratis",
 		"secondaryCta": "Ver Cómo Funciona"
 	},
@@ -51,20 +51,20 @@
 	},
 	"howItWorks": {
 		"label": "Cómo Funciona",
-		"title1": "Del Registro a",
-		"title2": "Tu Primer Partido",
+		"title1": "No Es Una Clase",
+		"title2": "Convencional",
 		"steps": [
 			{
 				"title": "Creá Tu Perfil",
-				"description": "Registrate gratis con email o Google. Configurá tu nivel, ubicación y si sos jugador, coach o ambos."
+				"description": "Registrate gratis y configurá tu nivel, ubicación y objetivos."
 			},
 			{
-				"title": "Encontrá y Conectá",
-				"description": "Buscá coaches con tarifas transparentes o encontrá jugadores de tu nivel. Reservá sesiones directo — sin cuotas extra."
+				"title": "Sumá un Coach al Partido",
+				"description": "Reservá un coach para que juegue con vos o mire desde afuera durante tu partido — condiciones reales, presión real."
 			},
 			{
-				"title": "Jugá y Mejorá",
-				"description": "Presentate, jugá y seguí tu progreso. Calificá tu experiencia y construí tu red de pádel partido a partido."
+				"title": "Mejorá Mientras Jugás",
+				"description": "Recibí consejos en vivo durante el partido y un análisis personalizado de tu juego al terminar."
 			}
 		]
 	},

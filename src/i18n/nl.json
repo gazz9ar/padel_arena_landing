@@ -19,9 +19,9 @@
 	},
 	"hero": {
 		"badge": "Nu in Early Access",
-		"title1": "Meer Padel Spelen,",
-		"title2": "Minder Betalen",
-		"subtitle": "De directe verbinding tussen padelspelers en coaches. Meer spelen, minder betalen — zonder tussenpersonen.",
+		"title1": "Een Nieuwe Manier van",
+		"title2": "Coachen & Leren",
+		"subtitle": "Train met echte coaches tijdens echte wedstrijden — live feedback terwijl je speelt, niet alleen theorie in de les.",
 		"cta": "Start Gratis",
 		"secondaryCta": "Bekijk Hoe Het Werkt"
 	},
@@ -51,20 +51,20 @@
 	},
 	"howItWorks": {
 		"label": "Hoe Het Werkt",
-		"title1": "Van Aanmelding tot",
-		"title2": "Je Eerste Wedstrijd",
+		"title1": "Geen Gewone",
+		"title2": "Padelles",
 		"steps": [
 			{
 				"title": "Maak Je Profiel",
-				"description": "Meld je gratis aan met e-mail of Google. Stel je niveau, locatie in en of je speler, coach of beide bent."
+				"description": "Meld je gratis aan en stel je niveau, locatie en doelen in."
 			},
 			{
-				"title": "Vind & Verbind",
-				"description": "Blader door coaches met transparante tarieven of vind spelers op jouw niveau. Boek sessies direct — zonder extra clubkosten."
+				"title": "Breng een Coach in het Spel",
+				"description": "Boek een coach om met je mee te spelen of vanaf de zijlijn mee te kijken tijdens je wedstrijd — echte omstandigheden, echte druk."
 			},
 			{
-				"title": "Speel & Verbeter",
-				"description": "Kom opdagen, speel en volg je voortgang. Beoordeel je ervaring en bouw je padelnetwerk wedstrijd na wedstrijd."
+				"title": "Verbeter Terwijl Je Speelt",
+				"description": "Krijg live tips tijdens de wedstrijd en een persoonlijke analyse van je spel achteraf."
 			}
 		]
 	},
