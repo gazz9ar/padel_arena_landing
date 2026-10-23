@@ -20,7 +20,7 @@ export default function Footer({ locale, t }: FooterProps) {
 							className="mb-4 inline-flex items-center gap-3"
 						>
 							<img
-								src="/assets/logo.png"
+								src="/assets/logo.webp"
 								alt="Padel Arena"
 								width="32"
 								height="32"

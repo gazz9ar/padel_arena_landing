@@ -19,7 +19,7 @@ export const organizationSchema = {
 	'@type': 'Organization',
 	name: 'Padel Arena',
 	url: SITE,
-	logo: `${SITE}/assets/logo.png`,
+	logo: `${SITE}/assets/logo.webp`,
 	sameAs: ['https://www.instagram.com/padel.x.arena/'],
 };
 

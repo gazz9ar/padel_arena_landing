@@ -103,7 +103,7 @@ export default function Navbar({ locale, localeUrls, t }: NavbarProps) {
 					aria-label="Home"
 				>
 					<img
-						src="/assets/logo.png"
+						src="/assets/logo.webp"
 						alt="Padel Arena"
 						width="32"
 						height="32"
