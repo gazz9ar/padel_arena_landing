@@ -1,0 +1,43 @@
+---
+import { Picture } from 'astro:assets';
+import StoreBadges from '../site/StoreBadges.astro';
+import type { Translations } from '../../i18n/translations';
+import { LINKS } from '../../lib/links';
+import community from '../../assets/landing/cta-community.jpg';
+
+interface Props {
+	t: Translations;
+}
+
+const { t } = Astro.props;
+---
+
+<section class="relative isolate overflow-hidden border-t border-line bg-[#02050f]">
+	<Picture
+		src={community}
+		alt=""
+		formats={['avif', 'webp']}
+		widths={[640, 960, 1440]}
+		sizes="100vw"
+		loading="lazy"
+		class="absolute inset-0 -z-20 h-full w-full object-cover"
+	/>
+	<div class="absolute inset-0 -z-10 bg-[#0e1124]/75"></div>
+	<div class="absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-b from-transparent to-ink"></div>
+
+	<div class="mx-auto flex max-w-[1168px] flex-col items-center px-4 py-24 text-center md:px-6 md:py-32">
+		<h2 class="text-[2.75rem] font-bold leading-[1.04] tracking-[-0.045em] text-white md:text-[4rem]">
+			{t.cta.title1}
+			<span class="text-gradient block pb-1">{t.cta.title2}</span>
+		</h2>
+		<p class="mt-5 max-w-[42rem] text-lg text-[#d6d7e4] md:text-xl">{t.cta.subtitle}</p>
+		<div class="mt-8 flex flex-wrap justify-center gap-3">
+			<a href={LINKS.appLogin} class="btn btn-primary">{t.common.startPlaying}</a>
+			<a href={LINKS.becomeCoach} class="btn btn-ghost">{t.common.applyCoach}</a>
+			<a href={LINKS.clubPortal} class="btn btn-ghost">{t.common.registerClub}</a>
+		</div>
+		<div class="mt-6">
+			<StoreBadges t={t.common} />
+		</div>
+	</div>
+</section>

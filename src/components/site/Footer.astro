@@ -1,0 +1,77 @@
+---
+import { locales, localePath, type Locale } from '../../i18n/locales';
+import type { Translations } from '../../i18n/translations';
+import { LINKS } from '../../lib/links';
+
+interface Props {
+	locale: Locale;
+	t: Translations['footer'];
+	/** Home-page URL per locale for the language column. */
+	homeUrls?: Record<Locale, string>;
+}
+
+const { locale, t } = Astro.props;
+const homeUrls =
+	Astro.props.homeUrls ??
+	(Object.fromEntries(locales.map((l) => [l, localePath(l, '/')])) as Record<Locale, string>);
+const languageNames: Record<Locale, string> = { en: 'English', es: 'Español', nl: 'Nederlands' };
+const linkClass = 'text-[15px] text-muted hover:text-fg';
+---
+
+<footer class="bg-ink">
+	<div class="mx-auto max-w-[1248px] px-4 pb-10 pt-16 md:px-6">
+		<div class="grid gap-10 md:grid-cols-[1fr_auto]">
+			<div>
+				<a href={localePath(locale, '/')} class="inline-flex flex-col items-center gap-1" aria-label="Padel Arena — Home">
+					<img src="/assets/logo.webp" alt="" width="56" height="56" loading="lazy" decoding="async" class="h-14 w-14" />
+					<span class="text-xs font-bold tracking-wide text-brand">PADEL ARENA</span>
+				</a>
+				<p class="mt-4 max-w-[13rem] text-[15px] leading-relaxed text-muted">{t.tagline}</p>
+			</div>
+
+			<div class="grid grid-cols-2 gap-x-14 gap-y-10 sm:grid-cols-3">
+				<div>
+					<h2 class="mb-3 text-[15px] font-semibold text-fg">{t.platform}</h2>
+					<ul class="space-y-2.5">
+						<li><a class={linkClass} href={localePath(locale, '/#features')}>{t.features}</a></li>
+						<li><a class={linkClass} href={localePath(locale, '/#how-it-works')}>{t.howItWorks}</a></li>
+						<li><a class={linkClass} href={LINKS.appLogin}>{t.signUp}</a></li>
+						<li><a class={linkClass} href={localePath(locale, '/faq')}>{t.faq}</a></li>
+					</ul>
+				</div>
+				<div>
+					<h2 class="mb-3 text-[15px] font-semibold text-fg">{t.legal}</h2>
+					<ul class="space-y-2.5">
+						<li><a class={linkClass} href="/privacy">{t.privacy}</a></li>
+						<li><a class={linkClass} href="/terms">{t.terms}</a></li>
+						<li class="text-[15px] text-subtle">{t.englishOnly}</li>
+					</ul>
+				</div>
+				<div>
+					<h2 class="mb-3 text-[15px] font-semibold text-fg">{t.language}</h2>
+					<ul class="space-y-2.5">
+						{
+							locales
+								.slice()
+								.sort((a, b) => ['en', 'es', 'nl'].indexOf(a) - ['en', 'es', 'nl'].indexOf(b))
+								.map((l) => (
+									<li>
+										<a class={linkClass} href={homeUrls[l]} hreflang={l} lang={l}>
+											{languageNames[l]}
+										</a>
+									</li>
+								))
+						}
+					</ul>
+				</div>
+			</div>
+		</div>
+
+		<div class="mt-12 flex flex-col gap-3 border-t border-line pt-8 text-sm text-subtle sm:flex-row sm:items-center sm:justify-between">
+			<p>&copy; {new Date().getFullYear()} {t.rights}</p>
+			<a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" class="hover:text-fg">
+				Instagram · {LINKS.instagramHandle}
+			</a>
+		</div>
+	</div>
+</footer>

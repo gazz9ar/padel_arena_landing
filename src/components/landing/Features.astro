@@ -1,0 +1,44 @@
+---
+import Icon from '../site/Icon.astro';
+import type { Translations } from '../../i18n/translations';
+import { audienceConfig, type Audience } from '../../lib/audiences';
+
+interface Props {
+	audience: Audience;
+	t: Translations;
+}
+
+const { audience, t } = Astro.props;
+const copy = t.audiences[audience].features;
+const config = audienceConfig[audience];
+---
+
+<section id="features" class="border-t border-line bg-ink" style={`--accent:${config.accent}`}>
+	<div class="mx-auto grid max-w-[1168px] gap-12 px-4 py-20 md:px-6 md:py-28 lg:grid-cols-[5fr_7fr] lg:gap-16 lg:py-36">
+		<div>
+			<p class="eyebrow text-[var(--accent)]">{copy.eyebrow}</p>
+			<h2 class="mt-5 text-[2.5rem] font-bold leading-[1.08] tracking-[-0.035em] text-fg md:text-[3.25rem]">
+				{copy.title1}
+				<span class="block text-[var(--accent)]">{copy.title2}</span>
+			</h2>
+			<p class="mt-6 text-lg text-muted">{copy.subtitle}</p>
+			<a href={config.ctaHref} class="btn btn-primary mt-7">{t.common[config.ctaKey]}</a>
+		</div>
+
+		<ul class="border-b border-line">
+			{
+				copy.items.map((item, i) => (
+					<li class="flex gap-6 border-t border-line py-7">
+						<span class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-[var(--accent)]/70 bg-[var(--accent)]/15 text-[var(--accent)]">
+							<Icon name={config.featureIcons[i]} class="h-6 w-6" />
+						</span>
+						<div>
+							<h3 class="text-[1.375rem] font-semibold tracking-[-0.02em] text-fg">{item.title}</h3>
+							<p class="mt-2 text-base leading-relaxed text-muted">{item.body}</p>
+						</div>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>

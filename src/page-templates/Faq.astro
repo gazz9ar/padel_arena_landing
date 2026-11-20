@@ -1,54 +1,42 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Navbar from '../components/Navbar';
-import Faq from '../components/Faq';
-import Footer from '../components/Footer';
+import Header from '../components/site/Header.astro';
+import Footer from '../components/site/Footer.astro';
+import FaqContent from '../components/pages/FaqContent.astro';
 import { locales, localePath, type Locale } from '../i18n/locales';
 import { getT } from '../i18n/translations';
-import { breadcrumbSchema } from '../lib/schema';
+import { breadcrumbSchema, organizationSchema } from '../lib/schema';
+import { stripLinks } from '../lib/richText';
 import { CONTACT_EMAIL } from '../data/legal';
 
 const locale = (Astro.currentLocale ?? 'en') as Locale;
 const t = getT(locale);
-const localeUrls = Object.fromEntries(
-	locales.map((l) => [l, localePath(l, '/faq')]),
-) as Record<Locale, string>;
-
-// The structured data mirrors the page copy, without the [label](href) syntax.
-const stripLinks = (text: string) =>
-	text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+const localeUrls = Object.fromEntries(locales.map((l) => [l, localePath(l, '/faq')])) as Record<Locale, string>;
 
 const faqSchema = {
 	'@context': 'https://schema.org',
 	'@type': 'FAQPage',
+	inLanguage: locale,
 	mainEntity: t.faq.categories.flatMap((category) =>
 		category.items.map((item) => ({
 			'@type': 'Question',
 			name: item.q,
-			acceptedAnswer: {
-				'@type': 'Answer',
-				text: stripLinks(item.a),
-			},
+			acceptedAnswer: { '@type': 'Answer', text: stripLinks(item.a) },
 		})),
 	),
 };
 
 const breadcrumbs = breadcrumbSchema([
-	{ name: 'Home', path: localePath(locale, '/') },
-	{ name: 'FAQ', path: localePath(locale, '/faq') },
+	{ name: 'Padel Arena', path: localePath(locale, '/') },
+	{ name: t.footer.faq, path: localePath(locale, '/faq') },
 ]);
 ---
 
 <Layout title={t.meta.faqTitle} description={t.meta.faqDescription}>
-	<script
-		type="application/ld+json"
-		is:inline
-		slot="head"
-		set:html={JSON.stringify([faqSchema, breadcrumbs])}
-	/>
-	<Navbar client:load locale={locale} localeUrls={localeUrls} t={t.nav} />
-	<main>
-		<Faq client:load t={t.faq} contactEmail={CONTACT_EMAIL} />
+	<script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify([organizationSchema, faqSchema, breadcrumbs])} />
+	<Header locale={locale} localeUrls={localeUrls} t={t} />
+	<main id="main">
+		<FaqContent t={t.faq} contactEmail={CONTACT_EMAIL} />
 	</main>
-	<Footer locale={locale} t={t.footer} />
+	<Footer locale={locale} t={t.footer} homeUrls={localeUrls} />
 </Layout>

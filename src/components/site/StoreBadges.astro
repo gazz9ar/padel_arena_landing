@@ -1,0 +1,30 @@
+---
+import Icon from './Icon.astro';
+import { LINKS } from '../../lib/links';
+import type { Translations } from '../../i18n/translations';
+
+interface Props {
+	t: Translations['common'];
+}
+
+const { t } = Astro.props;
+const badge =
+	'inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-ink-deep/85 py-2.5 pl-5 pr-6 text-left text-fg hover:border-white/25';
+---
+
+<div class="flex flex-wrap items-center justify-center gap-3">
+	<a href={LINKS.appStore} class={badge}>
+		<Icon name="apple" class="h-6 w-6 text-brand" />
+		<span class="leading-tight">
+			<span class="block text-[11px] text-muted">{t.downloadOn}</span>
+			<span class="block text-lg font-semibold">{t.appStore}</span>
+		</span>
+	</a>
+	<a href={LINKS.googlePlay} class={badge} rel="noopener">
+		<Icon name="play" class="h-6 w-6 text-brand" strokeWidth={1.6} />
+		<span class="leading-tight">
+			<span class="block text-[11px] text-muted">{t.getItOn}</span>
+			<span class="block text-lg font-semibold">{t.googlePlay}</span>
+		</span>
+	</a>
+</div>

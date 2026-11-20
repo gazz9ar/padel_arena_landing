@@ -1,0 +1,69 @@
+---
+import Icon from '../site/Icon.astro';
+import type { Translations } from '../../i18n/translations';
+import { richText } from '../../lib/richText';
+
+interface Props {
+	t: Translations['faq'];
+	contactEmail: string;
+}
+
+const { t, contactEmail } = Astro.props;
+const categoryColors = ['#00e296', '#c9a8ff', '#6ec8f5'];
+---
+
+<section class="border-b border-line bg-ink">
+	<div class="mx-auto max-w-3xl px-4 pb-12 pt-16 md:px-6 md:pb-16 md:pt-24">
+		<p class="eyebrow text-brand">{t.badge}</p>
+		<h1 class="mt-4 text-[2.5rem] font-bold leading-[1.05] tracking-[-0.04em] text-fg md:text-6xl">
+			{t.title1} <span class="text-gradient">{t.title2}</span>
+		</h1>
+		<p class="mt-5 text-lg leading-relaxed text-muted">{t.subtitle}</p>
+		<nav aria-label={t.jumpLabel} class="mt-8">
+			<ul class="flex flex-wrap gap-2">
+				{
+					t.categories.map((c) => (
+						<li>
+							<a href={`#${c.id}`} class="inline-block rounded-full border border-line bg-surface px-4 py-2 text-sm text-muted hover:text-fg">
+								{c.title}
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</nav>
+	</div>
+</section>
+
+<section class="bg-ink">
+	<div class="mx-auto max-w-3xl space-y-14 px-4 py-16 md:px-6 md:py-20">
+		{
+			t.categories.map((category, ci) => (
+				<div id={category.id}>
+					<h2 class="mb-5 flex items-center gap-3 text-2xl font-bold tracking-[-0.02em] text-fg">
+						<span class="h-6 w-1 rounded-full" style={`background:${categoryColors[ci % 3]}`} aria-hidden="true" />
+						{category.title}
+					</h2>
+					<div class="space-y-3">
+						{category.items.map((item) => (
+							<details class="group rounded-2xl border border-line bg-surface open:border-white/20">
+								<summary class="flex cursor-pointer items-center justify-between gap-4 px-5 py-5 text-left text-base font-semibold text-fg md:px-6 md:text-lg">
+									<h3>{item.q}</h3>
+									<Icon name="chevronDown" class="h-5 w-5 shrink-0 text-subtle group-open:rotate-180" />
+								</summary>
+								<p class="px-5 pb-6 text-base leading-relaxed text-muted md:px-6" set:html={richText(item.a)} />
+							</details>
+						))}
+					</div>
+				</div>
+			))
+		}
+
+		<div class="rounded-3xl border border-line bg-surface p-8 text-center md:p-10">
+			<h2 class="text-2xl font-bold text-fg md:text-3xl">{t.contactTitle}</h2>
+			<p class="mx-auto mt-3 max-w-xl text-base leading-relaxed text-muted">{t.contactSubtitle}</p>
+			<a href={`mailto:${contactEmail}`} class="btn btn-primary mt-7">{t.contactCta}</a>
+			<p class="mt-6 text-sm text-subtle" set:html={richText(t.legalNote)} />
+		</div>
+	</div>
+</section>

@@ -1,0 +1,92 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/site/Header.astro';
+import Footer from '../components/site/Footer.astro';
+import type { Locale } from '../i18n/locales';
+import { getT } from '../i18n/translations';
+import { legalDocuments, type LegalDocumentKey } from '../data/legal';
+import { breadcrumbSchema } from '../lib/schema';
+import { richText } from '../lib/richText';
+
+interface Props {
+	doc: LegalDocumentKey;
+	description: string;
+}
+
+// Legal documents are deliberately English-only (one binding text), so these
+// pages have no locale variants; the language links point to the localized homes.
+const { doc, description } = Astro.props;
+const t = getT('en');
+const legalDoc = legalDocuments[doc];
+const path = doc === 'privacy' ? '/privacy' : '/terms';
+const localeUrls: Record<Locale, string> = { en: path, nl: '/nl', es: '/es' };
+const homeUrls: Record<Locale, string> = { en: '/', nl: '/nl', es: '/es' };
+const other = doc === 'privacy' ? { href: '/terms', label: t.footer.terms } : { href: '/privacy', label: t.footer.privacy };
+const slug = (title: string) => title.toLowerCase().replace(/^\d+\.\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
+const breadcrumbs = breadcrumbSchema([
+	{ name: 'Padel Arena', path: '/' },
+	{ name: legalDoc.title, path },
+]);
+---
+
+<Layout title={`${legalDoc.title} — Padel Arena`} description={description} noAlternates>
+	<script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(breadcrumbs)} />
+	<Header locale="en" localeUrls={localeUrls} t={t} />
+	<main id="main" class="bg-ink">
+		<div class="mx-auto max-w-3xl px-4 pb-24 pt-16 md:px-6 md:pt-24">
+			<h1 class="text-[2.5rem] font-bold leading-[1.05] tracking-[-0.04em] md:text-6xl">
+				<span class="text-gradient">{legalDoc.title}</span>
+			</h1>
+			<p class="mt-4 text-sm text-subtle">
+				{t.legal.lastUpdated} <time datetime={legalDoc.lastUpdatedIso}>{legalDoc.lastUpdated}</time>
+			</p>
+
+			<nav aria-label={t.legal.contents} class="mt-10 rounded-2xl border border-line bg-surface p-6">
+				<h2 class="text-sm font-semibold uppercase tracking-[0.14em] text-muted">{t.legal.contents}</h2>
+				<ol class="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2">
+					{
+						legalDoc.sections.map((s) => (
+							<li>
+								<a href={`#${slug(s.title)}`} class="text-[0.9375rem] text-[#c4c6dc] hover:text-brand">
+									{s.title}
+								</a>
+							</li>
+						))
+					}
+				</ol>
+			</nav>
+
+			<div class="mt-12 space-y-12">
+				{
+					legalDoc.sections.map((section) => (
+						<section id={slug(section.title)}>
+							<h2 class="mb-4 text-xl font-bold tracking-[-0.01em] text-fg md:text-2xl">{section.title}</h2>
+							{section.blocks.map((block) =>
+								block.type === 'subheading' ? (
+									<h3 class="mb-3 mt-7 text-lg font-semibold text-fg">{block.text}</h3>
+								) : block.type === 'list' ? (
+									<ul class="mb-5 space-y-3">
+										{block.items.map((item) => (
+											<li class="relative pl-6 text-base leading-relaxed text-muted">
+												<span class="absolute left-0 top-[0.7em] h-1.5 w-1.5 rounded-full bg-brand" aria-hidden="true" />
+												<Fragment set:html={richText(item)} />
+											</li>
+										))}
+									</ul>
+								) : (
+									<p class="mb-5 text-base leading-relaxed text-muted" set:html={richText(block.text)} />
+								),
+							)}
+						</section>
+					))
+				}
+			</div>
+
+			<div class="mt-16 border-t border-line pt-8">
+				<a href={other.href} class="text-sm text-muted hover:text-brand">{other.label} &rarr;</a>
+			</div>
+		</div>
+	</main>
+	<Footer locale="en" t={t.footer} homeUrls={homeUrls} />
+</Layout>

@@ -1,9 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
-import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
-import islandModulepreload from './integrations/island-modulepreload.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -15,31 +13,26 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
-  image: {
-    // Allow build-time optimization of the GCS bucket originals into local AVIF/WebP.
-    remotePatterns: [{ protocol: 'https', hostname: 'storage.googleapis.com' }],
-  },
   vite: {
     plugins: [tailwindcss()],
-    resolve: {
-      alias: {
-        '@': '/src',
-      },
-    },
   },
   integrations: [
-    react(),
     sitemap({
+      i18n: {
+        defaultLocale: 'en',
+        locales: { en: 'en', nl: 'nl', es: 'es' },
+      },
       serialize(item) {
         // Match the canonical URLs: no trailing slash (except the site root).
-        const url = new URL(item.url);
-        if (url.pathname !== '/') {
-          url.pathname = url.pathname.replace(/\/$/, '');
-          item.url = url.href;
-        }
+        const strip = (href) => {
+          const url = new URL(href);
+          if (url.pathname !== '/') url.pathname = url.pathname.replace(/\/$/, '');
+          return url.href;
+        };
+        item.url = strip(item.url);
+        if (item.links) item.links = item.links.map((l) => ({ ...l, url: strip(l.url) }));
         return item;
       },
     }),
-    islandModulepreload(),
   ],
 });

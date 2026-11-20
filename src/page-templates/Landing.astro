@@ -1,0 +1,70 @@
+---
+import { getImage } from 'astro:assets';
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/site/Header.astro';
+import Footer from '../components/site/Footer.astro';
+import Hero from '../components/landing/Hero.astro';
+import Stats from '../components/landing/Stats.astro';
+import Showcase from '../components/landing/Showcase.astro';
+import Features from '../components/landing/Features.astro';
+import HowItWorks from '../components/landing/HowItWorks.astro';
+import Payments from '../components/landing/Payments.astro';
+import ImageBand from '../components/landing/ImageBand.astro';
+import Ecosystem from '../components/landing/Ecosystem.astro';
+import Pricing from '../components/landing/Pricing.astro';
+import FinalCta from '../components/landing/FinalCta.astro';
+import { locales, localePath, type Locale } from '../i18n/locales';
+import { getT } from '../i18n/translations';
+import { audienceConfig, type Audience } from '../lib/audiences';
+import type { PictureImage } from '../lib/images';
+import { landingSchema } from '../lib/schema';
+import heroSource from '../assets/landing/hero-court.jpg';
+
+interface Props {
+	audience: Audience;
+}
+
+const { audience } = Astro.props;
+const locale = (Astro.currentLocale ?? 'en') as Locale;
+const t = getT(locale);
+const path = audienceConfig[audience].path;
+const localeUrls = Object.fromEntries(locales.map((l) => [l, localePath(l, path)])) as Record<Locale, string>;
+
+const HERO_WIDTHS = [640, 960, 1440, 1985];
+const [heroAvif, heroWebp] = await Promise.all([
+	getImage({ src: heroSource, format: 'avif', widths: HERO_WIDTHS }),
+	getImage({ src: heroSource, format: 'webp', widths: HERO_WIDTHS }),
+]);
+const heroImage: PictureImage = {
+	src: heroWebp.src,
+	srcset: heroWebp.srcSet.attribute,
+	avifSrcset: heroAvif.srcSet.attribute,
+	width: heroSource.width,
+	height: heroSource.height,
+};
+
+const meta = t.meta[audience];
+const schema = landingSchema({ audience, locale, t });
+---
+
+<Layout
+	title={meta.title}
+	description={meta.description}
+	preloadImage={{ imagesrcset: heroImage.avifSrcset, imagesizes: '100vw' }}
+>
+	<script type="application/ld+json" is:inline slot="head" set:html={JSON.stringify(schema)} />
+	<Header locale={locale} localeUrls={localeUrls} audience={audience} t={t} />
+	<main id="main">
+		<Hero locale={locale} audience={audience} t={t} image={heroImage} />
+		<Stats audience={audience} t={t} />
+		<Showcase audience={audience} t={t} />
+		<Features audience={audience} t={t} />
+		<HowItWorks audience={audience} t={t} />
+		<Payments t={t.payments} />
+		<ImageBand t={t} />
+		<Ecosystem t={t.ecosystem} />
+		<Pricing audience={audience} t={t} />
+		<FinalCta t={t} />
+	</main>
+	<Footer locale={locale} t={t.footer} homeUrls={localeUrls} />
+</Layout>

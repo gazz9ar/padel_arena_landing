@@ -1,143 +1,294 @@
 {
 	"meta": {
-		"homeTitle": "Padel Arena — Vind een Padelcoach & Boek Padellessen Direct",
-		"homeDescription": "Padel Arena verbindt padelspelers rechtstreeks met onafhankelijke padelcoaches — boek padellessen voor een eerlijke prijs, vind spelers van jouw niveau en volg je voortgang. Zonder tussenkomst van clubs.",
-		"coachingTitle": "Word Coach — Padel Arena",
-		"coachingDescription": "Begin in een paar simpele stappen met coachen op Padel Arena. Bepaal je tarieven en beschikbaarheid en word rechtstreeks betaald via de app.",
-		"privacyTitle": "Privacybeleid — Padel Arena",
-		"termsTitle": "Algemene Voorwaarden — Padel Arena",
-		"faqTitle": "Veelgestelde Vragen — Padel Arena",
-		"faqDescription": "Antwoorden over het boeken van coaches, meedoen aan wedstrijden, betalingen en terugbetalingen, coach-abonnementen en hoe Padel Arena met je gegevens omgaat."
+		"players": {
+			"title": "Padel Arena — Padelpartijen, padelles & banen bij jou in de buurt",
+			"description": "Doe mee aan open padelpartijen op jouw niveau, boek padelles en banen bij clubs in de buurt en deel de kosten met één tik. Gratis voor spelers op web, iOS en Android."
+		},
+		"coaches": {
+			"title": "Padelcoach worden — Geef les bij elke club, direct betaald | Padel Arena",
+			"description": "Geef als padelcoach les bij zoveel clubs als je wilt, bepaal je eigen tarieven en sessies en word direct op je eigen rekening uitbetaald. 30 dagen gratis, daarna €10 per maand."
+		},
+		"clubs": {
+			"title": "Padelclub software — Baanreservering & clubbeheer | Padel Arena",
+			"description": "Beheer je padelclub vanuit één web-ERP: banen, prijzen, piekuren, lidmaatschappen, medewerkers en coaches. Vul daluren. Gratis inrichten, vanaf €19,99 per maand."
+		},
+		"faqTitle": "Veelgestelde vragen — Padel Arena",
+		"faqDescription": "Antwoorden over banen en padelles boeken, meedoen aan partijen, betalingen en terugbetalingen, abonnementen voor coaches en clubs, de apps en je gegevens."
 	},
 	"nav": {
+		"label": "Hoofdmenu",
 		"features": "Functies",
-		"howItWorks": "Hoe Het Werkt",
-		"community": "Community",
-		"coaches": "Coaches",
-		"logIn": "Inloggen",
-		"getStarted": "Aan de Slag"
+		"howItWorks": "Hoe het werkt",
+		"ecosystem": "Ecosysteem",
+		"pricing": "Prijzen",
+		"login": "Inloggen",
+		"menu": "Menu",
+		"language": "Taal",
+		"viewingFor": "Je bekijkt content voor:",
+		"audiences": {
+			"players": "Voor spelers",
+			"coaches": "Voor coaches",
+			"clubs": "Voor clubs"
+		}
 	},
-	"hero": {
-		"badge": "Nu in Early Access",
-		"title1": "Een Nieuwe Manier van",
-		"title2": "Coachen & Leren",
-		"subtitle": "Train met echte coaches tijdens echte wedstrijden — live feedback terwijl je speelt, niet alleen theorie in de les.",
-		"cta": "Start Gratis",
-		"secondaryCta": "Bekijk Hoe Het Werkt"
+	"common": {
+		"startPlaying": "Gratis beginnen",
+		"applyCoach": "Word coach",
+		"registerClub": "Registreer je club",
+		"seeHowItWorks": "Bekijk hoe het werkt",
+		"downloadOn": "Download in de",
+		"appStore": "App Store",
+		"getItOn": "Ontdek het op",
+		"googlePlay": "Google Play",
+		"orUseWebApp": "Of gebruik de web-app",
+		"appLogin": "Inloggen in de app",
+		"erpOnWeb": "Het club-ERP draait op het web.",
+		"erpOnWebPwa": "Het club-ERP draait op het web (PWA).",
+		"alreadyPartner": "Al partner?",
+		"clubPortal": "Clubportaal",
+		"howTitle": "Hoe het werkt",
+		"howSubtitle": "Drie stappen en je bent binnen."
 	},
-	"features": {
-		"label": "Functies",
-		"title1": "Sla de Clubkosten Over,",
-		"title2": "Houd het Spel",
-		"subtitle": "Padel Arena verbindt je direct met coaches en spelers, zonder dure clubtoeslagen zodat je meer kunt spelen voor minder.",
-		"cards": [
-			{
-				"title": "Boek Coaches Direct",
-				"description": "Vind gecertificeerde padelcoaches bij jou in de buurt en boek privé- of groepslessen tegen eerlijke prijzen — zonder clubopslag."
+	"audiences": {
+		"players": {
+			"badge": "Voor spelers · Gratis op web, iOS en Android",
+			"title1": "Vind je volgende partij",
+			"title2": "of padelles - meteen.",
+			"subtitle": "Doe mee aan open partijen op jouw niveau, boek coaches bij clubs in de buurt en deel de kosten met één tik.",
+			"stats": [
+				{ "value": "€0", "label": "Gratis voor spelers op web, iOS en Android" },
+				{ "value": "Elke club", "label": "Meer coaches en tijdsloten in de buurt, bij elke club" },
+				{ "value": "Delen", "label": "Iedereen betaalt alleen zijn eigen deel, meteen" },
+				{ "value": "Direct", "label": "Betalingen gaan rechtstreeks naar coaches en clubs" }
+			],
+			"showcase": {
+				"eyebrow": "Gemaakt voor spelers",
+				"title1": "Je padelleven,",
+				"title2": "in je broekzak",
+				"body": "Vind partijen, lessen en vrije banen bij jou in de buurt. Boekingen, betalingen, scores en ranking in één account op web, iOS en Android.",
+				"checks": [
+					"Meer coaches en clubtijden in de buurt",
+					"Betaal alleen je eigen deel, meteen",
+					"Partijen op jouw niveau",
+					"Wedstrijdgeschiedenis en rankingstatistieken"
+				],
+				"imgAlt": "Padelspeler bekijkt de Padel Arena-app naast de baan",
+				"notifications": [
+					{ "title": "+25 punten verdiend", "detail": "Je bent nu Advanced", "time": "nu" },
+					{ "title": "Partij bevestigd", "detail": "4/4 betaald · €25", "time": "2 min" },
+					{ "title": "Open partij in de buurt", "detail": "Do 19:00 · nog 1 plek", "time": "5 min" },
+					{ "title": "Nieuw lesmoment", "detail": "Diego · za 10:00 · €35", "time": "8 min" }
+				]
 			},
-			{
-				"title": "Verbind met Spelers",
-				"description": "Match direct met spelers op jouw niveau. Bouw je netwerk, organiseer sessies en zoek nooit meer naar een speelpartner."
+			"features": {
+				"eyebrow": "Kernwaarde",
+				"title1": "Speel meer,",
+				"title2": "speel beter",
+				"subtitle": "Alles wat je nodig hebt om meer en beter te spelen.",
+				"items": [
+					{ "title": "Gedeelde betalingen", "body": "Elke speler betaalt alleen zijn eigen deel, snel en veilig." },
+					{ "title": "Open partijen en lessen", "body": "Meer coaches en clubtijden in de buurt, met één tik meedoen." },
+					{ "title": "Ranking en statistieken", "body": "Bevestigde uitslagen brengen je door vijf rangen, van Initiate tot Pro." },
+					{ "title": "Plek overdragen", "body": "Valt een speler uit, dan komt de plek weer vrij zodat iemand anders hem kan nemen." }
+				]
 			},
-			{
-				"title": "Volg Je Voortgang",
-				"description": "Klim op de ranglijst terwijl je speelt. Volg je winstpercentage, wedstrijdgeschiedenis en vergelijk met andere spelers."
-			},
-			{
-				"title": "Betaalbare Sessies",
-				"description": "Betaal coaches direct via de app met transparante prijzen. Geen verrassingskosten, geen clubcommissies."
+			"how": {
+				"eyebrow": "Spelers",
+				"steps": [
+					{ "title": "Maak je gratis account", "body": "Meld je aan op web, iOS of Android en stel je niveau en stad in." },
+					{ "title": "Vind een partij of coach", "body": "Doe mee aan open partijen of boek een coach bij clubs in de buurt." },
+					{ "title": "Betaal je deel en speel", "body": "Iedereen betaalt meteen zijn deel. Speel, voer de uitslag in en klim in de ranking." }
+				]
 			}
+		},
+		"coaches": {
+			"badge": "Voor coaches · 30 dagen gratis, daarna €10/maand",
+			"title1": "Coach bij elke club.",
+			"title2": "Direct betaald.",
+			"subtitle": "Sluit je aan bij zoveel clubs als je wilt, bepaal je eigen tarieven en sessies en ontvang betalingen direct op je eigen rekening.",
+			"stats": [
+				{ "value": "30 dagen", "label": "Gratis proefperiode, daarna €10 per maand" },
+				{ "value": "Elke club", "label": "Geef les waar jij wilt — geen exclusieve contracten" },
+				{ "value": "2 tarieven", "label": "Eén als je meespeelt, een ander als je coacht" },
+				{ "value": "Direct", "label": "Rechtstreeks op je eigen rekening betaald" }
+			],
+			"showcase": {
+				"eyebrow": "Gemaakt voor coaches",
+				"title1": "Je coachingbedrijf,",
+				"title2": "in je broekzak",
+				"body": "Geef les bij de clubs die jij kiest, organiseer je eigen sessies en word direct op je eigen rekening betaald. Eén profiel, zoveel clubs als je wilt.",
+				"checks": [
+					"Vraag aan om les te geven bij elke club",
+					"Accepteer uitnodigingen van clubs",
+					"Twee tarieven en sessies voor 1–4 spelers",
+					"Neem je eigen materiaal mee of gebruik dat van de club"
+				],
+				"imgAlt": "Padelcoach bekijkt nieuwe boekingen in de Padel Arena-app",
+				"notifications": [
+					{ "title": "Aanvraag geaccepteerd", "detail": "Padel Club Zuidoost", "time": "nu" },
+					{ "title": "Uitbetaling verstuurd", "detail": "Direct uitbetaald", "time": "2 min" },
+					{ "title": "Nieuwe boeking", "detail": "za 10:00 · 2 spelers", "time": "5 min" },
+					{ "title": "Weekinkomsten", "detail": "+€210 deze week", "time": "8 min" }
+				]
+			},
+			"features": {
+				"eyebrow": "Kernwaarde",
+				"title1": "Meer coachen,",
+				"title2": "minder administratie",
+				"subtitle": "Alles om je coaching te runnen, club voor club.",
+				"items": [
+					{ "title": "Vrijheid bij meerdere clubs", "body": "Vraag aan om les te geven bij elke club of accepteer uitnodigingen. Geen exclusieve contracten." },
+					{ "title": "Twee tarieven", "body": "Eén tarief als je meespeelt en een ander als je vanaf de zijkant coacht." },
+					{ "title": "Je eigen sessies", "body": "Geef sessies voor 1 tot 4 spelers volgens je eigen planning." },
+					{ "title": "Jouw materiaal of dat van de club", "body": "Neem je eigen materiaal mee of gebruik de voorraad van de club — je eigen materiaal blokkeert nooit een boeking." }
+				]
+			},
+			"how": {
+				"eyebrow": "Coaches",
+				"steps": [
+					{ "title": "Meld je aan en regel uitbetalingen", "body": "Maak je coachprofiel, verifieer je identiteit en stel uitbetalingen in. 30 dagen gratis." },
+					{ "title": "Sluit je aan bij clubs", "body": "Vraag aan om bij clubs les te geven of accepteer uitnodigingen, en stel tarieven, groepsgrootte en materiaal in." },
+					{ "title": "Geef les en word direct betaald", "body": "Spelers boeken je en betalen rechtstreeks op je eigen rekening." }
+				]
+			}
+		},
+		"clubs": {
+			"badge": "Voor clubs · Gratis inrichten · Web-ERP",
+			"title1": "Maak van lege daluren",
+			"title2": "omzet.",
+			"subtitle": "Vul daluren met onafhankelijke coaches en beheer je club vanuit een volledig web-ERP. Inrichten is gratis, abonneer je pas als je live wilt gaan.",
+			"stats": [
+				{ "value": "Daluren", "label": "Maak van lege daluren omzet" },
+				{ "value": "€0", "label": "Om je volledige web-ERP in te richten" },
+				{ "value": "Elke coach", "label": "Nodig coaches uit of accepteer hun aanvragen — zonder wervingskosten" },
+				{ "value": "Direct", "label": "Banen en lidmaatschappen rechtstreeks op je rekening betaald" }
+			],
+			"showcase": {
+				"eyebrow": "Gemaakt voor clubs",
+				"title1": "Je club,",
+				"title2": "volgeboekt",
+				"body": "Vul daluren met onafhankelijke coaches en beheer elke baan, prijs, elk lid en elke medewerker vanuit één web-ERP — gratis in te richten.",
+				"checks": [
+					"Verdien aan daluren",
+					"Sluit piekuren uit voor coachaanvragen",
+					"Beheer van materiaalvoorraad",
+					"Lidmaatschappen en teamrechten"
+				],
+				"imgAlt": "Padelclubmanager viert de clubomzet in het Padel Arena web-ERP",
+				"notifications": [
+					{ "title": "Dalmoment gevuld", "detail": "di 14:00 · Coach Diego", "time": "nu" },
+					{ "title": "Baanomzet", "detail": "+€48 vandaag", "time": "2 min" },
+					{ "title": "Nieuwe coachaanvraag", "detail": "Coach Diego", "time": "5 min" },
+					{ "title": "Materiaalmelding", "detail": "Nog maar 2 rackets", "time": "8 min" }
+				]
+			},
+			"features": {
+				"eyebrow": "Kernwaarde",
+				"title1": "Meer banen vullen,",
+				"title2": "minder werk",
+				"subtitle": "Een web-ERP gebouwd om je banen te vullen.",
+				"items": [
+					{ "title": "Verdienen aan daluren", "body": "Maak van lege daluren omzet, zonder vaste personeelskosten." },
+					{ "title": "Web-ERP", "body": "Banen, openingstijden, prijzen, piekuren, lidmaatschappen en medewerkers op één plek." },
+					{ "title": "Coachaanvragen en uitnodigingen", "body": "Nodig coaches uit of accepteer hun aanvragen, en sluit piekuren uit wanneer je ze nodig hebt." },
+					{ "title": "Materiaalvoorraad", "body": "Houd de voorraad per les bij. Is het op, dan worden lessen gepauzeerd — coaches met eigen materiaal zijn uitgezonderd." }
+				]
+			},
+			"how": {
+				"eyebrow": "Clubs",
+				"steps": [
+					{ "title": "Registreer en richt gratis in", "body": "Maak je clubaccount en stel banen, openingstijden, prijzen en piekuren in het web-ERP in." },
+					{ "title": "Regel uitbetalingen en abonneer", "body": "Stel uitbetalingen in en activeer je abonnement om live te gaan in de app." },
+					{ "title": "Vul je daluren", "body": "Accepteer coachaanvragen, publiceer lessen en laat spelers boeken en betalen." }
+				]
+			}
+		}
+	},
+	"payments": {
+		"title1": "Betalingen gaan",
+		"title2": "rechtstreeks naar de bron",
+		"subtitle": "Padel Arena beheert nooit je geld. Elke betaling gaat rechtstreeks van de speler naar de coach of club.",
+		"player": { "title": "Speler", "body": "Betaalt bij het afrekenen alleen zijn eigen deel." },
+		"secure": { "title": "Veilig betalen", "body": "Gedeelde betalingen zonder dat wij geld bewaren." },
+		"coach": { "title": "Coach", "body": "Rechtstreeks op de eigen rekening betaald." },
+		"club": { "title": "Club", "body": "Banen en lidmaatschappen direct betaald." },
+		"chips": [
+			"Geen geld in bewaring",
+			"Gedeelde betaling per speler",
+			"Automatische terugbetaling bij annulering of verdringing"
 		]
 	},
-	"howItWorks": {
-		"label": "Hoe Het Werkt",
-		"title1": "Geen Gewone",
-		"title2": "Padelles",
-		"steps": [
-			{
-				"title": "Maak Je Profiel",
-				"description": "Meld je gratis aan en stel je niveau, locatie en doelen in."
-			},
-			{
-				"title": "Breng een Coach in het Spel",
-				"description": "Boek een coach om met je mee te spelen of vanaf de zijlijn mee te kijken tijdens je wedstrijd — echte omstandigheden, echte druk."
-			},
-			{
-				"title": "Verbeter Terwijl Je Speelt",
-				"description": "Krijg live tips tijdens de wedstrijd en een persoonlijke analyse van je spel achteraf."
-			}
-		]
+	"band": {
+		"title1": "Eén account",
+		"title2": "Elke baan",
+		"line": ["Spelers", "Coaches", "Clubs"]
 	},
-	"showcase": {
-		"label": "Gebouwd voor Spelers & Coaches",
-		"title1": "Je Padelleven,",
-		"title2": "In Je Zak",
-		"description": "Beheer alles vanuit één plek — sessies, coachboekingen, wedstrijdgeschiedenis en betalingen. Geen WhatsApp-groepen of clubrecepties meer.",
-		"checks": [
-			"Directe coachboeking — geen tussenpersonen",
-			"Transparante prijzen zonder verborgen kosten",
-			"Spelers matchen op niveau",
-			"Sessiegeschiedenis & prestatiestatistieken"
+	"ecosystem": {
+		"title1": "Eén ecosysteem",
+		"title2": "Iedereen wint",
+		"subtitle": "Coaches, clubs en spelers versterken elkaar: meer coaches betekent meer lessen in daluren, en meer spelers op de club.",
+		"nodes": [
+			{ "title": "Meer coaches", "body": "Vrijheid bij meerdere clubs brengt nieuwe lessen naar elke baan." },
+			{ "title": "Vollere daluren", "body": "Lessen maken van lege daluren omzet en nieuwe leden." },
+			{ "title": "Meer spelers", "body": "Meer coaches en tijdsloten in de buurt, met direct gedeelde betalingen." }
 		],
-		"imgAlt": "Padel Arena App"
+		"loop": "Meer spelers, meer vraag naar coaches, meer lessen in daluren — en de cirkel blijft groeien."
+	},
+	"pricing": {
+		"title1": "Eenvoudige",
+		"title2": "prijzen",
+		"subtitle": "Gratis voor spelers. Duidelijke abonnementen voor coaches en clubs.",
+		"availableOn": "Beschikbaar op",
+		"web": "Web",
+		"ios": "iOS",
+		"android": "Android",
+		"webPwa": "Web (PWA)",
+		"players": {
+			"label": "Spelers",
+			"period": "Altijd gratis",
+			"price": "€0",
+			"items": [
+				"Bekijk coaches, lessen en open partijen",
+				"Gedeelde betalingen, snel en veilig",
+				"Ranking en wedstrijdgeschiedenis"
+			]
+		},
+		"coaches": {
+			"label": "Coaches",
+			"badge": "30 dagen gratis",
+			"period": "Per maand",
+			"price": "€10",
+			"note": "30 dagen gratis - of €45 / 6 maanden · €75 / jaar (excl. btw).",
+			"items": [
+				"Vraag aan om les te geven bij elke club",
+				"Twee tarieven en je eigen sessies",
+				"Directe uitbetaling op je eigen rekening"
+			]
+		},
+		"clubs": {
+			"label": "Clubs",
+			"period": "Vanaf",
+			"price": "€19,99",
+			"note": "Abonneer je pas als je klaar bent om live te gaan",
+			"items": [
+				"Volledig web-ERP, kosteloos ingericht",
+				"Zichtbaar in de app zodra je geabonneerd bent",
+				"Directe uitbetaling voor banen en lidmaatschappen"
+			],
+			"platformNote": "Het club-ERP zit niet in de mobiele apps."
+		}
 	},
 	"cta": {
-		"label": "Word Lid van de Community",
-		"title1": "Klaar om te Spelen",
-		"title2": "Zonder Te Veel te Betalen?",
-		"subtitle": "Sluit je aan bij spelers en coaches die al geld en tijd besparen met Padel Arena. Je volgende wedstrijd is één tik verwijderd.",
-		"button": "Start Gratis",
-		"disclaimer": "Geen creditcard nodig. Altijd gratis voor spelers."
-	},
-	"coachCTA": {
-		"label": "Voor Coaches",
-		"title1": "Ben Jij een",
-		"title2": "Coach?",
-		"subtitle": "Verander je expertise in inkomen. Bepaal je eigen tarieven, beheer je agenda en word direct betaald — geen clubcommissies, geen achter betalingen aanjagen. Wij regelen de boekingen zodat jij je op het coachen kunt richten.",
-		"button": "Bekijk Hoe Het Werkt",
-		"perks": [
-			"Bepaal je eigen uurtarieven",
-			"Word veilig betaald via Stripe",
-			"Coach volgens je eigen agenda"
-		]
-	},
-	"coaching": {
-		"metaTitle": "Word Coach — Padel Arena",
-		"metaDescription": "Begin met coachen op Padel Arena in een paar simpele stappen. Stel je tarieven en beschikbaarheid in en word direct via de app betaald.",
-		"badge": "Coach met Padel Arena",
-		"title1": "Word Coach in",
-		"title2": "4 Simpele Stappen",
-		"subtitle": "Deel je spel, laat je klantenkring groeien en word direct betaald. Volg deze stap-voor-stap gids om te beginnen.",
-		"stepsLabel": "Stap voor stap",
-		"stepLabel": "Stap",
-		"steps": [
-			{
-				"title": "Maak een account aan",
-				"description": "Meld je in seconden aan — gebruik je e-mail en wachtwoord, of log gewoon in met je Google-account."
-			},
-			{
-				"title": "Word coach",
-				"description": "Vul een paar gegevens over jezelf in en kies het abonnement dat het beste bij je past."
-			},
-			{
-				"title": "Stel je betaalaccount in",
-				"description": "Ga naar je coaching-dashboard en koppel je Stripe-account zodat je betalingen kunt ontvangen."
-			},
-			{
-				"title": "Stel je tarieven in",
-				"description": "Bepaal in je coaching-dashboard hoeveel je per uur wilt rekenen. Jij hebt volledige controle over je tarieven."
-			}
-		],
-		"finalTitle": "Klaar om te beginnen met coachen?",
-		"finalSubtitle": "Maak vandaag je account aan en verander je padelvaardigheden in inkomen.",
-		"finalButton": "Word Coach"
+		"title1": "Klaar om je aan te sluiten",
+		"title2": "bij de community?",
+		"subtitle": "Spelers, coaches en clubs in één account, op web, iOS en Android."
 	},
 	"faq": {
 		"badge": "Helpcentrum",
 		"title1": "Veelgestelde",
-		"title2": "Vragen",
-		"subtitle": "Hoe boeken, wedstrijden, betalingen en je account werken op Padel Arena. Staat jouw vraag er niet bij? Mail ons — we beantwoorden elk bericht.",
-		"jumpLabel": "Spring naar",
+		"title2": "vragen",
+		"subtitle": "Hoe partijen, lessen, baanreserveringen, betalingen en je account werken op Padel Arena. Staat je vraag er niet bij? Schrijf ons — we beantwoorden elk bericht.",
+		"jumpLabel": "Ga naar",
 		"categories": [
 			{
 				"id": "basics",
@@ -145,129 +296,121 @@
 				"items": [
 					{
 						"q": "Wat is Padel Arena?",
-						"a": "Padel Arena verbindt zelfstandige padelcoaches rechtstreeks met spelers. Je boekt lessen, organiseert je eigen wedstrijden, sluit je aan bij open wedstrijden in de buurt en volgt je ranking — allemaal in één app. Er zit geen club of tussenpersoon tussen, dus de coach houdt meer over en jij betaalt minder."
+						"a": "Padel Arena brengt spelers, coaches en clubs samen in één account. Spelers doen mee aan open partijen op hun niveau, boeken lessen en banen bij partnerclubs en delen de kosten. Onafhankelijke coaches geven les bij zoveel clubs als ze willen en worden direct betaald. Clubs beheren banen, prijzen, lidmaatschappen, medewerkers en coaches vanuit een web-ERP."
 					},
 					{
 						"q": "Is Padel Arena gratis?",
-						"a": "Voor spelers wel: een account aanmaken, coaches zoeken en meedoen aan wedstrijden kost niets, en je betaalt alleen voor de sessies die je daadwerkelijk boekt. Coaches betalen een abonnement om lessen aan te bieden, met een gratis proefmaand om te beginnen."
+						"a": "Voor spelers wel: een account maken en partijen en coaches zoeken kost niets — je betaalt alleen wat je boekt. Voor baanreserveringen bij clubs betaal je kleine servicekosten, die je altijd ziet voordat je betaalt. Coaches krijgen 30 dagen gratis, daarna €10 per maand (of €45 voor 6 maanden, €75 per jaar, excl. btw). Clubs richten het ERP gratis in en abonneren zich vanaf €19,99 per maand zodra ze live willen gaan."
 					},
 					{
-						"q": "Moet ik een app downloaden uit de store?",
-						"a": "Nee. Padel Arena is een progressive web app: open [app.padelxarena.com](https://app.padelxarena.com) in je browser en je zit erin. Op je telefoon kun je “Zet op beginscherm” gebruiken voor een app-icoon en een schermvullende ervaring, zonder app store."
+						"q": "Is er een app voor iPhone en Android?",
+						"a": "Ja. Padel Arena is beschikbaar op iOS en Android en als web-app op [app.padelxarena.com](https://app.padelxarena.com) — overal hetzelfde account. Het club-ERP voor clubeigenaren en medewerkers draait alleen op het web."
 					},
 					{
-						"q": "Hoe maak ik een account aan?",
-						"a": "Meld je aan met je e-mailadres en een wachtwoord, of gebruik inloggen met Google. Registreer je met e-mail, dan sturen we je een bevestigingslink die je moet openen voordat je kunt inloggen. Daarna stel je je naam, niveau en locatie in en kun je spelen."
+						"q": "Hoe maak ik een account?",
+						"a": "Meld je aan met je e-mailadres en een wachtwoord, of ga verder met Google of Apple. Bij aanmelden met e-mail bevestig je je adres via een link die we sturen. Heeft je account geen wachtwoord (bijvoorbeeld omdat een club je heeft toegevoegd), dan mailen we je een eenmalige inlogcode. Stel daarna je niveau en stad in en je kunt spelen."
 					},
 					{
 						"q": "Welke talen ondersteunt de app?",
-						"a": "Engels, Spaans en Nederlands, en je kunt op elk moment van taal wisselen in de app. Onze [Algemene Voorwaarden](/terms) en ons [Privacybeleid](/privacy) houden we alleen in het Engels, zodat er geen verschil kan ontstaan tussen taalversies."
+						"a": "Engels, Spaans en Nederlands, en je kunt altijd wisselen. Onze [Algemene Voorwaarden](/terms) en ons [Privacybeleid](/privacy) zijn alleen in het Engels beschikbaar, zodat er geen verschil tussen taalversies kan ontstaan."
 					},
 					{
 						"q": "Waar kan ik Padel Arena gebruiken?",
-						"a": "We lanceren in Nederland en groeien stad voor stad, te beginnen rond Amsterdam. Je kunt overal een account aanmaken, maar de meeste coaches en open wedstrijden vind je in de steden waar we al live zijn. Coaches kiezen zelf in welke steden ze werken, dus zoek op jouw gebied om te zien wie beschikbaar is."
+						"a": "We starten in Nederland en groeien stad voor stad. Je kunt overal een account maken; de meeste clubs, coaches en open partijen vind je in de regio's waar partnerclubs al live zijn."
 					}
 				]
 			},
 			{
 				"id": "playing",
-				"title": "Wedstrijden & spelen",
+				"title": "Partijen & banen",
 				"items": [
 					{
-						"q": "Reserveert Padel Arena de baan voor mij?",
-						"a": "Nee — en dat is het belangrijkste om te weten. Padel Arena beheert of reserveert geen banen bij clubs. Je boekt de baan zelf rechtstreeks bij de club en maakt daarna de sessie aan in de app, zodat andere spelers, en eventueel een coach, kunnen aansluiten."
+						"q": "Kan ik via Padel Arena een baan reserveren?",
+						"a": "Ja, bij partnerclubs. Zoek clubs op locatie, datum, tijd, duur en baantype, kies een vrij tijdslot en betaal. De organisator kan de hele baan betalen zodat anderen gratis meedoen, of de kosten delen zodat elke speler zijn eigen deel betaalt. Een nieuwe boeking houdt de baan 15 minuten vast terwijl de organisator betaalt."
 					},
 					{
-						"q": "Hoe maak ik een wedstrijd aan?",
-						"a": "Kies datum en tijd, enkel of dubbel, binnen of buiten, en een duur van 60, 90 of 120 minuten. Voeg de club, de baan en het adres toe, bepaal of de wedstrijd openbaar of privé is en stel eventueel een niveaubereik in. Sessies moeten minimaal 24 uur na het aanmaken beginnen."
+						"q": "Wat zijn open partijen?",
+						"a": "Open partijen zijn openbare partijen van andere spelers die nog mensen zoeken. Filter op datum, tijd, locatie en niveau, zie wie er in elk team zit en doe met één tik mee. Privépartijen verschijnen nooit in die lijst — alleen mensen met de link kunnen meedoen."
 					},
 					{
-						"q": "Wat zijn open wedstrijden?",
-						"a": "Open wedstrijden zijn openbare sessies die andere spelers hebben aangemaakt en waar nog plek is. Filter op datum, tijd, duur, baantype en niveau, zie wie er al in welk team zit en wie de organisator is, en sluit je met één tik aan. Privéwedstrijden staan niet in die lijst: alleen spelers met de deelcode kunnen meedoen."
+						"q": "Wat is het verschil tussen casual en ranked partijen?",
+						"a": "Ranked partijen tellen mee voor je ranking zodra de uitslag is bevestigd; casual partijen geven of kosten geen punten. De organisator kiest het type en kan het wijzigen zolang de partij privé is en nog niet begonnen. Lessen leveren altijd punten op."
 					},
 					{
-						"q": "Kan ik bepalen wie meedoet aan mijn wedstrijd?",
-						"a": "Ja. Stel bij het aanmaken een minimum- en maximumniveau in; spelers buiten dat bereik kunnen niet aansluiten. Wil je liever alleen met bekenden spelen, maak de wedstrijd dan privé en stuur hun de deelcode."
+						"q": "Hoe werkt de ranking?",
+						"a": "Bevestigde ranked uitslagen leveren punten op — meer als je hoger gerankte tegenstanders verslaat — en brengen je door vijf rangen: Initiate, Intermediate, Proficient, Advanced en Pro. Je profiel toont recente partijen, lessen, gewonnen punten en je statistieken per seizoen."
 					},
 					{
-						"q": "Is er een chat per wedstrijd?",
-						"a": "Elke boeking heeft een eigen groepschat voor de spelers die zich hebben aangesloten. Daarin verschijnen ook automatische updates wanneer iemand meedoet of vertrekt, wanneer de wedstrijd bevestigd is en wanneer die wordt geannuleerd."
+						"q": "Is er een chat?",
+						"a": "Elke boeking heeft een groepschat voor de deelnemers, en je kunt elke speler of coach privé een bericht sturen. In privéchats kun je iemand blokkeren, en je kunt berichten melden als spam, intimidatie of ongepast."
 					},
 					{
-						"q": "Hoe werken de ranking en de rangen?",
-						"a": "Je verdient punten voor elke gespeelde wedstrijd, en meer punten als je wint van hoger geplaatste tegenstanders. Met die punten klim je door vijf rangen — Initiate, Intermediate, Proficient, Advanced en Pro — terwijl de app je winst, verlies en huidige reeks bijhoudt, zowel voor altijd als voor het lopende seizoen."
+						"q": "Krijg ik een melding als er een baan vrijkomt?",
+						"a": "Als de club baanmeldingen heeft aangezet, stel je de dagen en tijden in die je wilt en sturen we je een pushmelding zodra er een passende baan vrijkomt. Sommige clubs bieden dit alleen aan leden."
 					},
 					{
-						"q": "Wie voert de uitslag in?",
-						"a": "Als de wedstrijd is afgelopen, vraagt de app jou — of de coach, bij een sessie met coach — om de uitslag te uploaden. De andere spelers bevestigen die, en zodra dat gebeurd is werkt het resultaat ieders ranking bij."
-					},
-					{
-						"q": "Wat gebeurt er als iemand niet op tijd betaalt?",
-						"a": "Als niet iedereen op tijd heeft betaald, wordt de wedstrijd ongeldig verklaard en krijgt iedereen die al had betaald zijn geld terug. Je krijgt een melding met uitleg over wat er is gebeurd."
+						"q": "Wat gebeurt er als een gedeelde boeking niet vol raakt?",
+						"a": "Een niet-volle gedeelde boeking houdt de baan alleen vast tot een deadline die de club instelt, afhankelijk van hoeveel spelers al betaald hebben. Gaat het tijdslot naar een andere bevestigde boeking, of wordt de partij ongeldig, dan krijgt iedereen die betaald heeft automatisch zijn geld terug en een melding."
 					}
 				]
 			},
 			{
 				"id": "lessons",
-				"title": "Coaches & lessen",
+				"title": "Lessen & annuleren",
 				"items": [
 					{
-						"q": "Hoe vind ik een coach?",
-						"a": "Open Vind een coach en zoek op coach, club of stad. Je kunt filteren op locatie, Playtomic-niveau, rankingklasse, minimale beoordeling en maximumprijs, of de snelkoppelingen voor best beoordeelde en geverifieerde coaches gebruiken. Tik op het hartje in een profiel om een coach bij je favorieten te bewaren."
+						"q": "Hoe boek ik een padelles?",
+						"a": "Zoek een coach en filter op locatie, niveau, beoordeling, prijs of taal, of open een club en kies uit haar coaches en geplande lessen. Lessen bij clubs zijn voor 1 tot 4 spelers; de eerste speler die betaalt kiest de groepsgrootte."
 					},
 					{
-						"q": "Wat kost een les?",
-						"a": "Coaches bepalen hun eigen uurtarief, dus prijzen verschillen per coach en staan altijd op hun profiel voordat je boekt. Een coach mag een ander tarief rekenen voor meespelen dan voor coachen vanaf de kant. Moet de baan ook betaald worden, dan wordt die kosten over de spelers verdeeld en apart getoond voordat je betaalt."
+						"q": "Wat kost een padelles?",
+						"a": "Je ziet de prijs voordat je boekt. Bij partnerclubs spreken club en coach een lesprijs per uur af (baan inbegrepen) die over de spelers wordt verdeeld. Coaches kunnen ook verschillende tarieven hanteren voor meespelen of coachen vanaf de zijkant."
 					},
 					{
-						"q": "Speelt de coach mee in de wedstrijd?",
-						"a": "Dat bepaalt de coach per sessie: hij of zij sluit aan bij een team en speelt mee, of coacht vanaf de kant zonder te spelen. Wat van toepassing is, staat bij de boeking, en coaches kunnen beide rollen anders beprijzen."
+						"q": "Kan ik een partij of les annuleren?",
+						"a": "Je kunt afmelden of annuleren tot de annuleringstermijn die de club of coach heeft ingesteld — 12, 24 of 48 uur voor de start — en je krijgt automatisch je geld terug. Je ziet de termijn voordat je boekt."
 					},
 					{
-						"q": "Kan ik een les of wedstrijd annuleren?",
-						"a": "Gewone wedstrijden tussen spelers kun je tot 1 uur voor aanvang annuleren of verlaten. Voor lessen geldt de annuleringstermijn die elke coach zelf instelt — 12, 24 of 48 uur van tevoren — zichtbaar op het profiel en bij het boeken. Annuleer je na die termijn, dan is terugbetaling niet gegarandeerd; dat is aan de coach."
-					},
-					{
-						"q": "Hoe kort van tevoren kan ik een coach boeken?",
-						"a": "Coaches zijn doorgaans tot 2 uur voor aanvang te boeken. Sommige coaches staan boekingen dichter op de starttijd toe; wat een coach heeft ingesteld, zie je terug in de beschikbaarheid op het profiel."
+						"q": "Ik kan niet meer na de termijn. Wat nu?",
+						"a": "Voor bevestigde partijen en lessen bij clubs gebruik je Zoek een vervanger: deel de link en de eerste speler die betaalt neemt je plek over. Je krijgt dan terug wat je betaald hebt, min de servicekosten. Dit kan tot 30 minuten voor het einde."
 					},
 					{
 						"q": "Kan ik een coach beoordelen?",
-						"a": "Je kunt één beoordeling per coach achterlaten, en de sterrenscore op een profiel is het gemiddelde van alle ontvangen beoordelingen. Beoordelingen moeten eerlijk en respectvol zijn en op een echte sessie gebaseerd — valse of beledigende beoordelingen kunnen worden verwijderd en kunnen je je account kosten."
+						"a": "Ja, één beoordeling per coach. De sterrenscore is het gemiddelde van alle beoordelingen. Beoordelingen moeten eerlijk, respectvol en gebaseerd op een echte sessie zijn; valse of beledigende beoordelingen kunnen worden verwijderd."
 					},
 					{
-						"q": "Zijn coaches in dienst van of gescreend door Padel Arena?",
-						"a": "Nee. Coaches zijn zelfstandige professionals die het platform gebruiken om spelers te vinden en betalingen te ontvangen. Wij nemen hen niet in dienst, houden geen toezicht en leiden hen niet op, we zijn geen partij bij de les die je met hen afspreekt, en zij zijn zelf verantwoordelijk voor hun kwalificaties, verzekering en belastingverplichtingen. Gebruik profielen, niveaus en beoordelingen om de juiste coach te kiezen."
+						"q": "Zijn coaches in dienst van Padel Arena?",
+						"a": "Nee. Coaches zijn onafhankelijke professionals die het platform gebruiken om spelers te vinden en betaald te worden. Wij nemen ze niet in dienst, begeleiden of trainen ze niet, en zij zijn zelf verantwoordelijk voor hun kwalificaties, verzekering en belastingen."
 					}
 				]
 			},
 			{
 				"id": "payments",
-				"title": "Betalingen & terugbetalingen",
+				"title": "Betalen & terugbetalen",
 				"items": [
 					{
 						"q": "Hoe werken betalingen?",
-						"a": "Alle betalingen lopen via Stripe, onze betaalprovider. Het geld gaat rechtstreeks van jou naar de eigen Stripe-account van de coach — Padel Arena houdt, ontvangt of beheert die gelden nooit, en je kaart- of bankgegevens bereiken onze servers niet."
+						"a": "Alle betalingen worden verwerkt door Stripe. Baanbetalingen gaan naar de eigen uitbetalingsrekening van de club, en lesbetalingen worden in de afgesproken verdeling aan club en coach uitbetaald. Je kaart- of bankgegevens komen nooit op onze servers."
 					},
 					{
-						"q": "Met welke betaalmethodes kan ik betalen?",
-						"a": "Je betaalt in het beveiligde betaalformulier van Stripe, dat de methodes toont die in jouw land beschikbaar zijn — kaarten, iDEAL en wallets zoals Google Pay in Nederland."
+						"q": "Welke betaalmethoden kan ik gebruiken?",
+						"a": "Je betaalt in het beveiligde betaalformulier van Stripe, dat de methoden toont die bij jou beschikbaar zijn — kaarten, iDEAL en wallets zoals Apple Pay en Google Pay."
 					},
 					{
-						"q": "Betaal ik de hele sessie?",
-						"a": "Nee, elke speler betaalt zijn eigen deel. Voordat je bevestigt, laat de app precies zien waarvoor je betaalt: jouw deel van de baan en, bij een sessie met coach, jouw deel van de les."
+						"q": "Zijn er servicekosten?",
+						"a": "Baanreserveringen en lessen bij clubs bevatten kleine servicekosten (incl. btw) bovenop de baan- of lesprijs. Je ziet ze altijd in het overzicht voordat je betaalt."
 					},
 					{
-						"q": "Wordt er commissie ingehouden?",
-						"a": "Stripe houdt commissie in op elke betaling aan een coach, dus de coach ontvangt iets minder dan jij betaalt. Het exacte bedrag hangt af van de gebruikte betaalmethode."
+						"q": "Geven clublidmaatschappen korting?",
+						"a": "Ja. Clubs kunnen maand- of jaarlidmaatschappen aanbieden met korting op baanreserveringen, soms alleen in daluren. De korting wordt automatisch toegepast als je bij die club een baan betaalt."
 					},
 					{
-						"q": "Wanneer krijg ik mijn geld terug na een annulering?",
-						"a": "Verlaat je een geboekte wedstrijd of les vóór de geldende annuleringstermijn, dan wordt je terugbetaling binnen maximaal 10 dagen uitgevoerd. Geannuleerde en ongeldige wedstrijden worden op dezelfde manier terugbetaald, en je krijgt daar een melding van in de app."
+						"q": "Wanneer krijg ik mijn geld terug?",
+						"a": "Terugbetalingen voor geannuleerde of ongeldige boekingen gaan automatisch via Stripe. Afhankelijk van je bank kan het tot 10 dagen duren voordat je het ziet."
 					},
 					{
 						"q": "Er ging iets mis met een betaling. Wat nu?",
-						"a": "Meld het via Instellingen → Probleem melden in de app, dan pakt ons supportteam het op. Noem de sessie en de datum, zodat we de betaling snel kunnen terugvinden."
+						"a": "Meld het via Instellingen → Een probleem melden in de app. Vermeld de boeking en de datum, zodat we de betaling snel kunnen vinden."
 					}
 				]
 			},
@@ -276,36 +419,54 @@
 				"title": "Voor coaches",
 				"items": [
 					{
-						"q": "Hoe begin ik met coachen op Padel Arena?",
-						"a": "In vier stappen: maak een account aan, doorloop Word Coach en kies een abonnement, koppel je Stripe-betaalaccount en stel je uurtarief in. De volledige uitleg staat op onze [coachingpagina](/coaching)."
+						"q": "Hoe word ik padelcoach op Padel Arena?",
+						"a": "Maak een account, meld je aan als coach en kies een abonnement, en stel daarna uitbetalingen in via Stripe (identiteitscontrole en bankgegevens). Vraag vervolgens aan om bij clubs les te geven of accepteer hun uitnodigingen. Meer op onze [pagina voor coaches](/nl/coaching)."
 					},
 					{
-						"q": "Wat kost het coachabonnement?",
-						"a": "Je kunt starten met een gratis proefmaand, zonder creditcard. Daarna is het €10 per maand, €45 voor zes maanden of €75 voor een jaar, waarbij de langere abonnementen in één keer worden betaald."
+						"q": "Wat kost coachen?",
+						"a": "30 dagen gratis, daarna €10 per maand, €45 voor 6 maanden of €75 per jaar (excl. btw). Beheer of stop je abonnement wanneer je wilt via Instellingen → Abonnement beheren."
 					},
 					{
-						"q": "Hoe en wanneer word ik betaald?",
-						"a": "Tijdens het instellen koppel je een Stripe-betaalaccount: je verifieert je identiteit en voegt je bankgegevens toe. Vanaf dan betalen spelers je rechtstreeks, komt het geld op je Stripe-account terecht en volg je elke uitbetaling in het Stripe-dashboard."
+						"q": "Hoe werkt lesgeven bij een club?",
+						"a": "Vraag aan om bij een club aan te sluiten of accepteer een uitnodiging. De club bepaalt de lesprijs per uur en jouw percentage, en kan wekelijkse of losse lessen met je inplannen. Spelers betalen in de app en jouw deel wordt direct op je eigen rekening uitbetaald."
 					},
 					{
-						"q": "Wat kan ik als coach instellen?",
-						"a": "In je coaching-dashboard stel je je wekelijkse beschikbaarheid in, de steden waarin je coacht, de talen die je spreekt, je annuleringsbeleid (12, 24 of 48 uur) en je uurtarieven — met aparte tarieven voor meespelen of coachen vanaf de kant."
+						"q": "Kan ik bij meer dan één club lesgeven?",
+						"a": "Ja — bij zoveel clubs als je wilt, zonder exclusieve contracten. De app voorkomt dubbele boekingen tussen clubs."
 					},
 					{
-						"q": "Hoe wijzig of annuleer ik mijn abonnement?",
-						"a": "Ga naar Instellingen → Abonnement beheren. Dat opent het Stripe-klantenportaal, waar je je betaalmethode kunt aanpassen, van abonnement kunt wisselen of kunt opzeggen."
+						"q": "Heb ik eigen materiaal nodig?",
+						"a": "Allebei kan. Neem je je eigen materiaal mee, dan hangen je lessen nooit af van de voorraad van de club; anders wordt de clubvoorraad gebruikt."
 					},
 					{
-						"q": "Wat gebeurt er als mijn abonnement verloopt?",
-						"a": "Je coachprofiel neemt geen nieuwe boekingen meer aan totdat je verlengt. Je account, profiel, beoordelingen en geschiedenis blijven gewoon staan: sluit opnieuw een abonnement af en alles is er weer."
+						"q": "Is er een minimumleeftijd om te coachen?",
+						"a": "Je moet minimaal 18 jaar zijn om als coach betalingen te ontvangen. We kunnen om een leeftijdsbewijs vragen voordat uitbetalingen worden ingeschakeld."
+					}
+				]
+			},
+			{
+				"id": "clubs",
+				"title": "Voor clubs",
+				"items": [
+					{
+						"q": "Wat kan ik beheren in het club-ERP?",
+						"a": "Banen en foto's, openingstijden en uitzonderingen, boekingsduur, prijzen en piekuren, annulerings- en reserveringsregels, lidmaatschappen, baanmeldingen, vaste wekelijkse boekingen, materiaal, medewerkers met rechten, coaches en lessen — plus een overzicht van bezetting en omzet."
 					},
 					{
-						"q": "Geldt er een minimumleeftijd om te coachen?",
-						"a": "Voor een gewoon spelersaccount geldt geen minimumleeftijd, maar je moet minstens 18 zijn om een betaalaccount te openen en als coach betalingen te ontvangen. We kunnen om een leeftijdsbewijs vragen voordat we betalingen inschakelen."
+						"q": "Wat kost het voor een club?",
+						"a": "Het ERP inrichten is gratis. Je club verschijnt in de app voor spelers zodra je uitbetalingen hebt ingesteld en een abonnement hebt geactiveerd, vanaf €19,99 per maand. Op betalingen voor lidmaatschappen geldt 5% platformkosten; bij baanreserveringen betaalt de speler de servicekosten."
 					},
 					{
-						"q": "Wat is het Founding Coach-programma?",
-						"a": "Voor elk nieuw gebied stellen we een eerste groep coaches samen. Founding coaches krijgen een vol jaar coachabonnement gratis, voorrang in de zoekresultaten bij spelers die een coach zoeken, en directe invloed op wat we hierna bouwen. Je aanmelden voor het programma staat los van het aanmaken van je account."
+						"q": "Hoe wordt een club betaald?",
+						"a": "Via je eigen Stripe-uitbetalingsrekening. Baanbetalingen en lidmaatschappen gaan naar je rekening, en jouw deel van lesbetalingen wordt er automatisch naar overgemaakt."
+					},
+					{
+						"q": "Kunnen we spelers en boekingen uit ons oude systeem meenemen?",
+						"a": "Ja. Importeer spelers en boekingen uit een CSV-bestand, controleer het voorbeeld en bevestig. Je bevestigt dat je toestemming van je spelers hebt voordat je importeert; geïmporteerde spelers kunnen inloggen met een inlogcode."
+					},
+					{
+						"q": "Zit het club-ERP in de mobiele app?",
+						"a": "Nee, het club-ERP draait op het web (als PWA) op elke computer of tablet. Spelers en coaches gebruiken de app voor iOS, Android of het web."
 					}
 				]
 			},
@@ -315,54 +476,49 @@
 				"items": [
 					{
 						"q": "Welke gegevens verzamelen jullie over mij?",
-						"a": "Je e-mailadres, je wachtwoord (gehasht opgeslagen — wij zien het nooit), je voor- en achternaam, je avatar, je voorkeurstaal en je Google-ID als je met Google inlogt. We verzamelen of bewaren geen kaart- of bankgegevens; dat regelt Stripe volledig. Het volledige overzicht staat in ons [Privacybeleid](/privacy)."
+						"a": "Je accountgegevens (e-mail, naam, avatar, taal, Google- of Apple-ID als je die gebruikt), optionele profielgegevens zoals je niveau, speelhand, baankant en telefoonnummer, je boekingen, uitslagen en chats, en je locatie als je in de buurt zoekt. Kaartgegevens worden door Stripe verwerkt, nooit door ons. Het volledige overzicht staat in ons [Privacybeleid](/privacy)."
 					},
 					{
 						"q": "Kan ik mijn account verwijderen?",
-						"a": "Ja, op elk moment — je hoeft alleen openstaande boekingen, betalingen of terugbetalingen eerst af te ronden. Daarna verwijderen of anonimiseren we je persoonsgegevens binnen een redelijke termijn, behalve wat we wettelijk moeten bewaren, zoals financiële administratie."
+						"a": "Ja, via de instellingen in de app. Komende boekingen moet je eerst afronden, en clubeigenaren of coaches op een clubrooster moeten dat eerst afbouwen. Daarna beëindigen we je abonnementen en anonimiseren we je persoonsgegevens; we bewaren alleen wat de wet vereist, zoals betalingsgegevens."
 					},
 					{
 						"q": "Hoe oefen ik mijn AVG-rechten uit?",
-						"a": "Mail naar contact@contact.padelxarena.com om je gegevens in te zien, te corrigeren, te exporteren of te laten verwijderen, of om bezwaar te maken tegen de verwerking of die te beperken. Waar de verwerking op toestemming berust, kun je die altijd intrekken, en je kunt altijd een klacht indienen bij de Autoriteit Persoonsgegevens."
+						"a": "Schrijf naar contact@contact.padelxarena.com om je gegevens in te zien, te corrigeren, te exporteren of te verwijderen, of om bezwaar te maken tegen of de verwerking te beperken. Je kunt altijd een klacht indienen bij de Autoriteit Persoonsgegevens."
 					},
 					{
-						"q": "Wat is Playtomic-verificatie?",
-						"a": "Je kunt de URL van je Playtomic-profiel en je niveau (0 tot 7) ter beoordeling insturen. Zodra we het valideren, wordt je niveau in de app bijgewerkt en krijgt je profiel het label “Playtomic Verified”, wat spelers en coaches helpt het juiste niveau te vinden. We kunnen een verificatie weigeren, om meer bewijs vragen of terugdraaien als de informatie niet klopt of verouderd is."
+						"q": "Iemand gedroeg zich slecht. Hoe meld ik dat?",
+						"a": "Meld een chatbericht of gebruiker vanuit de chat, blokkeer iemand in privéchats, of neem contact op met support via Instellingen → Een probleem melden. Discriminatie, intimidatie, bedreiging, fraude en misbruik kunnen leiden tot directe schorsing of verwijdering."
 					},
 					{
-						"q": "Iemand gedroeg zich niet netjes. Hoe meld ik dat?",
-						"a": "Meld de persoon via zijn of haar profiel met Probleem indienen, of neem contact op met support via Instellingen → Probleem melden. Discriminatie, intimidatie, bedreiging, beledigend gedrag, laster en fraude worden niet getolereerd en kunnen leiden tot onmiddellijke schorsing of permanente verwijdering, en waar relevant tot een melding bij de autoriteiten."
-					},
-					{
-						"q": "Geldt er een minimumleeftijd voor de app?",
-						"a": "Voor een algemeen account geldt geen minimumleeftijd, al moet je 18 zijn om als coach betalingen te ontvangen. Ben je ouder of voogd en denk je dat je kind zich zonder jouw toestemming heeft aangemeld, neem dan contact op — dan bekijken we het account."
-					},
-					{
-						"q": "Wie is verantwoordelijk als er tijdens een sessie iets gebeurt?",
-						"a": "Sessies worden rechtstreeks tussen gebruikers afgesproken, en Padel Arena is niet verantwoordelijk voor blessures, ongevallen, verlies, no-shows of de kwaliteit van een les. Speel binnen je kunnen en gebruik de meld- en beoordelingsfuncties als er iets misgaat. De volledige disclaimer staat in artikel 9 van onze [Algemene Voorwaarden](/terms)."
+						"q": "Wie is verantwoordelijk als er iets gebeurt tijdens een sessie?",
+						"a": "Padel Arena is niet verantwoordelijk voor blessures, ongelukken, verlies of no-shows tijdens sessies die via het platform zijn geregeld. Speel binnen je kunnen en gebruik de meldfuncties als er iets misgaat. Zie artikel 13 van onze [Algemene Voorwaarden](/terms)."
 					}
 				]
 			}
 		],
 		"contactTitle": "Nog een vraag?",
-		"contactSubtitle": "Stuur ons een e-mail en we komen bij je terug. Gaat het over een specifieke boeking of betaling, meld het dan via Instellingen → Probleem melden in de app, dan vinden we het sneller terug.",
+		"contactSubtitle": "Stuur ons een e-mail en we reageren zo snel mogelijk. Gaat het om een specifieke boeking of betaling? Meld het via Instellingen → Een probleem melden in de app, dan vinden we het sneller.",
 		"contactCta": "Mail ons",
 		"legalNote": "De bindende details staan in onze [Algemene Voorwaarden](/terms) en ons [Privacybeleid](/privacy)."
 	},
 	"legal": {
 		"lastUpdated": "Laatst bijgewerkt:",
-		"englishNote": "Dit document is alleen beschikbaar in het Engels."
+		"englishNote": "Dit document is alleen in het Engels beschikbaar.",
+		"contents": "Inhoud"
 	},
 	"footer": {
-		"description": "Verbind direct met padelcoaches en spelers — geen clubtussenpersonen, geen verborgen kosten. Gewoon boeken, spelen en verbeteren.",
+		"tagline": "Spelen, coachen en padel beheren in één ecosysteem",
 		"platform": "Platform",
 		"features": "Functies",
-		"howItWorks": "Hoe Het Werkt",
+		"howItWorks": "Hoe het werkt",
 		"signUp": "Aanmelden",
-		"faq": "Veelgestelde Vragen",
+		"faq": "Veelgestelde vragen",
 		"legal": "Juridisch",
 		"privacy": "Privacybeleid",
-		"terms": "Servicevoorwaarden",
+		"terms": "Algemene Voorwaarden",
+		"englishOnly": "Alleen in het Engels",
+		"language": "Taal",
 		"rights": "Padel Arena. Alle rechten voorbehouden."
 	}
 }

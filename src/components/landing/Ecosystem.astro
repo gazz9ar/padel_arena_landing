@@ -1,0 +1,51 @@
+---
+import Icon from '../site/Icon.astro';
+import type { IconName } from '../site/icons';
+import type { Translations } from '../../i18n/translations';
+
+interface Props {
+	t: Translations['ecosystem'];
+}
+
+const { t } = Astro.props;
+const icons: IconName[] = ['cap', 'pin', 'users'];
+---
+
+<section id="ecosystem" class="bg-ink">
+	<div class="mx-auto max-w-[1168px] px-4 py-20 text-center md:px-6 md:py-32">
+		<h2 class="text-[2.5rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#e2e1f6] md:text-5xl">
+			{t.title1}
+			<span class="text-gradient block pb-1">{t.title2}</span>
+		</h2>
+		<p class="mx-auto mt-5 max-w-[42rem] text-lg leading-relaxed text-[#c4c6dc]">{t.subtitle}</p>
+
+		<div class="relative mx-auto mt-14 max-w-[960px]">
+			<ol class="grid gap-10 md:grid-cols-3 md:gap-6">
+				{
+					t.nodes.map((n, i) => (
+						<li class="relative flex flex-col items-center">
+							{i > 0 && (
+								<span
+									class="absolute right-[calc(50%+7.125rem)] top-11 hidden h-px w-[6.25rem] bg-brand md:block"
+									aria-hidden="true"
+								/>
+							)}
+							<span class="flex h-[88px] w-[88px] items-center justify-center rounded-full border-[1.5px] border-brand bg-surface text-brand">
+								<Icon name={icons[i]} class="h-6 w-6" />
+							</span>
+							<h3 class="mt-5 text-xl font-semibold text-[#e4e4ec]">{n.title}</h3>
+							<p class="mt-2 max-w-[15rem] text-[0.9375rem] leading-relaxed text-[#c4c6dc]">{n.body}</p>
+						</li>
+					))
+				}
+			</ol>
+
+			<svg class="mx-auto mt-4 hidden h-16 w-[68%] md:block" viewBox="0 0 680 64" preserveAspectRatio="none" fill="none" aria-hidden="true">
+				<path d="M680 0v46a12 12 0 0 1-12 12H12A12 12 0 0 1 0 46V14" stroke="#00e296" stroke-width="1.5" stroke-dasharray="6 6" vector-effect="non-scaling-stroke" />
+				<path d="M-7 14 0 2l7 12z" fill="#00e296" />
+			</svg>
+		</div>
+
+		<p class="mx-auto mt-6 max-w-[48rem] text-[0.9375rem] font-medium text-brand md:mt-2">{t.loop}</p>
+	</div>
+</section>

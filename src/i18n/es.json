@@ -1,142 +1,293 @@
 {
 	"meta": {
-		"homeTitle": "Padel Arena — Encontrá Coaches de Pádel y Reservá Clases Directo",
-		"homeDescription": "Padel Arena conecta a jugadores de pádel directamente con coaches independientes — reservá clases de pádel a precio justo, encontrá compañeros de tu nivel y seguí tu progreso. Sin intermediarios de clubes.",
-		"coachingTitle": "Convertite en Coach — Padel Arena",
-		"coachingDescription": "Empezá a dar clases en Padel Arena en unos simples pasos. Definí tus tarifas y disponibilidad y cobrá directamente a través de la app.",
-		"privacyTitle": "Política de Privacidad — Padel Arena",
-		"termsTitle": "Términos y Condiciones — Padel Arena",
-		"faqTitle": "Preguntas Frecuentes — Padel Arena",
-		"faqDescription": "Respuestas sobre reservar coaches, unirte a partidos, pagos y reembolsos, suscripciones para coaches y cómo Padel Arena maneja tus datos."
+		"players": {
+			"title": "Padel Arena — Partidos, clases de pádel y pistas cerca tuyo",
+			"description": "Sumate a partidos abiertos de tu nivel, reservá clases de pádel y pistas en clubes cerca tuyo y dividí el costo con un toque. Gratis para jugadores en Web, iOS y Android."
+		},
+		"coaches": {
+			"title": "App para profesores de pádel — Enseñá en cualquier club | Padel Arena",
+			"description": "Dá clases de pádel en todos los clubes que quieras, definí tus tarifas y sesiones y cobrá directo en tu propia cuenta. 30 días gratis, después €10 por mes."
+		},
+		"clubs": {
+			"title": "Software para clubes de pádel — Reservas y gestión | Padel Arena",
+			"description": "Gestioná tu club de pádel desde un ERP web: pistas, precios, horas pico, membresías, empleados y profesores. Llená las horas valle. Configuración gratis, desde €19,99/mes."
+		},
+		"faqTitle": "Preguntas frecuentes — Padel Arena",
+		"faqDescription": "Respuestas sobre reservar pistas y clases de pádel, sumarte a partidos, pagos y reembolsos, suscripciones para profesores y clubes, las apps y tus datos."
 	},
 	"nav": {
+		"label": "Principal",
 		"features": "Funciones",
-		"howItWorks": "Cómo Funciona",
-		"community": "Comunidad",
-		"coaches": "Coaches",
-		"logIn": "Iniciar Sesión",
-		"getStarted": "Comenzar"
+		"howItWorks": "Cómo funciona",
+		"ecosystem": "Ecosistema",
+		"pricing": "Precios",
+		"login": "Ingresar",
+		"menu": "Menú",
+		"language": "Idioma",
+		"viewingFor": "Viendo contenido para:",
+		"audiences": {
+			"players": "Jugadores",
+			"coaches": "Profesores",
+			"clubs": "Clubes"
+		}
 	},
-	"hero": {
-		"badge": "Acceso Anticipado",
-		"title1": "Una Nueva Forma de",
-		"title2": "Entrenar y Aprender",
-		"subtitle": "Entrená con coaches reales durante partidos reales — feedback en vivo mientras jugás, no solo teoría en una clase.",
-		"cta": "Empezá Gratis",
-		"secondaryCta": "Ver Cómo Funciona"
+	"common": {
+		"startPlaying": "Empezá gratis",
+		"applyCoach": "Sumate como profesor",
+		"registerClub": "Registrá tu club",
+		"seeHowItWorks": "Ver cómo funciona",
+		"downloadOn": "Descargalo en el",
+		"appStore": "App Store",
+		"getItOn": "Disponible en",
+		"googlePlay": "Google Play",
+		"orUseWebApp": "O usá la app web",
+		"appLogin": "Ingresar a la app",
+		"erpOnWeb": "El ERP para clubes funciona en la web.",
+		"erpOnWebPwa": "El ERP para clubes funciona en la web (PWA).",
+		"alreadyPartner": "¿Ya sos socio?",
+		"clubPortal": "Portal del club",
+		"howTitle": "Cómo funciona",
+		"howSubtitle": "Tres pasos y estás adentro."
 	},
-	"features": {
-		"label": "Funciones",
-		"title1": "Evitá las Cuotas del Club,",
-		"title2": "Quedáte con el Juego",
-		"subtitle": "Padel Arena te conecta directamente con coaches y jugadores, eliminando los recargos de los clubes para que puedas jugar más por menos.",
-		"cards": [
-			{
-				"title": "Reservá Coaches Directo",
-				"description": "Encontrá coaches certificados cerca tuyo y reservá clases privadas o grupales a precios justos — sin recargo del club."
+	"audiences": {
+		"players": {
+			"badge": "Para jugadores · Gratis en Web, iOS y Android",
+			"title1": "Encontrá tu próximo partido",
+			"title2": "o clase de pádel - al instante.",
+			"subtitle": "Sumate a partidos abiertos de tu nivel, reservá profesores en clubes cerca tuyo y dividí el costo con un toque.",
+			"stats": [
+				{ "value": "€0", "label": "Gratis para jugadores en Web, iOS y Android" },
+				{ "value": "Cualquier club", "label": "Más profesores y horarios cerca tuyo, en todos los clubes" },
+				{ "value": "Dividido", "label": "Cada uno paga solo su parte, al instante" },
+				{ "value": "Directo", "label": "Los pagos van directo a profesores y clubes" }
+			],
+			"showcase": {
+				"eyebrow": "Hecho para jugadores",
+				"title1": "Tu vida de pádel,",
+				"title2": "en tu bolsillo",
+				"body": "Encontrá partidos, clases y pistas libres cerca tuyo. Reservas, pagos, resultados y ranking en una sola cuenta en Web, iOS y Android.",
+				"checks": [
+					"Más profesores y horarios de club cerca tuyo",
+					"Pagá solo tu parte, al instante",
+					"Partidos según tu nivel",
+					"Historial de partidos y estadísticas de ranking"
+				],
+				"imgAlt": "Jugador de pádel revisando la app de Padel Arena junto a la pista",
+				"notifications": [
+					{ "title": "+25 puntos ganados", "detail": "Subiste a Advanced", "time": "ahora" },
+					{ "title": "Partido confirmado", "detail": "4/4 pagado · €25", "time": "hace 2 min" },
+					{ "title": "Partido abierto cerca", "detail": "Jue 19:00 · queda 1 lugar", "time": "hace 5 min" },
+					{ "title": "Nueva clase disponible", "detail": "Diego · Sáb 10:00 · €35", "time": "hace 8 min" }
+				]
 			},
-			{
-				"title": "Conectá con Jugadores",
-				"description": "Encontrá jugadores de tu nivel al instante. Armá tu red, organizá partidos y nunca más te quedes sin compañero."
+			"features": {
+				"eyebrow": "Valor central",
+				"title1": "Jugá más,",
+				"title2": "jugá mejor",
+				"subtitle": "Todo lo que necesitás para jugar más, y mejor.",
+				"items": [
+					{ "title": "Pagos divididos", "body": "Cada jugador paga solo su parte, al instante y de forma segura." },
+					{ "title": "Partidos abiertos y clases", "body": "Más profesores y horarios de club cerca, sumate con un toque." },
+					{ "title": "Ranking y estadísticas", "body": "Los resultados confirmados te hacen avanzar por cinco rangos, de Initiate a Pro." },
+					{ "title": "Reemplazo de lugar", "body": "Si un jugador se baja, el lugar se libera para que otro lo tome." }
+				]
 			},
-			{
-				"title": "Seguí Tu Progreso",
-				"description": "Subí en el ranking mientras jugás. Seguí tu porcentaje de victorias, historial de partidos y compará con otros jugadores."
-			},
-			{
-				"title": "Sesiones Accesibles",
-				"description": "Pagale a los coaches directamente por la app con precios transparentes. Sin sorpresas, sin comisiones de club."
+			"how": {
+				"eyebrow": "Jugadores",
+				"steps": [
+					{ "title": "Creá tu cuenta gratis", "body": "Registrate en Web, iOS o Android y configurá tu nivel y tu ciudad." },
+					{ "title": "Encontrá un partido o un profesor", "body": "Sumate a partidos abiertos o reservá un profesor en clubes cerca tuyo." },
+					{ "title": "Pagá tu parte y jugá", "body": "Cada uno paga su parte al instante. Jugá, cargá el resultado y subí en el ranking." }
+				]
 			}
+		},
+		"coaches": {
+			"badge": "Para profesores · 30 días gratis, después €10/mes",
+			"title1": "Enseñá en cualquier club.",
+			"title2": "Cobrá directo.",
+			"subtitle": "Sumate a todos los clubes que quieras, definí tus tarifas y sesiones y recibí los pagos directo en tu propia cuenta.",
+			"stats": [
+				{ "value": "30 días", "label": "Prueba gratis, después €10 por mes" },
+				{ "value": "Cualquier club", "label": "Enseñá donde elijas — sin contratos de exclusividad" },
+				{ "value": "2 tarifas", "label": "Una cuando jugás, otra cuando dirigís" },
+				{ "value": "Directo", "label": "Cobrás directo en tu propia cuenta" }
+			],
+			"showcase": {
+				"eyebrow": "Hecho para profesores",
+				"title1": "Tu negocio de clases,",
+				"title2": "en tu bolsillo",
+				"body": "Enseñá en los clubes que elijas, organizá tus propias sesiones y cobrá directo en tu propia cuenta. Un perfil, todos los clubes que quieras.",
+				"checks": [
+					"Pedí enseñar en cualquier club",
+					"Aceptá invitaciones de clubes",
+					"Dos tarifas y sesiones de 1 a 4 jugadores",
+					"Llevá tu propio material o usá el del club"
+				],
+				"imgAlt": "Profesor de pádel revisando nuevas reservas en la app de Padel Arena",
+				"notifications": [
+					{ "title": "Solicitud aceptada", "detail": "Padel Club Zuidoost", "time": "ahora" },
+					{ "title": "Pago enviado", "detail": "Cobrado directo", "time": "hace 2 min" },
+					{ "title": "Nueva reserva", "detail": "Sáb 10:00 · 2 jugadores", "time": "hace 5 min" },
+					{ "title": "Ingresos de la semana", "detail": "+€210 esta semana", "time": "hace 8 min" }
+				]
+			},
+			"features": {
+				"eyebrow": "Valor central",
+				"title1": "Más clases,",
+				"title2": "menos papeleo",
+				"subtitle": "Todo para gestionar tus clases, club por club.",
+				"items": [
+					{ "title": "Libertad multi-club", "body": "Pedí enseñar en cualquier club o aceptá invitaciones. Sin contratos de exclusividad." },
+					{ "title": "Dos tarifas", "body": "Una tarifa cuando jugás y otra cuando dirigís desde afuera." },
+					{ "title": "Tus propias sesiones", "body": "Dá sesiones de 1 a 4 jugadores con tu propia agenda." },
+					{ "title": "Tu material o el del club", "body": "Llevá tu propio material o usá el stock del club — tu material nunca bloquea una reserva." }
+				]
+			},
+			"how": {
+				"eyebrow": "Profesores",
+				"steps": [
+					{ "title": "Postulate y configurá tus cobros", "body": "Creá tu perfil de profesor, verificá tu identidad y configurá tus cobros. 30 días gratis." },
+					{ "title": "Sumate a clubes y armá tus sesiones", "body": "Pedí enseñar en clubes o aceptá invitaciones, y definí tarifas, tamaño de grupo y material." },
+					{ "title": "Enseñá y cobrá directo", "body": "Los jugadores te reservan y te pagan directo en tu propia cuenta." }
+				]
+			}
+		},
+		"clubs": {
+			"badge": "Para clubes · Configuración gratis · ERP web",
+			"title1": "Convertí las horas valle vacías",
+			"title2": "en ingresos.",
+			"subtitle": "Llená las horas valle con profesores independientes y gestioná tu club desde un ERP web completo. La configuración es gratis; suscribite cuando estés listo para salir en vivo.",
+			"stats": [
+				{ "value": "Horas valle", "label": "Convertí las horas vacías en ingresos" },
+				{ "value": "€0", "label": "Para configurar tu ERP web completo" },
+				{ "value": "Cualquier profe", "label": "Invitá profesores o aceptá sus solicitudes — sin costos de contratación" },
+				{ "value": "Directo", "label": "Pistas y membresías cobradas directo en tu cuenta" }
+			],
+			"showcase": {
+				"eyebrow": "Hecho para clubes",
+				"title1": "Tu club,",
+				"title2": "siempre lleno",
+				"body": "Llená las horas valle con profesores independientes y gestioná cada pista, precio, socio y empleado desde un ERP web — configuración gratis.",
+				"checks": [
+					"Monetizá las horas valle",
+					"Excluí las horas pico de las solicitudes de profesores",
+					"Control de inventario de material",
+					"Membresías y permisos del equipo"
+				],
+				"imgAlt": "Gerente de un club de pádel celebrando los ingresos en el ERP web de Padel Arena",
+				"notifications": [
+					{ "title": "Hora valle cubierta", "detail": "Mar 14:00 · Profe Diego", "time": "ahora" },
+					{ "title": "Ingresos de pistas", "detail": "+€48 hoy", "time": "hace 2 min" },
+					{ "title": "Nueva solicitud de profesor", "detail": "Profe Diego", "time": "hace 5 min" },
+					{ "title": "Alerta de material", "detail": "Quedan solo 2 palas", "time": "hace 8 min" }
+				]
+			},
+			"features": {
+				"eyebrow": "Valor central",
+				"title1": "Llená más pistas,",
+				"title2": "trabajá menos",
+				"subtitle": "Un ERP web pensado para llenar tus pistas.",
+				"items": [
+					{ "title": "Monetización de horas valle", "body": "Convertí las horas vacías en ingresos, sin costos fijos de contratación." },
+					{ "title": "ERP web", "body": "Pistas, horarios, precios, horas pico, membresías y empleados en un solo lugar." },
+					{ "title": "Solicitudes e invitaciones de profesores", "body": "Invitá profesores o aceptá sus solicitudes, y excluí las horas pico cuando las necesites." },
+					{ "title": "Inventario de material", "body": "Controlá el stock por clase. Si se agota, las clases se pausan — los profesores con material propio quedan exentos." }
+				]
+			},
+			"how": {
+				"eyebrow": "Clubes",
+				"steps": [
+					{ "title": "Registrate y configurá gratis", "body": "Creá la cuenta de tu club y configurá pistas, horarios, precios y horas pico en el ERP web." },
+					{ "title": "Configurá cobros y suscribite", "body": "Configurá tus cobros y activá tu suscripción para salir en vivo en la app." },
+					{ "title": "Llená las horas valle", "body": "Aceptá solicitudes de profesores, publicá clases y dejá que los jugadores reserven y paguen." }
+				]
+			}
+		}
+	},
+	"payments": {
+		"title1": "Los pagos van",
+		"title2": "directo a quien corresponde",
+		"subtitle": "Padel Arena nunca retiene tu dinero. Cada pago va directo del jugador al profesor o al club.",
+		"player": { "title": "Jugador", "body": "Paga solo su parte al reservar." },
+		"secure": { "title": "Pagos seguros", "body": "Pagos divididos sin custodia de fondos." },
+		"coach": { "title": "Profesor", "body": "Cobra directo en su propia cuenta." },
+		"club": { "title": "Club", "body": "Pistas y membresías cobradas directo." },
+		"chips": [
+			"Sin custodia de fondos",
+			"Pagos divididos por jugador",
+			"Reembolsos automáticos si una reserva se cancela o se desplaza"
 		]
 	},
-	"howItWorks": {
-		"label": "Cómo Funciona",
-		"title1": "No Es Una Clase",
-		"title2": "Convencional",
-		"steps": [
-			{
-				"title": "Creá Tu Perfil",
-				"description": "Registrate gratis y configurá tu nivel, ubicación y objetivos."
-			},
-			{
-				"title": "Sumá un Coach al Partido",
-				"description": "Reservá un coach para que juegue con vos o mire desde afuera durante tu partido — condiciones reales, presión real."
-			},
-			{
-				"title": "Mejorá Mientras Jugás",
-				"description": "Recibí consejos en vivo durante el partido y un análisis personalizado de tu juego al terminar."
-			}
-		]
+	"band": {
+		"title1": "Una cuenta",
+		"title2": "Todas las pistas",
+		"line": ["Jugadores", "Profesores", "Clubes"]
 	},
-	"showcase": {
-		"label": "Para Jugadores y Coaches",
-		"title1": "Tu Vida de Pádel,",
-		"title2": "En Tu Bolsillo",
-		"description": "Gestioná todo desde un solo lugar — sesiones, reservas con coaches, historial de partidos y pagos. Chau grupos de WhatsApp y recepciones de clubes.",
-		"checks": [
-			"Reserva directa de coaches — sin intermediarios",
-			"Precios transparentes sin costos ocultos",
-			"Emparejamiento por nivel de juego",
-			"Historial de sesiones y estadísticas"
+	"ecosystem": {
+		"title1": "Un ecosistema",
+		"title2": "Todos ganan",
+		"subtitle": "Profesores, clubes y jugadores se potencian entre sí: más profesores significa más clases en horas valle, y más jugadores en el club.",
+		"nodes": [
+			{ "title": "Más profesores", "body": "La libertad multi-club lleva nuevas clases a cada pista." },
+			{ "title": "Horas valle más llenas", "body": "Las clases convierten horas vacías en ingresos y nuevos socios." },
+			{ "title": "Más jugadores", "body": "Más profesores y horarios cerca, con pagos divididos al instante." }
 		],
-		"imgAlt": "App Padel Arena"
+		"loop": "Más jugadores, más demanda de profesores, más clases en horas valle — y el ciclo sigue creciendo."
+	},
+	"pricing": {
+		"title1": "Precios",
+		"title2": "simples",
+		"subtitle": "Gratis para jugadores. Planes claros para profesores y clubes.",
+		"availableOn": "Disponible en",
+		"web": "Web",
+		"ios": "iOS",
+		"android": "Android",
+		"webPwa": "Web (PWA)",
+		"players": {
+			"label": "Jugadores",
+			"period": "Gratis para siempre",
+			"price": "€0",
+			"items": [
+				"Buscá profesores, clases y partidos abiertos",
+				"Pagos divididos, rápidos y seguros",
+				"Ranking e historial de partidos"
+			]
+		},
+		"coaches": {
+			"label": "Profesores",
+			"badge": "30 días gratis",
+			"period": "Por mes",
+			"price": "€10",
+			"note": "30 días gratis - o €45 / 6 meses · €75 / año (IVA no incluido).",
+			"items": [
+				"Pedí enseñar en cualquier club",
+				"Dos tarifas y tus propias sesiones",
+				"Cobros directos en tu propia cuenta"
+			]
+		},
+		"clubs": {
+			"label": "Clubes",
+			"period": "Desde",
+			"price": "€19,99",
+			"note": "Suscribite solo cuando estés listo para salir en vivo",
+			"items": [
+				"ERP web completo, configurado sin costo",
+				"Visible en la app una vez suscripto",
+				"Cobros directos de pistas y membresías"
+			],
+			"platformNote": "El ERP para clubes no está en las apps móviles."
+		}
 	},
 	"cta": {
-		"label": "Sumate a la Comunidad",
-		"title1": "¿Listo Para Jugar",
-		"title2": "Sin Pagar de Más?",
-		"subtitle": "Unite a jugadores y coaches que ya ahorran tiempo y plata con Padel Arena. Tu próximo partido está a un toque.",
-		"button": "Empezá Gratis",
-		"disclaimer": "Sin tarjeta de crédito. Gratis para siempre para jugadores."
-	},
-	"coachCTA": {
-		"label": "Para Coaches",
-		"title1": "¿Sos",
-		"title2": "Coach?",
-		"subtitle": "Convertí tu experiencia en ingresos. Poné tus propias tarifas, manejá tu agenda y cobrá directo — sin comisiones de club, sin perseguir pagos. Nosotros nos encargamos de las reservas para que vos te enfoques en entrenar.",
-		"button": "Ver Cómo Funciona",
-		"perks": [
-			"Poné tus propias tarifas por hora",
-			"Cobrá de forma segura con Stripe",
-			"Entrená según tu propia agenda"
-		]
-	},
-	"coaching": {
-		"metaTitle": "Convertite en Coach — Padel Arena",
-		"metaDescription": "Empezá a entrenar en Padel Arena en pocos pasos simples. Poné tus tarifas, tu disponibilidad y cobrá directo por la app.",
-		"badge": "Entrená con Padel Arena",
-		"title1": "Convertite en Coach en",
-		"title2": "4 Pasos Simples",
-		"subtitle": "Compartí tu juego, hacé crecer tu cartera de clientes y cobrá directo. Seguí esta guía paso a paso para empezar.",
-		"stepsLabel": "Paso a paso",
-		"stepLabel": "Paso",
-		"steps": [
-			{
-				"title": "Registrá una cuenta",
-				"description": "Registrate en segundos — usá tu email y contraseña, o simplemente iniciá sesión con tu cuenta de Google."
-			},
-			{
-				"title": "Convertite en coach",
-				"description": "Completá algunos datos sobre vos y elegí el plan de suscripción que mejor te quede."
-			},
-			{
-				"title": "Configurá tu cuenta de pagos",
-				"description": "Andá a tu panel de coaching y conectá tu cuenta de Stripe para empezar a recibir pagos."
-			},
-			{
-				"title": "Configurá tus precios",
-				"description": "En tu panel de coaching, definí cuánto querés cobrar por hora. Vos tenés el control total de tus tarifas."
-			}
-		],
-		"finalTitle": "¿Listo para empezar a entrenar?",
-		"finalSubtitle": "Creá tu cuenta hoy y convertí tu juego de pádel en ingresos.",
-		"finalButton": "Convertite en Coach"
+		"title1": "¿Listo para sumarte",
+		"title2": "a la comunidad?",
+		"subtitle": "Jugadores, profesores y clubes en una sola cuenta, en Web, iOS y Android."
 	},
 	"faq": {
-		"badge": "Centro de Ayuda",
+		"badge": "Centro de ayuda",
 		"title1": "Preguntas",
-		"title2": "Frecuentes",
-		"subtitle": "Cómo funcionan las reservas, los partidos, los pagos y tu cuenta en Padel Arena. Si tu pregunta no está acá, escribinos — respondemos todos los mensajes.",
+		"title2": "frecuentes",
+		"subtitle": "Cómo funcionan los partidos, las clases, las reservas de pistas, los pagos y tu cuenta en Padel Arena. Si tu pregunta no está acá, escribinos — respondemos todos los mensajes.",
 		"jumpLabel": "Ir a",
 		"categories": [
 			{
@@ -145,99 +296,91 @@
 				"items": [
 					{
 						"q": "¿Qué es Padel Arena?",
-						"a": "Padel Arena conecta directamente a coaches independientes de pádel con jugadores. Podés reservar clases, organizar tus propios partidos, sumarte a partidos abiertos cerca tuyo y seguir tu ranking, todo en una sola app. No hay club ni intermediario en el medio, así que el coach se queda con más de lo que cobra y vos pagás menos."
+						"a": "Padel Arena reúne a jugadores, profesores y clubes en una sola cuenta. Los jugadores se suman a partidos abiertos de su nivel, reservan clases y pistas en clubes asociados y dividen el costo. Los profesores independientes enseñan en todos los clubes que quieran y cobran directo. Los clubes gestionan pistas, precios, membresías, empleados y profesores desde un ERP web."
 					},
 					{
 						"q": "¿Padel Arena es gratis?",
-						"a": "Para los jugadores sí: crear una cuenta, buscar coaches y sumarte a partidos no cuesta nada, y solo pagás las sesiones que reservás. Los coaches pagan una suscripción para ofrecer clases, que arranca con un mes de prueba gratis."
+						"a": "Para los jugadores sí: crear una cuenta y buscar partidos y profesores no cuesta nada — solo pagás lo que reservás. Las reservas de pistas en clubes incluyen una pequeña tarifa de servicio, que siempre ves antes de pagar. Los profesores tienen 30 días gratis y después €10 por mes (o €45 por 6 meses, €75 por año, IVA no incluido). Los clubes configuran el ERP gratis y se suscriben desde €19,99 por mes cuando quieren salir en vivo."
 					},
 					{
-						"q": "¿Tengo que descargar la app de una tienda?",
-						"a": "No. Padel Arena es una progressive web app: abrí [app.padelxarena.com](https://app.padelxarena.com) en tu navegador y listo. Desde el celular podés usar “Agregar a pantalla de inicio” para tener el ícono y la experiencia a pantalla completa, sin pasar por ninguna tienda de apps."
+						"q": "¿Hay app para iPhone y Android?",
+						"a": "Sí. Padel Arena está disponible en iOS y Android y como app web en [app.padelxarena.com](https://app.padelxarena.com) — es la misma cuenta en todos lados. El ERP para dueños y empleados de clubes funciona solo en la web."
 					},
 					{
 						"q": "¿Cómo creo una cuenta?",
-						"a": "Registrate con tu email y una contraseña, o usá el inicio de sesión con Google. Si te registrás con email te mandamos un link de confirmación que tenés que abrir antes de iniciar sesión. Después configurás tu nombre, tu nivel y tu ubicación, y ya podés jugar."
+						"a": "Registrate con tu email y una contraseña, o continuá con Google o Apple. Si te registrás con email, confirmás tu dirección con un link que te enviamos. Si tu cuenta no tiene contraseña (por ejemplo, porque te agregó un club), te mandamos por email un código de acceso de un solo uso. Después configurás tu nivel y tu ciudad y listo."
 					},
 					{
-						"q": "¿En qué idiomas está disponible la app?",
-						"a": "En inglés, español y neerlandés, y podés cambiar de idioma cuando quieras desde la app. Nuestros [Términos y Condiciones](/terms) y nuestra [Política de Privacidad](/privacy) están solo en inglés, para que no haya ambigüedad entre versiones."
+						"q": "¿Qué idiomas tiene la app?",
+						"a": "Inglés, español y neerlandés, y podés cambiar cuando quieras. Nuestros [Términos y Condiciones](/terms) y nuestra [Política de Privacidad](/privacy) están solo en inglés, para que no haya ambigüedad entre versiones."
 					},
 					{
 						"q": "¿Dónde puedo usar Padel Arena?",
-						"a": "Estamos lanzando en los Países Bajos y creciendo ciudad por ciudad, empezando por la zona de Ámsterdam. Podés crear tu cuenta desde cualquier lado, pero vas a encontrar más coaches y partidos abiertos en las ciudades donde ya lanzamos. Cada coach elige las ciudades que cubre, así que buscá por tu zona para ver quién está disponible."
+						"a": "Arrancamos en los Países Bajos y crecemos ciudad por ciudad. Podés crear una cuenta desde cualquier lugar; vas a encontrar más clubes, profesores y partidos abiertos en las zonas donde ya hay clubes asociados."
 					}
 				]
 			},
 			{
 				"id": "playing",
-				"title": "Partidos y juego",
+				"title": "Partidos y pistas",
 				"items": [
 					{
-						"q": "¿Padel Arena me reserva la cancha?",
-						"a": "No, y esto es lo más importante que tenés que saber. Padel Arena no gestiona ni reserva canchas en ningún club. La cancha la reservás vos directamente con el club, y después creás la sesión en la app para que otros jugadores, y un coach si querés, puedan sumarse."
-					},
-					{
-						"q": "¿Cómo creo un partido?",
-						"a": "Elegí fecha y hora, singles o dobles, indoor u outdoor, y una duración de 60, 90 o 120 minutos. Agregá el club, la cancha y la dirección, definí si el partido es público o privado y, si querés, fijá un rango de nivel. Las sesiones tienen que empezar al menos 24 horas después de crearlas."
+						"q": "¿Puedo reservar una pista con Padel Arena?",
+						"a": "Sí, en clubes asociados. Buscá clubes por ubicación, fecha, hora, duración y tipo de pista, elegí un horario libre y pagá. El organizador puede pagar la pista entera para que los demás se sumen gratis, o dividirla para que cada jugador pague su parte. Una reserva nueva retiene la pista 15 minutos mientras el organizador paga."
 					},
 					{
 						"q": "¿Qué son los partidos abiertos?",
-						"a": "Son sesiones públicas que crearon otros jugadores y a las que todavía les falta gente. Filtralas por fecha, hora, duración, tipo de cancha y nivel, mirá quién está en cada equipo y quién organiza, y sumate con un toque. Los partidos privados no aparecen en esa lista: solo entran los jugadores que tienen el código para compartir."
+						"a": "Son partidos públicos que crearon otros jugadores y a los que todavía les falta gente. Filtralos por fecha, hora, ubicación y nivel, mirá quién está en cada equipo y sumate con un toque. Los partidos privados nunca aparecen en esa lista — solo se suma quien tiene el link."
 					},
 					{
-						"q": "¿Puedo controlar quién se suma a mi partido?",
-						"a": "Sí. Al crear la sesión definís un nivel mínimo y uno máximo, y los jugadores fuera de ese rango no van a poder sumarse. Si preferís jugar solo con conocidos, hacé el partido privado y mandales el código."
+						"q": "¿Qué diferencia hay entre partidos casual y ranked?",
+						"a": "Los partidos ranked cuentan para tu ranking una vez confirmado el resultado; los casual no suman ni restan puntos. El organizador elige el tipo y puede cambiarlo mientras el partido sea privado y no haya empezado. Las clases siempre suman puntos."
 					},
 					{
-						"q": "¿Hay un chat para cada partido?",
-						"a": "Cada reserva tiene su propio chat grupal para los jugadores que se sumaron. Además publica avisos automáticos cuando alguien entra o sale, cuando el partido se confirma y si se cancela."
+						"q": "¿Cómo funciona el ranking?",
+						"a": "Los resultados ranked confirmados suman puntos — más si le ganás a rivales mejor rankeados — y te hacen avanzar por cinco rangos: Initiate, Intermediate, Proficient, Advanced y Pro. Tu perfil muestra partidos y clases recientes, puntos ganados y tus estadísticas por temporada."
 					},
 					{
-						"q": "¿Cómo funcionan el ranking y los rangos?",
-						"a": "Sumás puntos por cada partido que jugás, y más todavía cuando le ganás a rivales mejor rankeados. Esos puntos te hacen subir por cinco rangos — Initiate, Intermediate, Proficient, Advanced y Pro — mientras la app lleva tus victorias, derrotas y racha actual, tanto históricas como de la temporada en curso."
+						"q": "¿Hay chat?",
+						"a": "Cada reserva tiene un chat grupal para quienes participan, y podés escribirle en privado a cualquier jugador o profesor. En los chats privados podés bloquear a alguien, y podés denunciar mensajes de spam, acoso o inapropiados."
 					},
 					{
-						"q": "¿Quién carga el resultado?",
-						"a": "Cuando termina el partido, la app te pide a vos (o al coach, si fue una sesión con coach) que cargues el resultado. Los demás jugadores lo confirman y, una vez confirmado, el resultado actualiza el ranking de todos."
+						"q": "¿Me avisan cuando se libera una pista?",
+						"a": "Si el club tiene activadas las alertas de pista, elegí los días y horarios que te interesan y te mandamos una notificación push apenas se libere una pista que coincida. Algunos clubes las reservan para sus socios."
 					},
 					{
-						"q": "¿Qué pasa si alguien no paga a tiempo?",
-						"a": "Si no pagaron todos antes del límite, el partido se marca como inválido y a todos los que ya habían pagado se les devuelve la plata. Vas a recibir una notificación explicando qué pasó."
+						"q": "¿Qué pasa si una reserva dividida no se completa?",
+						"a": "Una reserva dividida incompleta retiene la pista solo hasta un plazo que define el club, según cuántos jugadores ya pagaron. Si el horario pasa a otra reserva confirmada, o el partido queda inválido, todos los que pagaron reciben el reembolso automático y un aviso."
 					}
 				]
 			},
 			{
 				"id": "lessons",
-				"title": "Coaches y clases",
+				"title": "Clases y cancelaciones",
 				"items": [
 					{
-						"q": "¿Cómo encuentro un coach?",
-						"a": "Entrá a Encontrá un coach y buscá por coach, club o ciudad. Podés filtrar por ubicación, nivel de Playtomic, categoría de ranking, calificación mínima y precio máximo, o usar los accesos rápidos a los mejor calificados y a los verificados. Tocá el corazón en un perfil para guardarlo en favoritos."
+						"q": "¿Cómo reservo una clase de pádel?",
+						"a": "Buscá un profesor y filtrá por ubicación, nivel, valoración, precio o idioma, o entrá a un club y elegí entre sus profesores y clases programadas. Las clases en clubes son para 1 a 4 jugadores; el primero que paga elige el tamaño del grupo."
 					},
 					{
-						"q": "¿Cuánto cuesta una clase?",
-						"a": "Cada coach pone su propia tarifa por hora, así que los precios varían y siempre se muestran en su perfil antes de reservar. Un coach puede cobrar distinto según si juega el partido o entrena desde afuera. Si además hay que pagar la cancha, ese costo se divide entre los jugadores y aparece por separado antes de pagar."
+						"q": "¿Cuánto cuesta una clase de pádel?",
+						"a": "Ves el precio antes de reservar. En clubes asociados, el club y el profesor acuerdan un precio por hora de clase (pista incluida) que se divide entre los jugadores. Los profesores también pueden tener tarifas distintas para jugar el partido o dirigir desde afuera."
 					},
 					{
-						"q": "¿El coach juega el partido?",
-						"a": "Depende del coach y se define en cada sesión: se suma a un equipo y juega con ustedes, o entrena desde afuera sin jugar. Cuál de las dos aplica se muestra en la reserva, y los coaches pueden ponerle un precio distinto a cada rol."
+						"q": "¿Puedo cancelar un partido o una clase?",
+						"a": "Podés bajarte o cancelar hasta el plazo de cancelación que definió el club o el profesor — 12, 24 o 48 horas antes del inicio — y el reembolso es automático. Lo ves antes de reservar."
 					},
 					{
-						"q": "¿Puedo cancelar una clase o un partido?",
-						"a": "Los partidos comunes entre jugadores se pueden cancelar, o podés salirte, hasta 1 hora antes del horario de inicio. Las clases siguen la ventana de cancelación que define cada coach — 12, 24 o 48 horas antes — que se muestra en su perfil y al momento de reservar. Cancelar después de ese límite puede no tener reembolso, a criterio del coach."
+						"q": "No puedo ir y ya pasó el plazo. ¿Qué hago?",
+						"a": "Para partidos y clases confirmados en clubes, usá Buscar reemplazo: compartí el link y el primer jugador que pague toma tu lugar. Te devolvemos lo que pagaste, menos la tarifa de servicio. Podés usarlo hasta 30 minutos antes del final."
 					},
 					{
-						"q": "¿Con cuánta anticipación tengo que reservar un coach?",
-						"a": "En general los coaches se pueden reservar hasta 2 horas antes de que empiece la sesión. Algunos permiten reservas más sobre la hora; lo que cada uno haya configurado se refleja en la disponibilidad que ves en su perfil."
+						"q": "¿Puedo valorar a un profesor?",
+						"a": "Sí, una valoración por profesor. Las estrellas son el promedio de todas sus valoraciones. Tienen que ser honestas, respetuosas y basadas en una sesión real; las falsas o abusivas pueden eliminarse."
 					},
 					{
-						"q": "¿Puedo dejarle una reseña a un coach?",
-						"a": "Podés dejar una reseña por coach, y la puntuación en estrellas del perfil es el promedio de todas las reseñas que recibió. Las reseñas tienen que ser honestas, respetuosas y basadas en una sesión real: las falsas o agresivas se pueden eliminar y te pueden costar la cuenta."
-					},
-					{
-						"q": "¿Padel Arena emplea o valida a los coaches?",
-						"a": "No. Los coaches son profesionales independientes y autónomos que usan la plataforma para encontrar jugadores y cobrar. No los empleamos, supervisamos ni formamos, no somos parte de la clase que acordás con ellos, y cada uno es responsable de sus propias certificaciones, seguros y obligaciones fiscales. Usá los perfiles, los niveles y las reseñas para elegir bien."
+						"q": "¿Los profesores son empleados de Padel Arena?",
+						"a": "No. Son profesionales independientes que usan la plataforma para encontrar jugadores y cobrar. No los empleamos, supervisamos ni formamos, y son responsables de sus propias titulaciones, seguros e impuestos."
 					}
 				]
 			},
@@ -247,65 +390,83 @@
 				"items": [
 					{
 						"q": "¿Cómo funcionan los pagos?",
-						"a": "Todos los pagos pasan por Stripe, nuestro proveedor de pagos. La plata va directo de vos a la cuenta de Stripe del coach: Padel Arena nunca retiene, recibe ni interviene esos fondos, y los datos de tu tarjeta o tu banco nunca llegan a nuestros servidores."
+						"a": "Todos los pagos los procesa Stripe. Los pagos de pistas van a la cuenta de cobro del club, y los pagos de clases se reparten entre el club y el profesor según lo acordado. Los datos de tu tarjeta o banco nunca llegan a nuestros servidores."
 					},
 					{
-						"q": "¿Con qué medios puedo pagar?",
-						"a": "Pagás en el formulario seguro de Stripe, que ofrece los medios disponibles en tu país: tarjetas, iDeal y billeteras como Google Pay en los Países Bajos."
+						"q": "¿Qué medios de pago puedo usar?",
+						"a": "Pagás en el formulario seguro de Stripe, que muestra los medios disponibles donde estés — tarjetas, iDEAL y billeteras como Apple Pay y Google Pay."
 					},
 					{
-						"q": "¿Pago la sesión completa?",
-						"a": "No, cada jugador paga su parte. Antes de confirmar, la app te muestra el detalle exacto de lo que estás pagando: tu parte de la cancha y, si es una sesión con coach, tu parte de la clase."
+						"q": "¿Hay tarifa de servicio?",
+						"a": "Las reservas de pistas y las clases en clubes incluyen una pequeña tarifa de servicio (IVA incluido) además del precio de la pista o la clase. Siempre la ves en el detalle antes de pagar."
 					},
 					{
-						"q": "¿Hay comisión?",
-						"a": "Stripe descuenta una comisión de cada pago que recibe un coach, así que el coach recibe un poco menos de lo que vos pagás. El monto exacto depende del medio de pago que uses."
+						"q": "¿Las membresías de club tienen descuento?",
+						"a": "Sí. Los clubes pueden ofrecer membresías mensuales o anuales con descuento en las reservas de pistas, a veces solo en horas valle. El descuento se aplica solo cuando pagás una pista en ese club."
 					},
 					{
-						"q": "¿Cuándo me devuelven la plata si cancelo?",
-						"a": "Si dejás un partido o una clase reservada antes del límite de cancelación que aplique, el reembolso se emite en un máximo de 10 días. Los partidos cancelados o marcados como inválidos se reembolsan igual, y te avisamos en la app cuando pasa."
+						"q": "¿Cuándo me devuelven la plata?",
+						"a": "Los reembolsos de reservas canceladas o inválidas se emiten automáticamente por Stripe. Según tu banco, pueden tardar hasta 10 días en verse."
 					},
 					{
-						"q": "Tuve un problema con un pago. ¿Qué hago?",
-						"a": "Reportalo desde Ajustes → Reportar un problema en la app y nuestro equipo de soporte lo toma. Mencioná la sesión y la fecha para que podamos encontrar el pago rápido."
+						"q": "Algo salió mal con un pago. ¿Qué hago?",
+						"a": "Reportalo desde Ajustes → Reportar un problema en la app. Indicá la reserva y la fecha para que encontremos el pago rápido."
 					}
 				]
 			},
 			{
 				"id": "coaches",
-				"title": "Para coaches",
+				"title": "Para profesores",
 				"items": [
 					{
-						"q": "¿Cómo empiezo a entrenar en Padel Arena?",
-						"a": "Cuatro pasos: creá tu cuenta, completá el flujo de Convertite en Coach y elegí un plan, conectá tu cuenta de pagos de Stripe y configurá tu precio por hora. La guía completa está en nuestra [página de coaching](/coaching)."
+						"q": "¿Cómo empiezo a dar clases en Padel Arena?",
+						"a": "Creá una cuenta, postulate como profesor y elegí un plan, y después configurá tus cobros con Stripe (verificación de identidad y datos bancarios). Luego pedí enseñar en clubes o aceptá sus invitaciones. Más info en nuestra [página para profesores](/es/coaching)."
 					},
 					{
-						"q": "¿Cuánto cuesta la suscripción de coach?",
-						"a": "Podés arrancar con un mes de prueba gratis, sin tarjeta de crédito. Después: €10 por mes, €45 por seis meses o €75 por un año, con los planes largos en un único pago."
+						"q": "¿Cuánto cuesta dar clases?",
+						"a": "30 días gratis, después €10 por mes, €45 por 6 meses o €75 por año (IVA no incluido). Gestioná o cancelá tu plan cuando quieras desde Ajustes → Gestionar suscripción."
 					},
 					{
-						"q": "¿Cómo y cuándo cobro?",
-						"a": "Durante la configuración conectás una cuenta de pagos de Stripe: verificás tu identidad y cargás tus datos bancarios. A partir de ahí los jugadores te pagan directo, la plata entra en tu cuenta de Stripe y podés seguir cada transferencia desde el panel de Stripe."
+						"q": "¿Cómo funciona enseñar en un club?",
+						"a": "Pedí sumarte a un club o aceptá una invitación. El club define el precio por hora de clase y tu porcentaje, y puede programar clases semanales o puntuales con vos. Los jugadores pagan en la app y tu parte se transfiere directo a tu propia cuenta."
 					},
 					{
-						"q": "¿Qué puedo configurar como coach?",
-						"a": "Desde tu panel de coaching definís tu disponibilidad semanal, las ciudades donde entrenás, los idiomas que hablás, tu política de cancelación (12, 24 o 48 horas) y tus precios por hora, con tarifas distintas para jugar el partido o entrenar desde afuera."
+						"q": "¿Puedo enseñar en más de un club?",
+						"a": "Sí — en todos los que quieras, sin contratos de exclusividad. La app evita reservas superpuestas entre clubes."
 					},
 					{
-						"q": "¿Cómo cambio o cancelo mi suscripción?",
-						"a": "Andá a Ajustes → Gestionar suscripción. Eso abre el portal de clientes de Stripe, donde podés actualizar tu medio de pago, cambiar de plan o cancelar."
+						"q": "¿Necesito material propio?",
+						"a": "Como prefieras. Si llevás tu propio material, tus clases nunca dependen del stock del club; si no, se usa el inventario del club."
 					},
 					{
-						"q": "¿Qué pasa si se vence mi suscripción?",
-						"a": "Tu perfil de coach deja de recibir reservas nuevas hasta que la renueves. Tu cuenta, tu perfil, tus reseñas y tu historial quedan intactos: volvés a suscribirte y todo vuelve como estaba."
+						"q": "¿Hay edad mínima para ser profesor?",
+						"a": "Tenés que tener al menos 18 años para cobrar como profesor. Podemos pedirte una prueba de edad antes de habilitar los cobros."
+					}
+				]
+			},
+			{
+				"id": "clubs",
+				"title": "Para clubes",
+				"items": [
+					{
+						"q": "¿Qué puedo gestionar en el ERP del club?",
+						"a": "Pistas y fotos, horarios y excepciones, duración de reservas, precios y horas pico, reglas de cancelación y retención, membresías, alertas de pista, reservas fijas semanales, material, empleados con permisos, profesores y clases — además de un panel de ocupación e ingresos."
 					},
 					{
-						"q": "¿Hay edad mínima para ser coach?",
-						"a": "No hay edad mínima para una cuenta normal de jugador, pero tenés que tener al menos 18 años para abrir una cuenta de pagos y cobrar como coach. Podemos pedirte una prueba de edad antes de habilitar los pagos."
+						"q": "¿Cuánto le cuesta a un club?",
+						"a": "Configurar el ERP es gratis. Tu club aparece en la app para los jugadores una vez que configurás los cobros y activás una suscripción, desde €19,99 por mes. Los pagos de membresías tienen una comisión de plataforma del 5%; en las reservas de pistas, la tarifa de servicio la paga el jugador."
 					},
 					{
-						"q": "¿Qué es el programa de Founding Coach?",
-						"a": "En cada zona nueva armamos un primer grupo de coaches. Los founding coaches reciben un año completo de suscripción gratis, visibilidad prioritaria ante los jugadores que buscan coach y voz directa en las funciones que construimos después. Anotarte al programa es un paso aparte de crear tu cuenta."
+						"q": "¿Cómo cobra un club?",
+						"a": "A través de tu propia cuenta de cobro de Stripe. Los pagos de pistas y membresías van a tu cuenta, y tu parte de las clases se transfiere automáticamente."
+					},
+					{
+						"q": "¿Podemos traer jugadores y reservas de nuestro sistema anterior?",
+						"a": "Sí. Importá jugadores y reservas desde un archivo CSV, revisá la vista previa y confirmá. Antes de importar confirmás que tenés el consentimiento de tus jugadores; los jugadores importados pueden ingresar con un código de acceso."
+					},
+					{
+						"q": "¿El ERP del club está en la app móvil?",
+						"a": "No, el ERP funciona en la web (como PWA) en cualquier computadora o tablet. Jugadores y profesores usan la app de iOS, Android o web."
 					}
 				]
 			},
@@ -315,54 +476,49 @@
 				"items": [
 					{
 						"q": "¿Qué datos recopilan sobre mí?",
-						"a": "Tu email, tu contraseña (guardada con hash: nunca la vemos), tu nombre y apellido, tu avatar, tu idioma preferido y tu ID de Google si iniciás sesión con Google. No recopilamos ni guardamos datos de tarjeta o banco; de eso se encarga Stripe. El detalle completo está en nuestra [Política de Privacidad](/privacy)."
+						"a": "Los datos de tu cuenta (email, nombre, avatar, idioma, ID de Google o Apple si los usás), datos opcionales del perfil como tu nivel, mano hábil, lado de la pista y teléfono, tus reservas, resultados y chats, y tu ubicación cuando buscás cerca tuyo. Los datos de tarjeta los maneja Stripe, nunca nosotros. Todo el detalle está en nuestra [Política de Privacidad](/privacy)."
 					},
 					{
 						"q": "¿Puedo eliminar mi cuenta?",
-						"a": "Sí, cuando quieras: solo tenés que resolver antes las reservas, pagos o reembolsos pendientes. Después eliminamos o anonimizamos tus datos personales en un plazo razonable, salvo lo que la ley nos obligue a conservar, como los registros contables."
+						"a": "Sí, desde los ajustes de la app. Antes tenés que cerrar tus próximas reservas, y los dueños de club o profesores en el plantel de un club tienen que darlos de baja. Después cancelamos tus suscripciones y anonimizamos tus datos personales, conservando solo lo que exige la ley, como los registros de pagos."
 					},
 					{
-						"q": "¿Cómo ejerzo mis derechos bajo el RGPD?",
-						"a": "Escribinos a contact@contact.padelxarena.com para acceder, corregir, exportar o eliminar tus datos, o para oponerte o limitar su tratamiento. Cuando el tratamiento se basa en tu consentimiento podés retirarlo cuando quieras, y siempre podés reclamar ante la autoridad de protección de datos neerlandesa (Autoriteit Persoonsgegevens)."
-					},
-					{
-						"q": "¿Qué es la verificación de Playtomic?",
-						"a": "Podés enviar la URL de tu perfil de Playtomic y tu nivel (de 0 a 7) para que lo revisemos. Cuando lo validamos, tu nivel en la app se actualiza y tu perfil queda marcado como “Playtomic Verified”, lo que ayuda a jugadores y coaches a encontrar partidos del nivel adecuado. Podemos rechazar, pedir más pruebas o revertir una verificación si la información no es exacta o está desactualizada."
+						"q": "¿Cómo ejerzo mis derechos del RGPD?",
+						"a": "Escribí a contact@contact.padelxarena.com para acceder, corregir, exportar o eliminar tus datos, o para oponerte o limitar cómo los tratamos. Siempre podés presentar una queja ante la autoridad neerlandesa de protección de datos (Autoriteit Persoonsgegevens)."
 					},
 					{
 						"q": "Alguien se portó mal. ¿Cómo lo reporto?",
-						"a": "Reportá a la persona desde su perfil con Enviar un problema, o contactá a soporte desde Ajustes → Reportar un problema. La discriminación, el acoso, las amenazas, el maltrato, la difamación y el fraude no se toleran y pueden derivar en suspensión inmediata o eliminación permanente de la cuenta, y en una denuncia a las autoridades cuando corresponda."
-					},
-					{
-						"q": "¿Hay edad mínima para usar la app?",
-						"a": "No hay edad mínima para una cuenta general, aunque tenés que tener 18 años para cobrar como coach. Si sos madre, padre o tutor y creés que tu hijo o hija se registró sin tu consentimiento, escribinos y revisamos la cuenta."
+						"a": "Denunciá un mensaje o usuario desde el chat, bloquealo en los chats privados, o contactá a soporte desde Ajustes → Reportar un problema. La discriminación, el acoso, las amenazas, el fraude y el abuso pueden llevar a la suspensión o eliminación inmediata."
 					},
 					{
 						"q": "¿Quién es responsable si pasa algo durante una sesión?",
-						"a": "Las sesiones se acuerdan directamente entre usuarios, y Padel Arena no es responsable por lesiones, accidentes, pérdidas, ausencias ni por la calidad de una clase. Jugá dentro de tus posibilidades y usá las herramientas de reporte y reseñas si algo sale mal. El descargo completo está en la sección 9 de nuestros [Términos y Condiciones](/terms)."
+						"a": "Padel Arena no es responsable por lesiones, accidentes, pérdidas o ausencias en sesiones organizadas a través de la plataforma. Jugá dentro de tus posibilidades y usá las herramientas de reporte si algo sale mal. Mirá la sección 13 de nuestros [Términos y Condiciones](/terms)."
 					}
 				]
 			}
 		],
 		"contactTitle": "¿Te quedó alguna duda?",
-		"contactSubtitle": "Mandanos un email y te respondemos. Si es sobre una reserva o un pago puntual, reportalo desde Ajustes → Reportar un problema en la app para que lo encontremos más rápido.",
+		"contactSubtitle": "Mandanos un email y te respondemos. Si es sobre una reserva o un pago puntual, reportalo desde Ajustes → Reportar un problema en la app así lo encontramos más rápido.",
 		"contactCta": "Escribinos",
-		"legalNote": "Los detalles vinculantes están en nuestros [Términos y Condiciones](/terms) y en nuestra [Política de Privacidad](/privacy)."
+		"legalNote": "Los detalles vinculantes están en nuestros [Términos y Condiciones](/terms) y nuestra [Política de Privacidad](/privacy)."
 	},
 	"legal": {
 		"lastUpdated": "Última actualización:",
-		"englishNote": "Este documento solo está disponible en inglés."
+		"englishNote": "Este documento solo está disponible en inglés.",
+		"contents": "Contenido"
 	},
 	"footer": {
-		"description": "Conectá directamente con coaches y jugadores de pádel — sin intermediarios de clubes, sin costos ocultos. Reservá, jugá y mejorá.",
+		"tagline": "Jugá, enseñá y gestioná pádel en un solo ecosistema",
 		"platform": "Plataforma",
 		"features": "Funciones",
-		"howItWorks": "Cómo Funciona",
+		"howItWorks": "Cómo funciona",
 		"signUp": "Registrarse",
-		"faq": "Preguntas Frecuentes",
+		"faq": "Preguntas frecuentes",
 		"legal": "Legal",
 		"privacy": "Política de Privacidad",
-		"terms": "Términos de Servicio",
+		"terms": "Términos del Servicio",
+		"englishOnly": "Solo en inglés",
+		"language": "Idioma",
 		"rights": "Padel Arena. Todos los derechos reservados."
 	}
 }

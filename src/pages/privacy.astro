@@ -1,46 +1,8 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Navbar from '../components/Navbar';
-import Legal from '../components/Legal';
-import Footer from '../components/Footer';
-import type { Locale } from '../i18n/locales';
-import { getT } from '../i18n/translations';
-import { breadcrumbSchema } from '../lib/schema';
-
-// Legal documents are deliberately English-only (single binding text), so this
-// page has no locale variants; the language switcher points to localized homes.
-const t = getT('en');
-const localeUrls: Record<Locale, string> = {
-	en: '/privacy',
-	nl: '/nl',
-	es: '/es',
-};
-
-const breadcrumbs = breadcrumbSchema([
-	{ name: 'Home', path: '/' },
-	{ name: 'Privacy Policy', path: '/privacy' },
-]);
+import Legal from '../page-templates/Legal.astro';
 ---
 
-<Layout
-	title="Privacy Policy — Padel Arena"
-	description="How Padel Arena collects, uses, and protects your personal data under the GDPR and Dutch data protection law."
-	noAlternates
->
-	<script
-		type="application/ld+json"
-		is:inline
-		slot="head"
-		set:html={JSON.stringify(breadcrumbs)}
-	/>
-	<Navbar client:load locale="en" localeUrls={localeUrls} t={t.nav} />
-	<main>
-		<Legal
-			doc="privacy"
-			locale="en"
-			t={t.legal}
-			labels={{ privacy: t.footer.privacy, terms: t.footer.terms }}
-		/>
-	</main>
-	<Footer locale="en" t={t.footer} />
-</Layout>
+<Legal
+	doc="privacy"
+	description="How Padel Arena collects, uses and protects personal data of players, coaches and clubs under the GDPR and Dutch data protection law."
+/>

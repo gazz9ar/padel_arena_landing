@@ -15,193 +15,224 @@ export interface LegalSection {
 export interface LegalDocument {
 	title: string;
 	lastUpdated: string;
+	/** Same date as `lastUpdated`, for the <time datetime> attribute. */
+	lastUpdatedIso: string;
 	sections: LegalSection[];
 }
 
 export const CONTACT_EMAIL = 'contact@contact.padelxarena.com';
 
+const p = (text: string): LegalBlock => ({ type: 'p', text });
+const h = (text: string): LegalBlock => ({ type: 'subheading', text });
+const list = (...items: string[]): LegalBlock => ({ type: 'list', items });
+
 export const privacyPolicy: LegalDocument = {
 	title: 'Privacy Policy',
-	lastUpdated: '28 July 2026',
+	lastUpdated: '20 November 2026',
+	lastUpdatedIso: '2026-11-20',
 	sections: [
 		{
 			title: '1. Who We Are',
 			blocks: [
-				{
-					type: 'p',
-					text: 'This Privacy Policy explains how Padel Arena ("we", "us", "our"), established in the Netherlands, collects, uses, and protects your personal data when you use our progressive web app, Padel Arena (the "Platform"), which connects independent padel coaches with players.',
-				},
-				{
-					type: 'p',
-					text: 'Padel Arena is the data controller responsible for your personal data for the purposes of the EU General Data Protection Regulation (GDPR) and applicable Dutch data protection law.',
-				},
+				p('This Privacy Policy explains how Padel Arena ("we", "us", "our"), established in the Netherlands, collects, uses and protects personal data when you use Padel Arena: the website padelxarena.com, the web app at app.padelxarena.com, the Padel Arena apps for iOS and Android, and the club management web application (the "Club ERP") — together, the "Platform".'),
+				p('The Platform connects players ("Players"), independent padel coaches ("Coaches") and padel clubs, including their owners and the staff they invite ("Clubs"). Players, Coaches and Clubs are together referred to as "Users".'),
+				p('Padel Arena is the data controller for the personal data described in this policy for the purposes of the EU General Data Protection Regulation (GDPR) and Dutch data protection law, except where Section 8 explains that a Club is the controller and we act on its behalf.'),
 			],
 		},
 		{
 			title: '2. Data We Collect',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We collect the following personal data directly from you when you create and use your account:',
-				},
-				{
-					type: 'list',
-					items: [
-						'Email address',
-						'Password (stored in encrypted/hashed form — we never store or have access to your plain-text password)',
-						'First name and last name',
-						'Avatar / profile image',
-						'Google ID (if you choose to sign in or register using Google Sign-In)',
-						'Preferred language',
-					],
-				},
-				{
-					type: 'p',
-					text: "We do not collect or store your payment card or bank details. All payments are processed directly by our payment provider, Stripe, in accordance with Stripe's own privacy policy — see Section 5.",
-				},
+				h('2.1 Account data'),
+				list(
+					'Email address, first name and last name, and your avatar or profile picture;',
+					'Password — stored only in hashed form; we never store or see your plain-text password;',
+					'Google ID or Apple ID, if you sign in with Google or Sign in with Apple. With Sign in with Apple you may choose to share a private relay email address instead of your real one;',
+					'Preferred language, email verification status and sign-in method;',
+					'One-time login codes we email you for accounts without a password, stored only as a secured hash and valid for 10 minutes.',
+				),
+				h('2.2 Player and playing data'),
+				list(
+					'Level, including an optional Playtomic profile link and level submitted for verification;',
+					'Optional playing profile: best hand and preferred court side;',
+					'Ranking, points, rank, season statistics, match and lesson history, scores and teams;',
+					'Favourite coaches, court alert preferences (clubs, days, times and court types) and the reviews you write.',
+				),
+				h('2.3 Phone number'),
+				p('You may add a phone number to your profile. It is optional and is shown only to you and to the staff of Clubs where you have a booking, a lesson or a membership, so they can reach you about it.'),
+				h('2.4 Coach data'),
+				list(
+					'Coach profile, cities, languages, weekly availability, pricing, cancellation policy and whether you bring your own equipment;',
+					'Your relationships with Clubs: requests, invitations and the agreed lesson terms (price per hour and coach percentage);',
+					'Subscription plan and status, and the identifier and status of your Stripe payout account (identity verification and bank details are collected and held by Stripe, not by us).',
+				),
+				h('2.5 Club data'),
+				list(
+					'Account data of club owners and invited employees, their organisation and the permissions assigned to them;',
+					'Club details such as name, address, location coordinates, time zone, photos, courts, opening hours, prices, peak hours, membership plans, equipment and booking rules;',
+					'Subscription status and billing details (billing country, address and, where provided, company name and VAT number), which are stored with Stripe for invoicing and tax calculation;',
+					'The identifier and status of the organisation\'s Stripe payout account.',
+				),
+				h('2.6 Bookings and payments'),
+				p('We record the matches, court bookings, lessons, memberships and replacement offers you create or join, who takes part, payment and refund status, amounts, fees and the Stripe identifiers needed to match payments to bookings. We do not collect or store card or bank details: payments are entered directly in Stripe\'s payment form.'),
+				h('2.7 Messages and reports'),
+				list(
+					'Messages you send in booking chats and private chats, and read status;',
+					'Users you block, and reports you submit about chat messages or users (reason, optional details and the reported message);',
+					'Problem reports and support requests you send us, and our correspondence with you.',
+				),
+				h('2.8 Location'),
+				p('If you allow it, the app uses your device\'s location to find clubs, matches and coaches near you and to show distances. Your location is used to answer that search; we do not keep a history of your location. You can withdraw location permission at any time in your device settings and search by city instead.'),
+				h('2.9 Device and notification data'),
+				p('If you allow push notifications in the iOS or Android app, we store your device\'s push token and platform so we can send you notifications. The token is removed when you log out or when it stops being valid. We also keep your in-app notification history.'),
+				h('2.10 Data provided by Clubs'),
+				p('A Club moving from another system may import its players and bookings into the Platform. For imported players this includes email address, name, level, preferred language and booking history. See Section 8.'),
+				h('2.11 Technical data'),
+				p('Our servers log technical information such as IP address, device and browser type, and request details, to keep the Platform secure and to diagnose errors. We do not use advertising or analytics trackers. See Section 14 for cookies and local storage.'),
 			],
 		},
 		{
 			title: '3. How We Use Your Data',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We use the personal data described above to:',
-				},
-				{
-					type: 'list',
-					items: [
-						'Create and manage your account;',
-						'Authenticate you when you log in, including via Google Sign-In;',
-						'Display your profile (name, avatar) to other Users so Coaches and Players can connect;',
-						'Provide the app interface in your preferred language;',
-						'Communicate with you about your account, bookings, or support requests;',
-						'Maintain the security, integrity, and proper functioning of the Platform;',
-						'Comply with our legal obligations.',
-					],
-				},
+				list(
+					'Create and manage your account and let you sign in, including with Google, Apple or a login code;',
+					'Show your profile to other Users and match you with players, coaches, clubs, matches and lessons near you and at your level;',
+					'Process court bookings, lessons, memberships, replacements, payments, refunds and payouts, and calculate fees and taxes;',
+					'Calculate rankings, points and statistics from confirmed scores;',
+					'Run chats, deliver messages and enforce blocks;',
+					'Send transactional emails, in-app notifications and push notifications about your account, bookings, payments, chats and court alerts;',
+					'Give Clubs and Coaches the information they need to run the bookings, lessons and memberships you take part in;',
+					'Provide the Club ERP, including occupancy and revenue overviews and data imports;',
+					'Handle support requests and reports, moderate content and prevent fraud and abuse;',
+					'Keep the Platform secure and working, and improve it;',
+					'Comply with legal obligations, such as tax and bookkeeping requirements.',
+				),
 			],
 		},
 		{
 			title: '4. Legal Basis for Processing',
 			blocks: [
-				{
-					type: 'p',
-					text: 'Under the GDPR, we rely on the following legal bases:',
-				},
-				{
-					type: 'list',
-					items: [
-						'Performance of a contract — processing necessary to provide you with the Platform and its features (e.g. account creation, profile display, enabling bookings);',
-						'Consent — where you choose to sign in with Google, or otherwise provide optional information;',
-						'Legitimate interests — for example, to keep the Platform secure, prevent fraud, and improve our services, provided this does not override your fundamental rights;',
-						'Legal obligation — where we are required to retain or disclose data by law.',
-					],
-				},
+				list(
+					'Performance of a contract — to provide the Platform and the services you request, such as your account, bookings, payments, lessons, memberships, chats and notifications;',
+					'Legitimate interests — to keep the Platform safe, investigate reports, prevent fraud and misuse, enforce our Terms, and improve our services, where these interests are not overridden by your rights;',
+					'Consent — for device location and push notifications (which you control through your device permissions) and for optional profile details such as your phone number. You can withdraw consent at any time;',
+					'Legal obligation — where we must keep or disclose data by law, for example financial records.',
+				),
 			],
 		},
 		{
-			title: '5. Sharing Your Data',
+			title: '5. What Other Users Can See',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We do not sell your personal data. We share personal data only with the following categories of recipients, where necessary to operate the Platform:',
-				},
-				{
-					type: 'list',
-					items: [
-						"Stripe (payment processing) — Stripe processes payments directly between Players and Coaches. We do not receive or store your card/bank details; Stripe acts as an independent data controller for the payment data it processes. We encourage you to review Stripe's own privacy policy.",
-						'Google (authentication) — if you use Google Sign-In, Google processes the authentication on our behalf and shares your Google ID and associated profile information with us, as permitted by your Google account settings.',
-						'Hosting and infrastructure providers — who store and process data on our behalf, under appropriate data processing agreements.',
-						'Other Users — your name, avatar, preferred language (where relevant to profile display), and reviews you post are visible to other Users of the Platform as part of the normal functioning of the marketplace.',
-						'Authorities — where required by law, regulation, or a valid legal request.',
-					],
-				},
+				list(
+					'Your public profile — name, avatar, level and verification status, rank and points, best hand and court side, recent matches and lessons — is visible to signed-in Users. For Coaches this also includes coaching details, prices, languages, clubs and reviews;',
+					'People in the same booking see each other\'s names, teams and participation, and share a booking chat;',
+					'Other Users can find you by name to start a private chat. They cannot search for you by email address;',
+					'Clubs see the bookings, lessons and memberships made at their club, including participants\' names, email addresses and phone numbers where provided, payment status and the club\'s revenue;',
+					'Coaches see the Players who book their lessons;',
+					'Reviews you write are shown on the Coach\'s profile.',
+				),
 			],
 		},
 		{
-			title: "6. Children's Data",
+			title: '6. Sharing Your Data',
 			blocks: [
-				{
-					type: 'p',
-					text: 'There is no minimum age requirement to create a general account on the Platform. However, we do not knowingly collect personal data from children in a manner that would require parental or guardian consent under applicable law without obtaining that consent.',
-				},
-				{
-					type: 'p',
-					text: 'If you are a parent or guardian and believe your child has provided us with personal data without your consent, please contact us at the details in Section 11 so that we can review and, where appropriate, delete that information.',
-				},
+				p('We do not sell your personal data. We share it only where necessary to operate the Platform:'),
+				list(
+					'Stripe (payments, payouts, subscriptions and tax) — processes all payments, refunds and payouts, verifies the identity of Coaches and Clubs who receive payouts, and stores billing details. Stripe acts as an independent controller for the payment data it processes; see Stripe\'s privacy policy;',
+					'Google — Google Sign-In (if you use it), Google Cloud Storage for uploaded images, and Firebase Cloud Messaging to deliver push notifications;',
+					'Apple — Sign in with Apple (if you use it) and delivery of push notifications to iOS devices;',
+					'Resend — sends our transactional emails;',
+					'Render — hosts our website, application servers and database;',
+					'Clubs and Coaches — the information described in Section 5 when you book, take a lesson or hold a membership with them. Clubs use it to run their facilities and are responsible for their own further use;',
+					'Authorities — where required by law, regulation or a valid legal request, or to protect the safety of Users.',
+				),
+				p('Our service providers process personal data on our instructions under data processing agreements, except where stated otherwise above.'),
 			],
 		},
 		{
-			title: '7. Data Retention',
+			title: '7. Messages, Reports and Moderation',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We retain your personal data for as long as your account remains active, and for a reasonable period afterwards to comply with our legal obligations, resolve disputes, and enforce our agreements. If you delete your account, we will delete or anonymise your personal data within a reasonable period, except where we are required or permitted by law to retain it for longer (for example, financial or tax records).',
-				},
+				p('Chat messages are visible to the participants of that chat. If you report a message or a user, the report, including the reported message and the reporter\'s details, is shared with our moderation team so we can review it. We may review reported content and act under our Terms. Blocking someone stops new private messages between you; existing history stays readable.'),
 			],
 		},
 		{
-			title: '8. Data Security',
+			title: '8. Data Imported by Clubs',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We implement appropriate technical and organisational measures to protect your personal data against unauthorised access, loss, misuse, or alteration, including password encryption and secure data transmission. However, no method of transmission or storage is completely secure, and we cannot guarantee absolute security.',
-				},
+				p('When a Club imports players or bookings from its previous system, the Club is the controller of that imported data and we process it on the Club\'s behalf and on its instructions. Before importing, the Club must confirm that it has a lawful basis — such as its members\' consent — to transfer the data to the Platform.'),
+				p('Imported players receive an account without a password and may be sent a welcome email. They can sign in with a one-time login code, Google or Apple, or set a password. Once you use your account, you become a User and this policy applies to your use of the Platform. If you believe a Club imported your data without a lawful basis, contact the Club or us.'),
 			],
 		},
 		{
-			title: '9. Your Rights',
+			title: "9. Children's Data",
 			blocks: [
-				{ type: 'p', text: 'Under the GDPR, you have the right to:' },
-				{
-					type: 'list',
-					items: [
-						'Access the personal data we hold about you;',
-						'Correct inaccurate or incomplete data;',
-						'Request deletion of your personal data ("right to be forgotten");',
-						'Restrict or object to certain processing of your data;',
-						'Request a copy of your data in a portable format;',
-						'Withdraw consent at any time, where processing is based on consent (e.g. Google Sign-In), without affecting the lawfulness of processing before withdrawal;',
-						'Lodge a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) or your local supervisory authority.',
-					],
-				},
-				{
-					type: 'p',
-					text: 'To exercise any of these rights, please contact us using the details in Section 11.',
-				},
+				p('There is no minimum age to create a general Player account. We do not knowingly collect personal data from children in a way that requires parental or guardian consent under applicable law without that consent. Receiving payments as a Coach and owning a Club account require being at least 18.'),
+				p('If you are a parent or guardian and believe your child has provided personal data without your consent, contact us at the details in Section 16 and we will review and, where appropriate, delete it.'),
 			],
 		},
 		{
-			title: '10. International Data Transfers',
+			title: '10. Data Retention',
 			blocks: [
-				{
-					type: 'p',
-					text: 'Where any of our service providers (such as hosting or infrastructure partners) process data outside the European Economic Area, we ensure appropriate safeguards are in place, such as Standard Contractual Clauses approved by the European Commission, or reliance on an adequacy decision.',
-				},
+				list(
+					'We keep your personal data while your account is active;',
+					'When you delete your account, we end your subscriptions, delete your push tokens, login codes and notifications, and anonymise your account: your email address, password, names, phone number, Google and Apple IDs and playing profile are removed. Bookings and payments stay in our records without being linked to you, so other participants, Coaches and Clubs keep an accurate history;',
+					'Messages you sent remain visible to the other participants of those chats, shown as from a deleted account;',
+					'Financial and tax records are kept for as long as Dutch law requires (generally seven years);',
+					'Reports and moderation records are kept as long as needed to handle them and to prevent repeated abuse;',
+					'Server logs are kept for a limited period for security purposes.',
+				),
 			],
 		},
 		{
-			title: '11. Contact Us',
+			title: '11. Data Security',
 			blocks: [
-				{
-					type: 'p',
-					text: 'If you have any questions about this Privacy Policy, or wish to exercise any of your data protection rights, please contact us at:',
-				},
-				{ type: 'p', text: `Padel Arena — ${CONTACT_EMAIL}` },
-				{
-					type: 'p',
-					text: 'You also have the right to lodge a complaint with the Autoriteit Persoonsgegevens (the Dutch Data Protection Authority) at www.autoriteitpersoonsgegevens.nl.',
-				},
+				p('We use appropriate technical and organisational measures to protect personal data against unauthorised access, loss, misuse or alteration, including hashed passwords and login codes, encrypted connections, access controls for Club staff, and token-based authentication. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.'),
 			],
 		},
 		{
-			title: '12. Changes to This Policy',
+			title: '12. Your Rights',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We may update this Privacy Policy from time to time to reflect changes in our data practices or for legal reasons. Where changes are material, we will notify you through the app. The "Last updated" date at the top of this document reflects the most recent revision.',
-				},
+				p('Under the GDPR you have the right to:'),
+				list(
+					'Access the personal data we hold about you;',
+					'Correct inaccurate or incomplete data — most of it directly in the app;',
+					'Have your data deleted — you can delete your account in the app\'s settings, once upcoming bookings are settled;',
+					'Restrict or object to certain processing;',
+					'Receive your data in a portable format;',
+					'Withdraw consent at any time, without affecting processing before the withdrawal;',
+					'Lodge a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) or your local supervisory authority.',
+				),
+				p('To exercise these rights, contact us using the details in Section 16.'),
+			],
+		},
+		{
+			title: '13. International Data Transfers',
+			blocks: [
+				p('Some of our service providers (such as Stripe, Google, Apple, Resend and Render) may process data outside the European Economic Area, including in the United States. Where they do, we rely on appropriate safeguards, such as the EU–US Data Privacy Framework or Standard Contractual Clauses approved by the European Commission.'),
+			],
+		},
+		{
+			title: '14. Cookies and Local Storage',
+			blocks: [
+				p('The padelxarena.com website does not set cookies. The web app stores your sign-in session and language preference in your browser\'s local storage, which is strictly necessary for it to work. We do not use advertising or analytics cookies. Stripe and Google may use their own cookies inside their payment or sign-in forms, under their own policies.'),
+			],
+		},
+		{
+			title: '15. Push Notifications and Emails',
+			blocks: [
+				p('We send emails and notifications that are part of the service, such as booking confirmations, payment receipts, cancellations, chat messages and court alerts you set up. You can switch push notifications off in your device settings and remove court alerts in the app. Payment receipts may also be sent by Stripe.'),
+			],
+		},
+		{
+			title: '16. Contact Us',
+			blocks: [
+				p('If you have questions about this Privacy Policy, or want to exercise your rights, contact us at:'),
+				p(`Padel Arena — ${CONTACT_EMAIL}`),
+				p('You can also lodge a complaint with the Autoriteit Persoonsgegevens (the Dutch Data Protection Authority) at www.autoriteitpersoonsgegevens.nl.'),
+			],
+		},
+		{
+			title: '17. Changes to This Policy',
+			blocks: [
+				p('We may update this Privacy Policy to reflect changes to the Platform or our data practices, or for legal reasons. Where changes are material, we will notify you through the app and/or by email. The "Last updated" date at the top shows the most recent revision.'),
 			],
 		},
 	],
@@ -209,223 +240,219 @@ export const privacyPolicy: LegalDocument = {
 
 export const termsAndConditions: LegalDocument = {
 	title: 'Terms & Conditions',
-	lastUpdated: '28 July 2026',
+	lastUpdated: '20 November 2026',
+	lastUpdatedIso: '2026-11-20',
 	sections: [
 		{
 			title: '1. Introduction & Acceptance',
 			blocks: [
-				{
-					type: 'p',
-					text: 'These Terms & Conditions ("Terms") govern your access to and use of Padel Arena, a progressive web application ("the Platform", "the App") operated by Padel Arena, established in the Netherlands ("we", "us", "our").',
-				},
-				{
-					type: 'p',
-					text: 'The Platform connects independent padel coaches ("Coaches") with players ("Players") so that they can arrange lessons and matches directly with one another, without any club or intermediary organisation. Collectively, Coaches and Players are referred to as "Users".',
-				},
-				{
-					type: 'p',
-					text: 'By creating an account or otherwise using the Platform, you confirm that you have read, understood, and agree to be bound by these Terms and by our Privacy Policy. If you do not agree, you must not use the Platform.',
-				},
+				p('These Terms & Conditions ("Terms") govern your access to and use of Padel Arena — the website padelxarena.com, the web app at app.padelxarena.com, the Padel Arena apps for iOS and Android, and the club management web application (the "Club ERP"), together the "Platform" — operated by Padel Arena, established in the Netherlands ("we", "us", "our").'),
+				p('The Platform connects players ("Players"), independent padel coaches ("Coaches") and padel clubs, including their owners and the staff they invite ("Clubs"), so they can organise matches, book courts and lessons, buy club memberships and manage clubs. Players, Coaches and Clubs are together "Users".'),
+				p('By creating an account or using the Platform you confirm that you have read and agree to these Terms and our Privacy Policy. If you do not agree, you must not use the Platform. Where you use the Platform on behalf of a club or business, you confirm that you are authorised to bind it to these Terms.'),
 			],
 		},
 		{
-			title: '2. Nature of the Platform',
+			title: '2. Nature of the Platform and Our Role',
 			blocks: [
-				{
-					type: 'p',
-					text: 'Padel Arena is a marketplace and matchmaking platform only. We do not employ, supervise, train, or manage Coaches, and we are not a party to any lesson, session, or match arranged between Users.',
-				},
-				{
-					type: 'p',
-					text: 'Coaches are independent, self-employed professionals who operate on a freelance basis. Nothing in these Terms creates an employment relationship, agency, partnership, or joint venture between Padel Arena and any Coach or Player. Coaches are solely responsible for their own tax, insurance, licensing, and legal obligations arising from the services they provide.',
-				},
-				{
-					type: 'p',
-					text: 'Players acknowledge that Padel Arena does not select, vet on their behalf, or guarantee the qualifications, conduct, or performance of any Coach, and that all arrangements for lessons or matches are made directly between Users.',
-				},
+				p('Padel Arena provides a marketplace, matchmaking and booking platform and club management software. We do not operate padel courts, employ Coaches or organise lessons ourselves. Unless these Terms say otherwise, we are not a party to the agreements between Users for a match, a court booking, a lesson or a membership:'),
+				list(
+					'A court booking or membership is an agreement between the Player and the Club;',
+					'A lesson is an agreement between the Player and the Coach and, for lessons at a Club, the Club;',
+					'The relationship between a Club and a Coach who teaches there is between them.',
+				),
+				p('Coaches are independent, self-employed professionals. Nothing in these Terms creates an employment, agency, partnership or joint-venture relationship between Padel Arena and any User. Clubs are responsible for their facilities, opening hours, prices, safety and staff.'),
 			],
 		},
 		{
 			title: '3. Eligibility & Accounts',
 			blocks: [
-				{
-					type: 'p',
-					text: 'There is no minimum age to create a general User account on the Platform. However, in order to open a payments account and receive payments as a Coach, you must be at least 18 years old. We may request proof of age before enabling payment functionality for any Coach account.',
-				},
-				{
-					type: 'p',
-					text: 'If we become aware that a child has provided us with personal data without appropriate parental or guardian consent, we will take reasonable steps to delete that information and, where necessary, suspend the associated account. Parents or guardians who believe their child has provided us with personal data may contact us using the details in Section 14.',
-				},
-				{
-					type: 'p',
-					text: 'You are responsible for maintaining the confidentiality of your login credentials and for all activity that occurs under your account. You must provide accurate and up-to-date information when registering.',
-				},
+				p('There is no minimum age to create a general Player account. You must be at least 18 years old to receive payments as a Coach or to own a Club account. We may ask for proof of age or identity before enabling payouts.'),
+				p('If we become aware that a child has provided personal data without appropriate parental or guardian consent, we will take reasonable steps to delete it and, where necessary, suspend the account. Parents or guardians may contact us using the details in Section 18.'),
+				p('You can sign up with an email address and password, with Google or with Sign in with Apple. Accounts without a password sign in with a one-time code sent by email. Each account is personal. You must provide accurate information, keep your login details and codes confidential, and are responsible for activity under your account.'),
+				p('Club owners can invite employees and give them access to some or all Club ERP modules and clubs. The club owner is responsible for the actions of the staff they invite and for removing access that is no longer needed.'),
 			],
 		},
 		{
 			title: '4. User Conduct',
 			blocks: [
-				{
-					type: 'p',
-					text: 'To keep the Platform safe and respectful, the following conduct is strictly prohibited and may result in immediate suspension or permanent removal from the Platform, without prior warning and at our sole discretion:',
-				},
-				{
-					type: 'list',
-					items: [
-						'Discrimination of any kind, including on the basis of race, ethnicity, nationality, gender, sexual orientation, religion, disability, or age;',
-						'Insulting, harassing, threatening, or abusive behaviour towards other Users or our staff;',
-						"Defamation, or posting false or misleading statements intended to damage another User's or the Platform's reputation;",
-						"Fraudulent activity, impersonation, or circumventing the Platform's payment or review systems;",
-						'Any other conduct that we reasonably consider harmful to Users, the Platform, or the padel community.',
-					],
-				},
-				{
-					type: 'p',
-					text: 'We reserve the right to investigate reported behaviour and to take any action we consider appropriate, including warnings, temporary suspension, permanent account termination, and reporting to law enforcement where relevant.',
-				},
+				p('To keep the Platform safe and respectful, the following is strictly prohibited and may lead to immediate suspension or permanent removal, without prior warning and at our discretion:'),
+				list(
+					'Discrimination of any kind, including on the basis of race, ethnicity, nationality, gender, sexual orientation, religion, disability or age;',
+					'Insulting, harassing, threatening or abusive behaviour towards other Users or our staff, in chats or anywhere else;',
+					'Spam, unsolicited commercial messages, or using chats or profiles to contact Users for purposes unrelated to padel on the Platform;',
+					"Defamation, or false or misleading statements meant to damage another User's or the Platform's reputation;",
+					"Fraud, impersonation, creating bookings you do not intend to honour, or circumventing the Platform's payment, fee, booking or review systems;",
+					'Uploading content you do not have the rights to, or that is unlawful, explicit or offensive;',
+					'Any other conduct we reasonably consider harmful to Users, the Platform or the padel community.',
+				),
+				p('We may investigate reported behaviour and take any action we consider appropriate, including warnings, removing content, suspension, termination and reporting to the authorities.'),
 			],
 		},
 		{
-			title: '5. Bookings, Cancellations & Scheduling',
+			title: '5. Matches & Court Bookings',
 			blocks: [
-				{ type: 'subheading', text: '5.1 Standard bookings (matches)' },
-				{
-					type: 'p',
-					text: 'Standard bookings between Players may be cancelled, or a Player may leave, up to 1 hour before the scheduled start time without penalty, subject to Section 6 (Payments).',
-				},
-				{ type: 'subheading', text: '5.2 Lessons' },
-				{
-					type: 'p',
-					text: "Each Coach configures their own cancellation window for lessons, which will be either 12, 24, or 48 hours before the scheduled start time. This window is displayed on the Coach's profile and/or at the time of booking. Cancellations made after the applicable deadline may not be eligible for a refund, at the Coach's discretion, in accordance with Section 6.",
-				},
-				{ type: 'subheading', text: '5.3 Advance booking window' },
-				{
-					type: 'p',
-					text: 'Coaches can generally be booked up to 2 hours before a session is due to start. Individual Coaches may choose to allow bookings closer to the start time than this; where enabled, this will be reflected in their availability shown on the Platform.',
-				},
+				h('5.1 Matches'),
+				p('Players can create public matches, which other Players can find and join, or private matches, which can only be joined through a shared link. The organiser can set a level range and choose whether a match is ranked or casual. Ranked matches count towards rankings once the score is confirmed; casual matches do not. The organiser can change the type while the match is private and has not started.'),
+				h('5.2 Matches at venues outside the Platform'),
+				p('For matches at venues that are not Clubs on the Platform, the organiser books and pays the court directly with the venue. Players may leave such a match, or the organiser may cancel it, up to 1 hour before the start, subject to Section 7.'),
+				h('5.3 Court bookings at Clubs'),
+				list(
+					'Players can book available courts at Clubs listed on the Platform, up to the advance booking window the Club sets (between 1 and 4 weeks);',
+					'The organiser chooses to pay the whole court, after which other Players join without paying for the court, or to split it so each Player pays their own share;',
+					'A new booking holds the court for 15 minutes while the organiser pays. If payment is not completed in that time, the hold lapses and the slot becomes available again;',
+					'Each Club sets a cancellation deadline of 12, 24 or 48 hours before the start, shown before you book. Before that deadline you can leave or cancel and receive a refund under Section 7;',
+					'A split booking that is not yet complete keeps its court only until a deadline set by the Club, which depends on how many Players have paid. After that, the slot may be booked by others. If another booking for the same slot is confirmed first, the unconfirmed booking is cancelled and refunded;',
+					'A Club may cancel a booking at its court, for example for maintenance or events. All payments for that booking are then refunded.',
+				),
+				h('5.4 Fixed bookings'),
+				p('Clubs can create recurring weekly bookings for a group of Players. Players can leave an individual match, but only the Club can cancel a fixed booking or one of its matches.'),
+				h('5.5 Teams and scores'),
+				p('Players in a match can edit the teams until 30 minutes before the start. After a match, a Player submits the score and the other Players confirm or reject it. Scores that are not confirmed within the period shown in the app may be finalised automatically. Unfilled or unpaid matches may be marked invalid and refunded. Scores must be entered honestly; manipulating results is a breach of Section 4.'),
+				h('5.6 Find a replacement'),
+				p('After the cancellation deadline has passed, a Player in a confirmed match or lesson at a Club can share a replacement link until 30 minutes before the end. The first Player who pays takes over the spot. The leaving Player is then refunded what they paid, minus the service fee. A spot held by someone completing payment is reserved for up to 10 minutes. If no one takes the spot, no refund is due.'),
 			],
 		},
 		{
-			title: '6. Payments',
+			title: '6. Lessons',
 			blocks: [
-				{
-					type: 'p',
-					text: "All payments made through the Platform are processed entirely by our third-party payment provider, Stripe. Padel Arena does not collect, store, or process your card or bank details, and payment funds are transferred directly from the Player to the Coach's Stripe account — Padel Arena does not hold, receive, or intervene in these funds at any point.",
-				},
-				{
-					type: 'p',
-					text: 'A commission is deducted by Stripe from each payment made by a Player to a Coach. As a result, the Coach will not receive the full amount paid by the Player. The exact commission may vary depending on the payment method used.',
-				},
-				{
-					type: 'p',
-					text: 'If a Player leaves a booked match or lesson before the applicable cancellation deadline (see Section 5), a refund will be issued within a maximum of 10 days.',
-				},
-				{
-					type: 'p',
-					text: 'If you experience any issue relating to a payment, you can contact our support team via Settings > Report a Problem within the app.',
-				},
+				h('6.1 Lessons with Coaches'),
+				p("Each Coach sets a cancellation window of 12, 24 or 48 hours before the start, shown on the Coach's profile and when booking. The Coach's availability shows how close to the start a lesson can be booked. Coaches can set different rates for playing in a match and for coaching from the side."),
+				h('6.2 Lessons at Clubs'),
+				list(
+					'Lessons at a Club are priced per hour, court included, under the terms agreed between the Club and the Coach, and the price is split between the Players taking part;',
+					'Lessons are for 1 to 4 Players. The first Player to pay chooses the group size; a payment made for a different group size is refunded;',
+					'The Club\'s cancellation deadline applies;',
+					'If a Coach becomes unavailable because they were confirmed elsewhere at the same time, or a Club cancels a lesson, the lesson is cancelled and all payments are refunded;',
+					'Clubs may limit lessons to the equipment they have in stock. If stock runs out, lessons that need it cannot be booked. Coaches who bring their own equipment are not affected.',
+				),
+				p("The content, quality and outcome of a lesson are the Coach's responsibility."),
 			],
 		},
 		{
-			title: '7. Reviews & Ratings',
+			title: '7. Payments, Fees & Refunds',
 			blocks: [
-				{
-					type: 'p',
-					text: 'Players may leave one review per Coach. Multiple reviews of the same Coach by the same Player are not permitted, and duplicate reviews may be removed.',
-				},
-				{
-					type: 'p',
-					text: "The star rating displayed on a Coach's profile is an automatically calculated average of all reviews that Coach has received. Reviews must be honest, respectful, and based on genuine experience with the Coach; reviews that breach Section 4 (User Conduct) may be removed and may result in account suspension.",
-				},
+				h('7.1 Payment processing'),
+				p('All payments on the Platform are processed by our payment provider, Stripe. Card and bank details are entered directly with Stripe; Padel Arena never collects or stores them. By paying, you also agree to the terms Stripe applies to the payment.'),
+				h('7.2 Court bookings'),
+				p("Court payments are made to the Club's own Stripe payout account. On top of the court price, the Player pays a service fee to Padel Arena, which covers payment processing and our platform service and includes Dutch VAT. The service fee is shown in the price breakdown before you pay. Club membership discounts are applied to the court price, and the service fee is calculated on the discounted amount."),
+				h('7.3 Lessons'),
+				p('For lessons at Clubs, the Player pays the lesson share and the service fee. Stripe collects the payment and transfers the Club\'s and the Coach\'s agreed shares to their own payout accounts. For lessons with a Coach outside a Club, the payment goes to the Coach\'s payout account and Stripe deducts its processing fee from the amount the Coach receives.'),
+				h('7.4 Refunds'),
+				list(
+					'If you leave or cancel before the applicable cancellation deadline, or a booking or lesson is cancelled by the organiser, the Club or the Coach, or is invalidated, the amount you paid is refunded in full, including the service fee;',
+					'After the deadline, payments are not refunded, except through Find a replacement (Section 5.6), where the service fee is kept;',
+					'Refunds are issued automatically through Stripe to the original payment method and normally appear within 10 days, depending on your bank.',
+				),
+				p('For any payment issue, contact our support team via Settings > Report a Problem in the app.'),
 			],
 		},
 		{
-			title: '8. Level Verification ("Playtomic Verified")',
+			title: '8. Club Memberships',
 			blocks: [
-				{
-					type: 'p',
-					text: "Players may optionally submit a Playtomic profile URL and level for verification. If the submission is validated, the Player's level within the App will be automatically updated to match their submitted Playtomic level and the profile will be marked as \"Playtomic Verified\".",
-				},
-				{
-					type: 'p',
-					text: 'We reserve the right to reject, request further evidence for, or reverse a verification if we believe the submitted information is inaccurate, falsified, or no longer up to date.',
-				},
+				list(
+					'Clubs can offer memberships that give a percentage discount on court bookings at that Club, either at all times or outside peak hours only. Memberships do not discount lessons;',
+					'A membership is an agreement between the Player and the Club. It is billed monthly through Stripe and paid to the Club;',
+					'Monthly memberships renew every month and can be cancelled at any time, effective at the end of the current period;',
+					'Annual-commitment memberships are billed monthly for 12 months and cannot be cancelled before the end of that period. They end automatically after 12 months;',
+					'The price, discount and conditions shown when you buy a membership stay the same for that membership, even if the Club later changes its plans;',
+					'If a monthly payment fails, the discount is suspended until the payment succeeds;',
+					'The Club is responsible for any benefits it promises outside the Platform.',
+				),
 			],
 		},
 		{
-			title: '9. Disclaimers & Limitation of Liability',
+			title: '9. Coaches',
 			blocks: [
-				{
-					type: 'p',
-					text: 'Padel Arena is not responsible or liable for any injury, accident, loss, or damage that occurs during a lesson, match, or any other session arranged through the Platform. We are also not liable for the quality, accuracy, or outcome of any lesson provided by a Coach, nor for any no-shows by either Players or Coaches.',
-				},
-				{
-					type: 'p',
-					text: 'If you experience an issue with another User, you can submit a report via Profile > Submit a Problem, or reflect your experience through the review system described in Section 7. Users are expected to remain respectful when doing so; abusive or defamatory reports or reviews may themselves result in account suspension under Section 4.',
-				},
-				{
-					type: 'p',
-					text: "To the fullest extent permitted by Dutch law, Padel Arena's total liability arising out of or in connection with your use of the Platform shall not exceed the total fees, if any, paid by you to Padel Arena in the 12 months preceding the claim. Nothing in these Terms excludes or limits liability that cannot be excluded or limited under applicable law.",
-				},
+				h('9.1 Subscription'),
+				list(
+					'Coaching on the Platform requires an active Coach subscription. New Coaches get a free trial of 30 days. Plans cost €10 per month, €45 per 6 months or €75 per year, excluding VAT;',
+					'VAT is added according to your billing details (for example 21% Dutch VAT, or reverse charge for EU businesses with a valid VAT number);',
+					'Subscriptions renew automatically at the end of each period unless cancelled. You can manage or cancel your plan at any time through the Stripe customer portal (Settings > Manage subscription); cancellation takes effect at the end of the paid period. If you choose a plan during the trial, the first payment is taken when the trial ends;',
+					'If a subscription ends or a payment fails, your coaching profile stops taking new bookings until you renew. Your account, reviews and history are kept;',
+					'From time to time we may run promotional programmes (such as the Founding Coach programme) with their own conditions, communicated when you join them.',
+				),
+				h('9.2 Payouts'),
+				p('To receive payments you must set up a Stripe payout account, including Stripe\'s identity verification. You are responsible for the accuracy of your payout details and for all taxes, social security, insurance and licences relating to your coaching.'),
+				h('9.3 Coaching at Clubs'),
+				p('Coaches can request to teach at a Club or accept a Club\'s invitation. The Club sets the lesson price per hour and the Coach\'s percentage, which the Coach accepts by joining. A Club may schedule lessons with you and remove you from its roster. You may teach at several Clubs; the Platform prevents overlapping confirmed lessons. You must honour the lessons you are booked for.'),
 			],
 		},
 		{
-			title: '10. Intellectual Property',
+			title: '10. Clubs',
 			blocks: [
-				{
-					type: 'p',
-					text: 'All rights, title, and interest in the Platform itself — including its software, design, logos, trademarks, and branding — belong to Padel Arena or its licensors. You may not copy, modify, distribute, or reverse-engineer any part of the Platform without our prior written consent.',
-				},
-				{
-					type: 'p',
-					text: 'Content you submit to the Platform (such as your profile information, photos, and reviews, "User Content") remains yours. By submitting User Content, you grant Padel Arena a non-exclusive, worldwide, royalty-free licence to host, display, and distribute that content solely for the purpose of operating and promoting the Platform. You are responsible for ensuring you have the necessary rights to any content you upload, and User Content must not infringe the rights of any third party.',
-				},
+				h('10.1 Club ERP and subscription'),
+				list(
+					'Setting up and using the Club ERP is free. A Club is shown to Players and can take bookings only once it is fully configured, has a working Stripe payout account and has an active Club subscription, starting from €19.99 per month (excluding VAT). Current plans and prices are shown in the Club ERP before you subscribe;',
+					'Club subscriptions renew automatically unless cancelled and can be managed through the Stripe customer portal. Cancellation takes effect at the end of the paid period, after which the Club is no longer listed for new bookings;',
+					'The Club ERP is a web application and is not available in the iOS and Android apps.',
+				),
+				h('10.2 Fees'),
+				p('On court bookings the Player pays the service fee and the Club receives the full court price. On lessons, the Club receives its agreed share. On membership payments, Padel Arena keeps a platform fee of 5% of each payment, and the Club receives the rest. Stripe\'s own fees for payouts and the Club\'s account may apply under Stripe\'s terms.'),
+				h('10.3 Club responsibilities'),
+				list(
+					'Keeping courts, opening hours, prices, peak hours, booking and cancellation rules, membership plans and equipment stock accurate and up to date, and honouring bookings made through the Platform;',
+					'The condition and safety of its facilities and the conduct of its staff;',
+					'Using Players\' personal data (including phone numbers) only to manage their bookings, lessons and memberships, and in line with data protection law;',
+					'Its relationships with Coaches, including agreed lesson terms;',
+					'Its own taxes, licences and insurance.',
+				),
+				h('10.4 Data imports'),
+				p('Clubs can import players and bookings from a previous system. By importing, the Club confirms that it has a lawful basis — such as its members\' consent — to transfer that data, and that the data is accurate. For imported data the Club is the controller and we process it on the Club\'s behalf, as described in our Privacy Policy. Imported bookings are treated as settled outside the Platform.'),
 			],
 		},
 		{
-			title: '11. Suspension & Termination',
+			title: '11. Reviews & Level Verification',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We may suspend or terminate your account immediately, without notice, if we reasonably believe you have breached these Terms, in particular Section 4 (User Conduct), or if required to do so by law.',
-				},
-				{
-					type: 'p',
-					text: 'You may stop using the Platform and request deletion of your account at any time, subject to the completion of any pending bookings, payments, or refunds.',
-				},
+				p("Players may leave one review per Coach. The star rating on a Coach's profile is the average of all reviews. Reviews must be honest, respectful and based on genuine experience; reviews that breach Section 4 may be removed."),
+				p('Players may submit a Playtomic profile link and level for verification. If we validate it, their level in the Platform is updated to match and the profile is marked "Playtomic Verified". We may reject, ask for more evidence for, or reverse a verification if the information is inaccurate, falsified or out of date.'),
 			],
 		},
 		{
-			title: '12. Dispute Resolution & Governing Law',
+			title: '12. Chats, Notifications & Communications',
 			blocks: [
-				{
-					type: 'p',
-					text: "We encourage Users to first attempt to resolve any disagreement directly with one another, or by contacting our support team via Settings > Report a Problem, or in relation to another User's conduct via Profile > Submit a Problem.",
-				},
-				{
-					type: 'p',
-					text: 'If a dispute between you and Padel Arena cannot be resolved informally, it will be governed by the laws of the Netherlands, and the competent courts of the Netherlands will have exclusive jurisdiction, unless mandatory consumer-protection law in your country of residence provides otherwise.',
-				},
+				p('Every booking has a chat for its participants, and Users can send private messages to each other. You are responsible for what you send. You can block another User in private chats and report messages or Users. Reports are reviewed by our team, who may read the reported content and take action under Section 4.'),
+				p('We send emails, in-app notifications and push notifications that are part of the service. You can turn push notifications off in your device settings. Court alerts are sent only for the preferences you set and only while the Club has them enabled.'),
 			],
 		},
 		{
-			title: '13. Changes to These Terms',
+			title: '13. Disclaimers & Limitation of Liability',
 			blocks: [
-				{
-					type: 'p',
-					text: 'We may update these Terms from time to time to reflect changes in our services or for legal reasons. Where changes are material, we will notify you through the app and/or request that you re-accept the updated Terms before continuing to use the Platform. The "Last updated" date at the top of this document reflects the most recent revision.',
-				},
+				p('Padel is a physical sport. Padel Arena is not responsible or liable for any injury, accident, loss or damage during a match, lesson or other session arranged through the Platform, or for the condition of Club facilities. We are not liable for the quality or outcome of a lesson, for no-shows by Players, Coaches or Clubs, or for the accuracy of information Users provide.'),
+				p('We aim to keep the Platform available and accurate, but it is provided "as is". Availability, prices and booking information come from Clubs and Coaches, and we cannot guarantee that the Platform will be uninterrupted or error-free.'),
+				p('If you have an issue with another User, report it through the app or reflect it in a review (Section 11). Abusive or defamatory reports or reviews may themselves lead to suspension.'),
+				p("To the fullest extent permitted by Dutch law, Padel Arena's total liability arising out of or in connection with the Platform is limited to the fees you paid to Padel Arena (such as service fees and subscription fees) in the 12 months before the claim. Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law, including for intent or gross negligence, or your mandatory rights as a consumer."),
 			],
 		},
 		{
-			title: '14. Contact',
+			title: '14. Intellectual Property',
 			blocks: [
-				{
-					type: 'p',
-					text: 'If you have any questions about these Terms, please contact us at:',
-				},
-				{ type: 'p', text: `Padel Arena — ${CONTACT_EMAIL}` },
+				p('All rights in the Platform — including its software, design, logos, trademarks and branding — belong to Padel Arena or its licensors. You may not copy, modify, distribute, scrape or reverse-engineer any part of the Platform without our prior written consent.'),
+				p('Content you submit (such as profile information, photos, club photos, messages and reviews — "User Content") remains yours. You grant Padel Arena a non-exclusive, worldwide, royalty-free licence to host, display and distribute it for the purpose of operating and promoting the Platform. You must have the necessary rights to anything you upload.'),
 			],
+		},
+		{
+			title: '15. Suspension, Termination & Account Deletion',
+			blocks: [
+				p('We may suspend or terminate an account immediately, without notice, if we reasonably believe you have breached these Terms, in particular Section 4, or if required by law.'),
+				p('You can delete your account at any time from the app\'s settings, provided you have no upcoming pending or confirmed bookings. Club owners must first wind down the clubs in their organisation, and Coaches must first leave any Club rosters. Deleting your account ends your subscriptions and memberships and anonymises your personal data as described in our Privacy Policy. Bookings and payment history are kept in anonymised form.'),
+			],
+		},
+		{
+			title: '16. Dispute Resolution & Governing Law',
+			blocks: [
+				p("We encourage Users to resolve disagreements with each other first, or to contact our support team via Settings > Report a Problem. Disputes about a court booking, membership or lesson are primarily between the Users involved, but we will help where we reasonably can."),
+				p('These Terms are governed by the laws of the Netherlands. Disputes that cannot be resolved informally will be submitted to the competent courts of the Netherlands, unless mandatory consumer-protection law in your country of residence provides otherwise.'),
+			],
+		},
+		{
+			title: '17. Changes to These Terms',
+			blocks: [
+				p('We may update these Terms to reflect changes to the Platform or for legal reasons. Where changes are material, we will notify you through the app and/or by email, and may ask you to accept the updated Terms before continuing to use the Platform. Changes to subscription prices apply from your next billing period after notice. The "Last updated" date at the top shows the most recent revision.'),
+			],
+		},
+		{
+			title: '18. Contact',
+			blocks: [p('If you have questions about these Terms, contact us at:'), p(`Padel Arena — ${CONTACT_EMAIL}`)],
 		},
 	],
 };

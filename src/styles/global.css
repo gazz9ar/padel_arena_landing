@@ -1,89 +1,98 @@
 @import 'tailwindcss';
 
+/* Design tokens from the "Landing v2" Figma frames. The site is dark-only. */
 @theme inline {
-	--color-neon-green: #00ffaa;
-	--color-neon-purple: #9b4dff;
-	--color-neon-cyan: #00bfff;
-	--color-dark-bg: #0a0a14;
-	--color-dark-surface: #12121e;
-	--color-dark-card: #1a1a2e;
+	--color-ink: #111222; /* page background */
+	--color-ink-deep: #0c0d1a; /* hero / CTA base under photos */
+	--color-surface: #1a1c30; /* cards, pills */
+	--color-surface-2: #1f2238; /* highlighted pricing card */
+	--color-line: rgb(120 160 255 / 0.12); /* hairlines and borders */
+	--color-fg: #f2f2f7;
+	--color-muted: #9a9cb5;
+	--color-subtle: #6d7091;
+
+	--color-brand: #00e296; /* primary green, buttons */
+	--color-brand-deep: #0b5a43; /* active pill */
+	--color-sky: #6ec8f5; /* clubs accent */
+	--color-lilac: #c9a8ff; /* coaches accent */
 
 	--font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
-	* {
-		box-sizing: border-box;
-	}
-
 	html {
 		scroll-behavior: smooth;
+		background-color: var(--color-ink);
 	}
 
 	body {
 		margin: 0;
-		padding: 0;
-		background-color: var(--color-dark-bg);
-		color: #e2e0f8;
+		background-color: var(--color-ink);
+		color: var(--color-fg);
 		font-family: var(--font-sans);
 		-webkit-font-smoothing: antialiased;
 		-moz-osx-font-smoothing: grayscale;
 	}
-}
 
-/* Hero entrance — CSS-only so the LCP image and headline paint before any JS.
-   The image animates transform only (never opacity): it must be an LCP
-   candidate from the very first paint. */
-@keyframes hero-zoom {
-	from {
-		transform: scale(1.08);
+	:target {
+		scroll-margin-top: 9rem;
 	}
-	to {
-		transform: scale(1);
-	}
-}
 
-@keyframes hero-fade-up {
-	from {
-		opacity: 0;
-		transform: translateY(24px);
+	summary {
+		list-style: none;
 	}
-	to {
-		opacity: 1;
-		transform: none;
+	summary::-webkit-details-marker {
+		display: none;
 	}
 }
 
-.animate-hero-zoom {
-	animation: hero-zoom 1.8s cubic-bezier(0.25, 0.4, 0.25, 1) both;
-}
-
-.animate-hero-fade-up {
-	animation: hero-fade-up 0.7s cubic-bezier(0.25, 0.4, 0.25, 1) both;
-	animation-delay: var(--hero-delay, 0s);
-}
-
-/* Navbar dropdown/menu entrance — CSS so the always-loaded navbar island
-   doesn't need framer-motion at all. */
-@keyframes fade-in-down {
-	from {
-		opacity: 0;
-		transform: translateY(-8px);
+@layer components {
+	/* Green → sky → lilac, the headline accent used across all frames. */
+	.text-gradient {
+		background-image: linear-gradient(90deg, #00e296 0%, #6ec8f5 55%, #d9b8ff 100%);
+		-webkit-background-clip: text;
+		background-clip: text;
+		color: transparent;
 	}
-	to {
-		opacity: 1;
-		transform: none;
+
+	.eyebrow {
+		font-size: 0.8125rem;
+		font-weight: 600;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
 	}
-}
 
-.animate-fade-in-down {
-	animation: fade-in-down 0.15s ease-out both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-	.animate-hero-zoom,
-	.animate-hero-fade-up,
-	.animate-fade-in-down {
-		animation: none;
+	.btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem;
+		border-radius: 9999px;
+		padding: 0.75rem 1.375rem;
+		font-size: 0.9375rem;
+		font-weight: 600;
+		line-height: 1.2;
+		white-space: nowrap;
+	}
+	.btn-primary {
+		background-color: var(--color-brand);
+		color: #06261b;
+	}
+	.btn-primary:hover {
+		background-color: #2bf0ad;
+	}
+	.btn-ghost {
+		border: 1px solid rgb(255 255 255 / 0.14);
+		background-color: rgb(12 13 26 / 0.7);
+		color: var(--color-fg);
+	}
+	.btn-ghost:hover {
+		border-color: rgb(255 255 255 / 0.3);
+	}
+	.btn:focus-visible,
+	a:focus-visible,
+	summary:focus-visible {
+		outline: 2px solid var(--color-brand);
+		outline-offset: 3px;
 	}
 }
