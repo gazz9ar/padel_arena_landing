@@ -3,6 +3,7 @@ import { getImage } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/site/Header.astro';
 import Footer from '../components/site/Footer.astro';
+import KeepScrollPosition from '../components/site/KeepScrollPosition.astro';
 import Hero from '../components/landing/Hero.astro';
 import Stats from '../components/landing/Stats.astro';
 import Showcase from '../components/landing/Showcase.astro';
@@ -67,4 +68,5 @@ const schema = landingSchema({ audience, locale, t });
 		<FinalCta t={t} />
 	</main>
 	<Footer locale={locale} t={t.footer} homeUrls={localeUrls} />
+	<KeepScrollPosition />
 </Layout>

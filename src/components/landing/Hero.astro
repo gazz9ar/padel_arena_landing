@@ -52,20 +52,23 @@ const config = audienceConfig[audience];
 			{copy.subtitle}
 		</p>
 
-		<ul class="mt-9 hidden rounded-full sm:flex border border-white/15 bg-ink-deep/70 p-1" aria-label={t.nav.viewingFor}>
+		<ul class="mt-9 flex rounded-full border border-white/15 bg-ink-deep/70 p-1" aria-label={t.nav.viewingFor}>
 			{
 				audiences.map((a) => (
 					<li>
-						<a
-							href={localePath(locale, audienceConfig[a].path)}
-							aria-current={a === audience ? 'page' : undefined}
-							class:list={[
-								'block rounded-full px-3.5 py-2 text-sm sm:px-6',
-								a === audience ? 'bg-brand-deep font-semibold text-fg' : 'text-muted hover:text-fg',
-							]}
-						>
-							{t.nav.audiences[a]}
-						</a>
+						{a === audience ? (
+							<span aria-current="page" class="block cursor-default rounded-full bg-brand-deep px-3.5 py-2 text-sm font-semibold text-fg sm:px-6">
+								{t.nav.audiences[a]}
+							</span>
+						) : (
+							<a
+								href={localePath(locale, audienceConfig[a].path)}
+								data-audience-link
+								class="block rounded-full px-3.5 py-2 text-sm text-muted hover:text-fg sm:px-6"
+							>
+								{t.nav.audiences[a]}
+							</a>
+						)}
 					</li>
 				))
 			}

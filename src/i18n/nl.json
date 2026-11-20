@@ -26,9 +26,9 @@
 		"language": "Taal",
 		"viewingFor": "Je bekijkt content voor:",
 		"audiences": {
-			"players": "Voor spelers",
-			"coaches": "Voor coaches",
-			"clubs": "Voor clubs"
+			"players": "Spelers",
+			"coaches": "Coaches",
+			"clubs": "Clubs"
 		}
 	},
 	"common": {

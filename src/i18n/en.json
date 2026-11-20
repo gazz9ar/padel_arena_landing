@@ -26,9 +26,9 @@
 		"language": "Language",
 		"viewingFor": "Viewing content for:",
 		"audiences": {
-			"players": "For Players",
-			"coaches": "For Coaches",
-			"clubs": "For Clubs"
+			"players": "Players",
+			"coaches": "Coaches",
+			"clubs": "Clubs"
 		}
 	},
 	"common": {
