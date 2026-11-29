@@ -1,0 +1,45 @@
+---
+import type { Translations } from '../../i18n/translations';
+import type { Audience } from '../../lib/audiences';
+
+interface Props {
+	audience: Audience;
+	t: Translations;
+}
+
+const { audience, t } = Astro.props;
+const faq = t.audiences[audience].faq;
+---
+
+<section data-key="faq" id="faq" class="border-t border-line bg-ink">
+	<div class="mx-auto max-w-[848px] px-4 py-20 md:px-6 md:py-[104px]">
+		<div class="text-center">
+			<h2 class="text-[2.25rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#e2e2ea] md:text-5xl">
+				{t.common.faqTitle1} <span class="text-gradient">{t.common.faqTitle2}</span>
+			</h2>
+			<p class="mt-4 text-lg text-muted">{faq.subtitle}</p>
+		</div>
+
+		<div class="mt-14">
+			{
+				faq.items.map((item, i) => (
+					<details open={i === 0} class="group border-b border-line py-6 first:pt-0">
+						<summary class="flex cursor-pointer items-start justify-between gap-6">
+							<h3 class="text-[1.0625rem] font-semibold text-[#e4e4ec]">{item.q}</h3>
+							<span
+								class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#8a8fd6]/70 text-[#c9ccf5]"
+								aria-hidden="true"
+							>
+								<svg class="h-3.5 w-3.5" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+									<path d="M2.5 7h9" />
+									<path d="M7 2.5v9" class="group-open:hidden" />
+								</svg>
+							</span>
+						</summary>
+						<p class="mt-2.5 text-[0.9375rem] leading-relaxed text-[#c4c6dc]">{item.a}</p>
+					</details>
+				))
+			}
+		</div>
+	</div>
+</section>

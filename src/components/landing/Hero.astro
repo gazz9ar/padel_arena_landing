@@ -4,7 +4,6 @@ import { localePath, type Locale } from '../../i18n/locales';
 import type { Translations } from '../../i18n/translations';
 import { audiences, audienceConfig, type Audience } from '../../lib/audiences';
 import type { PictureImage } from '../../lib/images';
-import { LINKS } from '../../lib/links';
 
 interface Props {
 	locale: Locale;
@@ -16,10 +15,9 @@ interface Props {
 
 const { locale, audience, t, image } = Astro.props;
 const copy = t.audiences[audience];
-const config = audienceConfig[audience];
 ---
 
-<section class="relative isolate overflow-hidden bg-ink-deep">
+<section data-key="hero" class="relative isolate overflow-hidden bg-ink-deep">
 	<picture>
 		<source type="image/avif" srcset={image.avifSrcset} sizes="100vw" />
 		<img
@@ -45,10 +43,10 @@ const config = audienceConfig[audience];
 
 		<h1 class="mt-7 max-w-[15ch] text-[2.75rem] font-bold leading-[1.02] tracking-[-0.045em] text-[#ececf3] sm:text-6xl md:max-w-none md:text-[4.5rem]">
 			{copy.title1}
-			<span class="text-gradient block pb-1">{copy.title2}</span>
+			<span class="text-gradient mx-auto block w-fit pb-1">{copy.title2}</span>
 		</h1>
 
-		<p class="mt-6 max-w-[41rem] text-lg leading-relaxed text-[#b3b6cf] md:text-[1.375rem] md:leading-[1.45]">
+		<p class="mt-6 max-w-[44rem] text-lg leading-relaxed text-[#b3b6cf] md:text-[1.375rem] md:leading-[1.45]">
 			{copy.subtitle}
 		</p>
 
@@ -57,7 +55,10 @@ const config = audienceConfig[audience];
 				audiences.map((a) => (
 					<li>
 						{a === audience ? (
-							<span aria-current="page" class="block cursor-default rounded-full bg-brand-deep px-3.5 py-2 text-sm font-semibold text-fg sm:px-6">
+							<span
+								aria-current="page"
+								class="block cursor-default rounded-full bg-brand-deep px-3.5 py-2 text-sm font-semibold text-fg sm:px-6"
+							>
 								{t.nav.audiences[a]}
 							</span>
 						) : (
@@ -74,34 +75,12 @@ const config = audienceConfig[audience];
 			}
 		</ul>
 
-		<div class="mt-7 flex flex-wrap justify-center gap-3">
-			<a href={config.ctaHref} class="btn btn-primary">{t.common[config.ctaKey]}</a>
-			<a href="#how-it-works" class="btn btn-ghost">{t.common.seeHowItWorks}</a>
-		</div>
-
-		<div class="mt-5">
-			<StoreBadges t={t.common} />
-		</div>
-
-		<p class="mt-7 text-[15px] text-muted">
-			{
-				config.heroNote === 'webApp' ? (
-					<>
-						{t.common.orUseWebApp}{' '}
-						<a href={LINKS.appLogin} class="mx-1 text-fg underline underline-offset-4">
-							{t.common.appLogin}
-						</a>{' '}
-						· {t.common.erpOnWeb}
-					</>
-				) : (
-					<>
-						{`${t.common.erpOnWebPwa} ${t.common.alreadyPartner} `}
-						<a href={LINKS.clubPortal} class="ml-1 text-fg underline underline-offset-4">
-							{t.common.clubPortal}
-						</a>
-					</>
-				)
-			}
-		</p>
+		{
+			audience !== 'clubs' && (
+				<div class="mt-7">
+					<StoreBadges t={t.common} />
+				</div>
+			)
+		}
 	</div>
 </section>

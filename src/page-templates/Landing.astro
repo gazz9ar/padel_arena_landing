@@ -14,12 +14,14 @@ import ImageBand from '../components/landing/ImageBand.astro';
 import Ecosystem from '../components/landing/Ecosystem.astro';
 import Pricing from '../components/landing/Pricing.astro';
 import FinalCta from '../components/landing/FinalCta.astro';
+import Progression from '../components/landing/Progression.astro';
+import LandingFaq from '../components/landing/LandingFaq.astro';
 import { locales, localePath, type Locale } from '../i18n/locales';
 import { getT } from '../i18n/translations';
 import { audienceConfig, type Audience } from '../lib/audiences';
 import type { PictureImage } from '../lib/images';
 import { landingSchema } from '../lib/schema';
-import heroSource from '../assets/landing/hero-court.jpg';
+import heroSource from '../assets/landing/hero-rally.jpg';
 
 interface Props {
 	audience: Audience;
@@ -31,7 +33,7 @@ const t = getT(locale);
 const path = audienceConfig[audience].path;
 const localeUrls = Object.fromEntries(locales.map((l) => [l, localePath(l, path)])) as Record<Locale, string>;
 
-const HERO_WIDTHS = [640, 960, 1440, 1985];
+const HERO_WIDTHS = [640, 960, 1440, 1920, 2400];
 const [heroAvif, heroWebp] = await Promise.all([
 	getImage({ src: heroSource, format: 'avif', widths: HERO_WIDTHS }),
 	getImage({ src: heroSource, format: 'webp', widths: HERO_WIDTHS }),
@@ -45,7 +47,17 @@ const heroImage: PictureImage = {
 };
 
 const meta = t.meta[audience];
-const schema = landingSchema({ audience, locale, t });
+const faqSchema = {
+	'@context': 'https://schema.org',
+	'@type': 'FAQPage',
+	inLanguage: locale,
+	mainEntity: t.audiences[audience].faq.items.map((item) => ({
+		'@type': 'Question',
+		name: item.q,
+		acceptedAnswer: { '@type': 'Answer', text: item.a },
+	})),
+};
+const schema = [...landingSchema({ audience, locale, t }), faqSchema];
 ---
 
 <Layout
@@ -61,10 +73,12 @@ const schema = landingSchema({ audience, locale, t });
 		<Showcase audience={audience} t={t} />
 		<Features audience={audience} t={t} />
 		<HowItWorks audience={audience} t={t} />
+		<Progression audience={audience} t={t} />
 		<Payments t={t.payments} />
 		<ImageBand t={t} />
 		<Ecosystem t={t.ecosystem} />
 		<Pricing audience={audience} t={t} />
+		<LandingFaq audience={audience} t={t} />
 		<FinalCta t={t} />
 	</main>
 	<Footer locale={locale} t={t.footer} homeUrls={localeUrls} />

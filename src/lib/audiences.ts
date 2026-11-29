@@ -1,9 +1,9 @@
 import type { ImageMetadata } from 'astro';
 import { LINKS } from './links';
 import type { IconName } from '../components/site/icons';
-import playerPhoto from '../assets/landing/player-phone.jpg';
-import coachPhoto from '../assets/landing/coach-phone.jpg';
-import clubPhoto from '../assets/landing/club-owner.jpg';
+import playerPhoto from '../assets/landing/player-bench.jpg';
+import coachPhoto from '../assets/landing/coach-court.jpg';
+import clubPhoto from '../assets/landing/club-owner-laptop.jpg';
 
 export type Audience = 'players' | 'coaches' | 'clubs';
 
@@ -17,11 +17,11 @@ export interface AudienceConfig {
 	/** Which `common` string is the primary call to action. */
 	ctaKey: 'startPlaying' | 'applyCoach' | 'registerClub';
 	ctaHref: string;
-	/** Hero footnote: web-app login for players/coaches, club portal for clubs. */
-	heroNote: 'webApp' | 'clubPortal';
 	photo: ImageMetadata;
 	featureIcons: [IconName, IconName, IconName, IconName];
 	notificationIcons: [IconName, IconName, IconName, IconName];
+	/** Muted accent the Figma frames use for notification-card icons. */
+	notificationColor: string;
 }
 
 export const audienceConfig: Record<Audience, AudienceConfig> = {
@@ -30,29 +30,29 @@ export const audienceConfig: Record<Audience, AudienceConfig> = {
 		accent: '#00e296',
 		ctaKey: 'startPlaying',
 		ctaHref: LINKS.appLogin,
-		heroNote: 'webApp',
 		photo: playerPhoto,
 		featureIcons: ['card', 'racket', 'chart', 'swap'],
 		notificationIcons: ['chart', 'card', 'bolt', 'calendar'],
+		notificationColor: '#196453',
 	},
 	coaches: {
 		path: '/coaching',
 		accent: '#c9a8ff',
 		ctaKey: 'applyCoach',
 		ctaHref: LINKS.becomeCoach,
-		heroNote: 'webApp',
 		photo: coachPhoto,
 		featureIcons: ['building', 'scale', 'users', 'racket'],
-		notificationIcons: ['check', 'card', 'calendar', 'chart'],
+		notificationIcons: ['done', 'card', 'calendarRight', 'chart'],
+		notificationColor: 'rgb(216 185 255 / 0.5)',
 	},
 	clubs: {
 		path: '/clubs',
 		accent: '#6ec8f5',
 		ctaKey: 'registerClub',
 		ctaHref: LINKS.clubPortal,
-		heroNote: 'clubPortal',
 		photo: clubPhoto,
 		featureIcons: ['chart', 'layout', 'userPlus', 'racket'],
-		notificationIcons: ['checks', 'card', 'userPlus', 'search'],
+		notificationIcons: ['checks', 'card', 'userPlus', 'equipment'],
+		notificationColor: '#004c69',
 	},
 };

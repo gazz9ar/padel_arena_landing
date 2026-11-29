@@ -14,41 +14,53 @@ const player = node('users', '#00e296', t.player.title, t.player.body);
 const payees = [node('cap', '#c9a8ff', t.coach.title, t.coach.body), node('pin', '#6ec8f5', t.club.title, t.club.body)];
 ---
 
-<section class="border-t border-line bg-ink">
+<section data-key="payments" class="border-t border-line bg-ink">
 	<div class="mx-auto max-w-[1168px] px-4 py-20 md:px-6 md:py-32">
 		<div class="text-center">
-			<h2 class="text-[2.25rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#dedfe8] md:text-5xl">
+			<p class="eyebrow text-brand">{t.eyebrow}</p>
+			<h2 class="mt-4 text-[2.25rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#dedfe8] md:text-5xl">
 				{t.title1} <span class="text-gradient">{t.title2}</span>
 			</h2>
 			<p class="mx-auto mt-5 max-w-[40rem] text-lg leading-relaxed text-muted">{t.subtitle}</p>
 		</div>
 
 		<div class="mx-auto mt-14 flex max-w-[960px] flex-col items-center gap-8 md:flex-row md:justify-between md:gap-6">
-			<div class="flex items-center gap-4 md:w-[16rem]">
+			<div class="flex items-center gap-4 md:w-[15rem]">
 				<span class="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-full border-[1.5px] bg-ink" style={`border-color:${player.color};color:${player.color}`}>
 					<Icon name={player.icon} class="h-6 w-6" />
 				</span>
 				<span>
-					<span class="block text-xl font-semibold" style={`color:${player.color}`}>{player.title}</span>
-					<span class="mt-1 block text-[0.9375rem] leading-snug text-[#c4c6dc]">{player.body}</span>
+					<span class="block text-lg font-semibold" style={`color:${player.color}`}>{player.title}</span>
+					<span class="mt-1 block text-sm leading-snug text-[#c4c6dc]">{player.body}</span>
 				</span>
 			</div>
 
-			<span class="h-8 w-px bg-[#8f7cff] md:h-px md:w-14" aria-hidden="true"></span>
+			<span class="h-8 w-px bg-gradient-to-b from-[#00e296] to-[#9b6bff] md:h-px md:w-14 md:bg-gradient-to-r" aria-hidden="true"></span>
 
-			<div class="flex items-center gap-4 md:w-[18rem]">
-				<span class="flex h-[100px] w-[100px] shrink-0 items-center justify-center rounded-full border-2 border-[#9fd8f0] bg-[#1b1d33] text-[#6ec8f5] shadow-[0_0_30px_-6px_#9b87ff]">
-					<Icon name="shield" class="h-7 w-7" />
+			<div class="flex items-center gap-4 md:w-[19.5rem]">
+				<span class="shrink-0 rounded-full bg-gradient-to-br from-[#00e296] via-[#6ec8f5] to-[#c9a8ff] p-[2px] shadow-[0_0_30px_-6px_#9b87ff]">
+					<span class="flex h-[100px] w-[100px] items-center justify-center rounded-full bg-[#1b1d33] text-[#8fd9ff]">
+						<svg class="h-7 w-7" viewBox="0 0 24 24" aria-hidden="true">
+							<defs>
+								<linearGradient id="shield-gradient" x1="5.4" y1="19" x2="18.6" y2="19" gradientUnits="userSpaceOnUse">
+									<stop stop-color="#00e296" />
+									<stop offset="0.51" stop-color="#7ad0ff" />
+									<stop offset="1" stop-color="#d8b9ff" />
+								</linearGradient>
+							</defs>
+							<path fill="url(#shield-gradient)" d="M10.95 15.55L16.6 9.9L15.18 8.48L10.95 12.7L8.85 10.6L7.43 12.02L10.96 15.55H10.95ZM12 22C9.68667 21.4133 7.77333 20.0833 6.26 18.01C4.74667 15.9367 3.99333 13.6333 4 11.1V5L12 2L20 5V11.1C20 13.6333 19.2467 15.9367 17.74 18.01C16.2333 20.0833 14.32 21.4133 12 22Z" />
+						</svg>
+					</span>
 				</span>
 				<span>
-					<span class="block text-xl font-semibold text-brand">{t.secure.title}</span>
-					<span class="mt-1 block text-[0.9375rem] leading-snug text-[#c4c6dc]">{t.secure.body}</span>
+					<span class="text-gradient block text-lg font-semibold">{t.secure.title}</span>
+					<span class="mt-1 block text-sm leading-snug text-[#c4c6dc]">{t.secure.body}</span>
 				</span>
 			</div>
 
-			<span class="h-8 w-px bg-[#8f7cff] md:h-px md:w-14" aria-hidden="true"></span>
+			<span class="h-8 w-px bg-gradient-to-b from-[#00e296] to-[#9b6bff] md:h-px md:w-14 md:bg-gradient-to-r" aria-hidden="true"></span>
 
-			<div class="flex flex-col gap-6 md:w-[14rem]">
+			<div class="flex flex-col gap-6 md:w-[13.5rem]">
 				{
 					payees.map((p) => (
 						<div class="flex items-center gap-4">
@@ -56,8 +68,8 @@ const payees = [node('cap', '#c9a8ff', t.coach.title, t.coach.body), node('pin',
 								<Icon name={p.icon} class="h-6 w-6" />
 							</span>
 							<span>
-								<span class="block text-xl font-semibold" style={`color:${p.color}`}>{p.title}</span>
-								<span class="mt-1 block text-[0.9375rem] leading-snug text-[#c4c6dc]">{p.body}</span>
+								<span class="block text-lg font-semibold" style={`color:${p.color}`}>{p.title}</span>
+								<span class="mt-1 block text-sm leading-snug text-[#c4c6dc]">{p.body}</span>
 							</span>
 						</div>
 					))

@@ -35,31 +35,38 @@
 		"startPlaying": "Empezá gratis",
 		"applyCoach": "Sumate como profesor",
 		"registerClub": "Registrá tu club",
-		"seeHowItWorks": "Ver cómo funciona",
 		"downloadOn": "Descargalo en el",
 		"appStore": "App Store",
 		"getItOn": "Disponible en",
 		"googlePlay": "Google Play",
-		"orUseWebApp": "O usá la app web",
-		"appLogin": "Ingresar a la app",
-		"erpOnWeb": "El ERP para clubes funciona en la web.",
-		"erpOnWebPwa": "El ERP para clubes funciona en la web (PWA).",
-		"alreadyPartner": "¿Ya sos socio?",
-		"clubPortal": "Portal del club",
 		"howTitle": "Cómo funciona",
-		"howSubtitle": "Tres pasos y estás adentro."
+		"howSubtitle": "Tres pasos y estás adentro.",
+		"faqTitle1": "Preguntas",
+		"faqTitle2": "frecuentes"
 	},
 	"audiences": {
 		"players": {
-			"badge": "Para jugadores · Gratis en Web, iOS y Android",
+			"badge": "Disponible donde pagues en euros · Gratis para jugadores",
 			"title1": "Encontrá tu próximo partido",
 			"title2": "o clase de pádel - al instante.",
 			"subtitle": "Sumate a partidos abiertos de tu nivel, reservá profesores en clubes cerca tuyo y dividí el costo con un toque.",
 			"stats": [
-				{ "value": "€0", "label": "Gratis para jugadores en Web, iOS y Android" },
-				{ "value": "Cualquier club", "label": "Más profesores y horarios cerca tuyo, en todos los clubes" },
-				{ "value": "Dividido", "label": "Cada uno paga solo su parte, al instante" },
-				{ "value": "Directo", "label": "Los pagos van directo a profesores y clubes" }
+				{
+					"value": "€0",
+					"label": "Gratis para jugadores en Web, iOS y Android"
+				},
+				{
+					"value": "Cualquier club",
+					"label": "Más profesores y horarios cerca tuyo, en todos los clubes"
+				},
+				{
+					"value": "Dividido",
+					"label": "Cada uno paga solo su parte, al instante"
+				},
+				{
+					"value": "Directo",
+					"label": "Los pagos van directo a profesores y clubes"
+				}
 			],
 			"showcase": {
 				"eyebrow": "Hecho para jugadores",
@@ -74,10 +81,26 @@
 				],
 				"imgAlt": "Jugador de pádel revisando la app de Padel Arena junto a la pista",
 				"notifications": [
-					{ "title": "+25 puntos ganados", "detail": "Subiste a Advanced", "time": "ahora" },
-					{ "title": "Partido confirmado", "detail": "4/4 pagado · €25", "time": "hace 2 min" },
-					{ "title": "Partido abierto cerca", "detail": "Jue 19:00 · queda 1 lugar", "time": "hace 5 min" },
-					{ "title": "Nueva clase disponible", "detail": "Diego · Sáb 10:00 · €35", "time": "hace 8 min" }
+					{
+						"title": "+25 puntos ganados",
+						"detail": "Subiste a Advanced",
+						"time": "ahora"
+					},
+					{
+						"title": "Partido confirmado",
+						"detail": "4/4 pagado · €25",
+						"time": "hace 2 min"
+					},
+					{
+						"title": "Partido abierto cerca",
+						"detail": "Jue 19:00 · queda 1 lugar",
+						"time": "hace 5 min"
+					},
+					{
+						"title": "Nueva clase disponible",
+						"detail": "Profe · Sáb 10:00 · €35",
+						"time": "hace 8 min"
+					}
 				]
 			},
 			"features": {
@@ -86,31 +109,127 @@
 				"title2": "jugá mejor",
 				"subtitle": "Todo lo que necesitás para jugar más, y mejor.",
 				"items": [
-					{ "title": "Pagos divididos", "body": "Cada jugador paga solo su parte, al instante y de forma segura." },
-					{ "title": "Partidos abiertos y clases", "body": "Más profesores y horarios de club cerca, sumate con un toque." },
-					{ "title": "Ranking y estadísticas", "body": "Los resultados confirmados te hacen avanzar por cinco rangos, de Initiate a Pro." },
-					{ "title": "Reemplazo de lugar", "body": "Si un jugador se baja, el lugar se libera para que otro lo tome." }
+					{
+						"title": "Pagos divididos",
+						"body": "Cada jugador paga solo su parte, al instante y de forma segura."
+					},
+					{
+						"title": "Partidos abiertos y clases",
+						"body": "Más profesores y horarios de club cerca, sumate con un toque."
+					},
+					{
+						"title": "Ranking y estadísticas",
+						"body": "Los resultados confirmados te hacen avanzar por cinco rangos, de Initiate a Pro."
+					},
+					{
+						"title": "Reemplazo de lugar",
+						"body": "Si un jugador se baja, el lugar se libera para que otro lo tome."
+					}
 				]
 			},
 			"how": {
 				"eyebrow": "Jugadores",
 				"steps": [
-					{ "title": "Creá tu cuenta gratis", "body": "Registrate en Web, iOS o Android y configurá tu nivel y tu ciudad." },
-					{ "title": "Encontrá un partido o un profesor", "body": "Sumate a partidos abiertos o reservá un profesor en clubes cerca tuyo." },
-					{ "title": "Pagá tu parte y jugá", "body": "Cada uno paga su parte al instante. Jugá, cargá el resultado y subí en el ranking." }
+					{
+						"title": "Creá tu cuenta gratis",
+						"body": "Registrate en Web, iOS o Android y configurá tu nivel y tu ciudad."
+					},
+					{
+						"title": "Encontrá un partido o un profesor",
+						"body": "Sumate a partidos abiertos o reservá un profesor en clubes cerca tuyo."
+					},
+					{
+						"title": "Pagá tu parte y jugá",
+						"body": "Cada uno paga su parte al instante. Jugá, cargá el resultado y subí en el ranking."
+					}
 				]
+			},
+			"faq": {
+				"subtitle": "Respuestas rápidas para jugadores.",
+				"items": [
+					{
+						"q": "¿Padel Arena es gratis para jugadores?",
+						"a": "Sí. Crear una cuenta es gratis, y solo pagás las sesiones que reservás, y solo tu parte."
+					},
+					{
+						"q": "¿Cómo funcionan los partidos abiertos?",
+						"a": "Buscá partidos abiertos por fecha, hora, duración, tipo de pista y nivel, y sumate con un toque. Los partidos privados nunca aparecen en las listas: solo se suma quien tiene tu código."
+					},
+					{
+						"q": "¿Qué pasa si no todos pagan a tiempo?",
+						"a": "Cada jugador paga su parte. Si vence el plazo antes de que todos hayan pagado, la reserva queda inválida y a quienes ya pagaron se les reembolsa automáticamente."
+					},
+					{
+						"q": "¿Puedo cancelar y recuperar la plata?",
+						"a": "Los partidos entre jugadores se pueden cancelar hasta 1 hora antes del inicio. Las reservas en clubes y las clases con profesores siguen el plazo de cancelación del club o del profesor (12, 24 o 48 horas), que ves antes de reservar. Los reembolsos se emiten dentro de los 10 días."
+					},
+					{
+						"q": "¿Cómo funciona el ranking?",
+						"a": "Cada partido suma puntos, con un bonus si le ganás a rivales mejor rankeados. Avanzás por cinco rangos: Initiate, Intermediate, Proficient, Advanced y Pro. Solo cuentan los resultados confirmados por los otros jugadores."
+					},
+					{
+						"q": "¿Dónde lo puedo usar?",
+						"a": "En cualquier lugar donde se pague en euros, en la web (instalable en tu pantalla de inicio) o en las apps de iOS y Android. Profesores, clubes y partidos abiertos aparecen a medida que crece cada zona."
+					}
+				]
+			},
+			"progression": {
+				"eyebrow": "Progresión del jugador",
+				"title": "Subí de rango en cada pista",
+				"subtitle": "Progresión verificada por partidos en todos los clubes",
+				"cards": [
+					{
+						"name": "Initiate",
+						"label": "0–99 puntos",
+						"body": "Aprendé lo básico: control, posicionamiento y pelotas largas."
+					},
+					{
+						"name": "Intermediate",
+						"label": "100–299 puntos",
+						"body": "Jugá con control: voleas, rebotes y buen posicionamiento."
+					},
+					{
+						"name": "Proficient",
+						"label": "300–699 puntos",
+						"body": "Competí con precisión: defendé golpes fuertes y armá el ataque."
+					},
+					{
+						"name": "Advanced",
+						"label": "700–1499 puntos",
+						"body": "Leé el juego: anticipá los golpes y manejá el ritmo."
+					},
+					{
+						"name": "Pro",
+						"label": "1500+ puntos",
+						"body": "Dominá cada fase: competí en lo más alto del ranking regional."
+					}
+				],
+				"banner": "Empezá en Initiate. Ganá partidos, sumá puntos y subí de rango.",
+				"cta": "Reclamá tu rango"
 			}
 		},
 		"coaches": {
-			"badge": "Para profesores · 30 días gratis, después €10/mes",
+			"badge": "Disponible donde pagues en euros · 30 días gratis",
 			"title1": "Enseñá en cualquier club.",
 			"title2": "Cobrá directo.",
 			"subtitle": "Sumate a todos los clubes que quieras, definí tus tarifas y sesiones y recibí los pagos directo en tu propia cuenta.",
 			"stats": [
-				{ "value": "30 días", "label": "Prueba gratis, después €10 por mes" },
-				{ "value": "Cualquier club", "label": "Enseñá donde elijas — sin contratos de exclusividad" },
-				{ "value": "2 tarifas", "label": "Una cuando jugás, otra cuando dirigís" },
-				{ "value": "Directo", "label": "Cobrás directo en tu propia cuenta" }
+				{
+					"value": "30 días",
+					"label": "Prueba gratis, después €10 por mes"
+				},
+				{
+					"value": "Cualquier club",
+					"label": "Enseñá donde elijas — sin contratos de exclusividad"
+				},
+				{
+					"value": "2 tarifas",
+					"label": "Una cuando jugás, otra cuando dirigís"
+				},
+				{
+					"value": "Directo",
+					"label": "Cobrás directo en tu propia cuenta"
+				}
 			],
 			"showcase": {
 				"eyebrow": "Hecho para profesores",
@@ -125,10 +244,26 @@
 				],
 				"imgAlt": "Profesor de pádel revisando nuevas reservas en la app de Padel Arena",
 				"notifications": [
-					{ "title": "Solicitud aceptada", "detail": "Padel Club Zuidoost", "time": "ahora" },
-					{ "title": "Pago enviado", "detail": "Cobrado directo", "time": "hace 2 min" },
-					{ "title": "Nueva reserva", "detail": "Sáb 10:00 · 2 jugadores", "time": "hace 5 min" },
-					{ "title": "Ingresos de la semana", "detail": "+€210 esta semana", "time": "hace 8 min" }
+					{
+						"title": "Solicitud aceptada",
+						"detail": "Padel Club",
+						"time": "ahora"
+					},
+					{
+						"title": "Pago enviado",
+						"detail": "Cobrado directo",
+						"time": "hace 2 min"
+					},
+					{
+						"title": "Nueva reserva",
+						"detail": "Sáb 10:00 · 2 jugadores",
+						"time": "hace 5 min"
+					},
+					{
+						"title": "Ingresos de la semana",
+						"detail": "+€210 esta semana",
+						"time": "hace 8 min"
+					}
 				]
 			},
 			"features": {
@@ -137,31 +272,126 @@
 				"title2": "menos papeleo",
 				"subtitle": "Todo para gestionar tus clases, club por club.",
 				"items": [
-					{ "title": "Libertad multi-club", "body": "Pedí enseñar en cualquier club o aceptá invitaciones. Sin contratos de exclusividad." },
-					{ "title": "Dos tarifas", "body": "Una tarifa cuando jugás y otra cuando dirigís desde afuera." },
-					{ "title": "Tus propias sesiones", "body": "Dá sesiones de 1 a 4 jugadores con tu propia agenda." },
-					{ "title": "Tu material o el del club", "body": "Llevá tu propio material o usá el stock del club — tu material nunca bloquea una reserva." }
+					{
+						"title": "Libertad multi-club",
+						"body": "Pedí enseñar en cualquier club o aceptá invitaciones. Sin contratos de exclusividad."
+					},
+					{
+						"title": "Dos tarifas",
+						"body": "Una tarifa cuando jugás y otra cuando dirigís desde afuera."
+					},
+					{
+						"title": "Tus propias sesiones",
+						"body": "Dá sesiones de 1 a 4 jugadores con tu propia agenda."
+					},
+					{
+						"title": "Tu material o el del club",
+						"body": "Llevá tu propio material o usá el stock del club — tu material nunca bloquea una reserva."
+					}
 				]
 			},
 			"how": {
 				"eyebrow": "Profesores",
 				"steps": [
-					{ "title": "Postulate y configurá tus cobros", "body": "Creá tu perfil de profesor, verificá tu identidad y configurá tus cobros. 30 días gratis." },
-					{ "title": "Sumate a clubes y armá tus sesiones", "body": "Pedí enseñar en clubes o aceptá invitaciones, y definí tarifas, tamaño de grupo y material." },
-					{ "title": "Enseñá y cobrá directo", "body": "Los jugadores te reservan y te pagan directo en tu propia cuenta." }
+					{
+						"title": "Postulate y configurá tus cobros",
+						"body": "Creá tu perfil de profesor, verificá tu identidad y configurá tus cobros. 30 días gratis."
+					},
+					{
+						"title": "Sumate a clubes y armá tus sesiones",
+						"body": "Pedí enseñar en clubes o aceptá invitaciones, y definí tarifas, tamaño de grupo y material."
+					},
+					{
+						"title": "Enseñá y cobrá directo",
+						"body": "Los jugadores te reservan y te pagan directo en tu propia cuenta."
+					}
 				]
+			},
+			"faq": {
+				"subtitle": "Respuestas rápidas para profesores.",
+				"items": [
+					{
+						"q": "¿Cuánto cuesta?",
+						"a": "Tus primeros 30 días son gratis, sin tarjeta. Después son €10 por mes, €45 por 6 meses o €75 por año (IVA no incluido). Si tu suscripción vence, tu perfil deja de aceptar reservas nuevas, pero tu cuenta, valoraciones e historial se conservan."
+					},
+					{
+						"q": "¿Cómo cobro?",
+						"a": "Directo en tu propia cuenta de cobro: Padel Arena nunca retiene tu dinero. Conectás tu cuenta al registrarte, donde se verifican tu identidad y tus datos bancarios (tenés que tener 18 años o más). De cada pago se descuenta una comisión de procesamiento."
+					},
+					{
+						"q": "¿Puedo definir mis tarifas?",
+						"a": "Sí. Definí tu tarifa por hora, con un precio distinto si jugás el partido o dirigís desde afuera, además de tu disponibilidad semanal, ciudades, idiomas y política de cancelación (12, 24 o 48 horas)."
+					},
+					{
+						"q": "¿Puedo dar clases en clubes?",
+						"a": "Sí. Mandá una solicitud a un club o aceptá su invitación. Una vez aceptado, el club puede crear clases con vos, y solo el club puede sacarte de su plantel. En las clases del club siempre dirigís desde afuera de la pista."
+					},
+					{
+						"q": "¿Soy empleado de Padel Arena?",
+						"a": "No. Sos un profesional independiente con tu propia marca, tarifas y clientes, y sos responsable de tus titulaciones, seguros e impuestos. Los jugadores pueden dejar una valoración por profesor, basada en una sesión real."
+					},
+					{
+						"q": "¿Dónde lo puedo usar?",
+						"a": "En cualquier lugar donde se pague en euros. Elegís las ciudades donde das clases, y gestionás todo desde la app web o las apps de iOS y Android."
+					}
+				]
+			},
+			"progression": {
+				"eyebrow": "Progresión del profesor",
+				"title": "Hacé crecer tu negocio de clases",
+				"subtitle": "Del primer perfil a dar clases en varios clubes",
+				"cards": [
+					{
+						"name": "Descubierto",
+						"label": "Tu perfil",
+						"body": "Agregá tus ciudades, idiomas y tarifas para que los jugadores te encuentren."
+					},
+					{
+						"name": "Reservado",
+						"label": "Tu agenda",
+						"body": "Definí tu disponibilidad semanal y dejá que los jugadores reserven tus sesiones."
+					},
+					{
+						"name": "Valorado",
+						"label": "Tu reputación",
+						"body": "Después de sesiones reales, cada jugador deja una valoración: tu nota es el promedio."
+					},
+					{
+						"name": "Mejor valorado",
+						"label": "Tu visibilidad",
+						"body": "Los jugadores filtran por valoración mínima o usan el atajo de mejor valorados."
+					},
+					{
+						"name": "Multi-club",
+						"label": "Tu red",
+						"body": "Pedí enseñar en clubes o aceptá invitaciones, y llená horas de pista."
+					}
+				],
+				"banner": "Empezá gratis por 30 días. Armá tu perfil y conseguí reservas."
 			}
 		},
 		"clubs": {
-			"badge": "Para clubes · Configuración gratis · ERP web",
+			"badge": "Disponible donde pagues en euros · Configuración gratis",
 			"title1": "Convertí las horas valle vacías",
 			"title2": "en ingresos.",
 			"subtitle": "Llená las horas valle con profesores independientes y gestioná tu club desde un ERP web completo. La configuración es gratis; suscribite cuando estés listo para salir en vivo.",
 			"stats": [
-				{ "value": "Horas valle", "label": "Convertí las horas vacías en ingresos" },
-				{ "value": "€0", "label": "Para configurar tu ERP web completo" },
-				{ "value": "Cualquier profe", "label": "Invitá profesores o aceptá sus solicitudes — sin costos de contratación" },
-				{ "value": "Directo", "label": "Pistas y membresías cobradas directo en tu cuenta" }
+				{
+					"value": "Horas valle",
+					"label": "Convertí las horas vacías en ingresos"
+				},
+				{
+					"value": "€0",
+					"label": "Para configurar tu ERP web completo"
+				},
+				{
+					"value": "Cualquier profe",
+					"label": "Invitá profesores o aceptá sus solicitudes — sin costos de contratación"
+				},
+				{
+					"value": "Directo",
+					"label": "Pistas y membresías cobradas directo en tu cuenta"
+				}
 			],
 			"showcase": {
 				"eyebrow": "Hecho para clubes",
@@ -176,10 +406,26 @@
 				],
 				"imgAlt": "Gerente de un club de pádel celebrando los ingresos en el ERP web de Padel Arena",
 				"notifications": [
-					{ "title": "Hora valle cubierta", "detail": "Mar 14:00 · Profe Diego", "time": "ahora" },
-					{ "title": "Ingresos de pistas", "detail": "+€48 hoy", "time": "hace 2 min" },
-					{ "title": "Nueva solicitud de profesor", "detail": "Profe Diego", "time": "hace 5 min" },
-					{ "title": "Alerta de material", "detail": "Quedan solo 2 palas", "time": "hace 8 min" }
+					{
+						"title": "Hora valle cubierta",
+						"detail": "Mar 14:00 · Profe",
+						"time": "ahora"
+					},
+					{
+						"title": "Ingresos de pistas",
+						"detail": "+€48 hoy",
+						"time": "hace 2 min"
+					},
+					{
+						"title": "Nueva solicitud de profesor",
+						"detail": "Profesor independiente",
+						"time": "hace 5 min"
+					},
+					{
+						"title": "Alerta de material",
+						"detail": "Quedan solo 2 palas",
+						"time": "hace 8 min"
+					}
 				]
 			},
 			"features": {
@@ -188,19 +434,102 @@
 				"title2": "trabajá menos",
 				"subtitle": "Un ERP web pensado para llenar tus pistas.",
 				"items": [
-					{ "title": "Monetización de horas valle", "body": "Convertí las horas vacías en ingresos, sin costos fijos de contratación." },
-					{ "title": "ERP web", "body": "Pistas, horarios, precios, horas pico, membresías y empleados en un solo lugar." },
-					{ "title": "Solicitudes e invitaciones de profesores", "body": "Invitá profesores o aceptá sus solicitudes, y excluí las horas pico cuando las necesites." },
-					{ "title": "Inventario de material", "body": "Controlá el stock por clase. Si se agota, las clases se pausan — los profesores con material propio quedan exentos." }
+					{
+						"title": "Monetización de horas valle",
+						"body": "Convertí las horas vacías en ingresos, sin costos fijos de contratación."
+					},
+					{
+						"title": "ERP web",
+						"body": "Pistas, horarios, precios, horas pico, membresías y empleados en un solo lugar. Importá tus datos actuales y exportalos cuando quieras."
+					},
+					{
+						"title": "Solicitudes e invitaciones de profesores",
+						"body": "Invitá profesores o aceptá sus solicitudes, y excluí las horas pico cuando las necesites."
+					},
+					{
+						"title": "Inventario de material",
+						"body": "Controlá el stock por clase. Si se agota, las clases se pausan — los profesores con material propio quedan exentos."
+					}
 				]
 			},
 			"how": {
 				"eyebrow": "Clubes",
 				"steps": [
-					{ "title": "Registrate y configurá gratis", "body": "Creá la cuenta de tu club y configurá pistas, horarios, precios y horas pico en el ERP web." },
-					{ "title": "Configurá cobros y suscribite", "body": "Configurá tus cobros y activá tu suscripción para salir en vivo en la app." },
-					{ "title": "Llená las horas valle", "body": "Aceptá solicitudes de profesores, publicá clases y dejá que los jugadores reserven y paguen." }
+					{
+						"title": "Registrate y configurá gratis",
+						"body": "Creá la cuenta de tu club y configurá pistas, horarios, precios y horas pico en el ERP web."
+					},
+					{
+						"title": "Configurá cobros y suscribite",
+						"body": "Configurá tus cobros y activá tu suscripción para salir en vivo en la app."
+					},
+					{
+						"title": "Llená las horas valle",
+						"body": "Aceptá solicitudes de profesores, publicá clases y dejá que los jugadores reserven y paguen."
+					}
 				]
+			},
+			"faq": {
+				"subtitle": "Respuestas rápidas para clubes.",
+				"items": [
+					{
+						"q": "¿Cuesta algo configurarlo?",
+						"a": "No. Configurar tu ERP completo en la web es gratis. Solo te suscribís (desde €19,99) cuando querés ser visible y reservable en la app; no hay período de prueba. Padel Arena también se queda con un porcentaje de las membresías que vendés."
+					},
+					{
+						"q": "¿Por qué mi club todavía no aparece?",
+						"a": "Un club aparece en la app cuando tiene configurados horarios, duraciones, pistas y cuenta de cobro, y su suscripción está activa. Podés configurar todo gratis antes."
+					},
+					{
+						"q": "¿Cómo cobro?",
+						"a": "Directo en la cuenta de cobro de tu club: Padel Arena nunca retiene tu dinero. Elegí si las reservas de pistas se pagan divididas entre los jugadores, completas por el organizador, o ambas. De cada pago se descuenta una comisión de procesamiento."
+					},
+					{
+						"q": "¿Puedo traer los datos actuales de mi club?",
+						"a": "Sí. Importá pistas, horarios, precios, socios y próximas reservas desde archivos CSV, Excel o JSON, y exportá todos tus datos cuando quieras."
+					},
+					{
+						"q": "¿Cómo funcionan los profesores y las clases?",
+						"a": "Invitá profesores o aceptá sus solicitudes, y creá clases con precio, parte del profesor, duración, pista y visibilidad (abierta o privada) para 1 a 4 jugadores. También podés controlar el stock de material para que las clases solo se ofrezcan cuando hay disponible."
+					},
+					{
+						"q": "¿Dónde y cómo gestiono mi club?",
+						"a": "En cualquier lugar donde se pague en euros. El ERP funciona en tu navegador y se puede instalar en computadora, tablet o teléfono; no forma parte de las apps de iOS y Android. Invitá empleados y elegí qué módulos puede ver o editar cada uno."
+					}
+				]
+			},
+			"progression": {
+				"eyebrow": "Progresión del club",
+				"title": "Hacé crecer tu club paso a paso",
+				"subtitle": "De la primera configuración a socios fieles",
+				"cards": [
+					{
+						"name": "Configurá",
+						"label": "Gratis",
+						"body": "Agregá pistas, horarios y duraciones. Configurar el ERP no cuesta nada."
+					},
+					{
+						"name": "Salí en vivo",
+						"label": "Suscripción",
+						"body": "Suscribite para ser visible y reservable, con cobros directo en tu cuenta."
+					},
+					{
+						"name": "Reservado",
+						"label": "Reservas",
+						"body": "Los jugadores ven la disponibilidad real, reservan y pagan en la app: dividido o completo."
+					},
+					{
+						"name": "Clases",
+						"label": "Profesores",
+						"body": "Invitá profesores y creá clases de 1 a 4 jugadores para llenar las horas valle."
+					},
+					{
+						"name": "Fidelidad",
+						"label": "Membresías",
+						"body": "Vendé planes mensuales o anuales con una ventana de reserva de 14 días en lugar de 7."
+					}
+				],
+				"banner": "Configurá todo gratis. Suscribite solo cuando estés listo para salir en vivo."
 			}
 		}
 	},
@@ -208,29 +537,55 @@
 		"title1": "Los pagos van",
 		"title2": "directo a quien corresponde",
 		"subtitle": "Padel Arena nunca retiene tu dinero. Cada pago va directo del jugador al profesor o al club.",
-		"player": { "title": "Jugador", "body": "Paga solo su parte al reservar." },
-		"secure": { "title": "Pagos seguros", "body": "Pagos divididos sin custodia de fondos." },
-		"coach": { "title": "Profesor", "body": "Cobra directo en su propia cuenta." },
-		"club": { "title": "Club", "body": "Pistas y membresías cobradas directo." },
+		"player": {
+			"title": "Jugador",
+			"body": "Paga solo su parte al reservar."
+		},
+		"secure": {
+			"title": "Pagos seguros",
+			"body": "Pagos divididos sin custodia de fondos."
+		},
+		"coach": {
+			"title": "Profesor",
+			"body": "Cobra directo en su propia cuenta."
+		},
+		"club": {
+			"title": "Club",
+			"body": "Pistas y membresías cobradas directo."
+		},
 		"chips": [
 			"Sin custodia de fondos",
 			"Pagos divididos por jugador",
 			"Reembolsos automáticos si una reserva se cancela o se desplaza"
-		]
+		],
+		"eyebrow": "Pagos"
 	},
 	"band": {
 		"title1": "Una cuenta",
 		"title2": "Todas las pistas",
-		"line": ["Jugadores", "Profesores", "Clubes"]
+		"line": [
+			"Jugadores",
+			"Profesores",
+			"Clubes"
+		]
 	},
 	"ecosystem": {
 		"title1": "Un ecosistema",
 		"title2": "Todos ganan",
 		"subtitle": "Profesores, clubes y jugadores se potencian entre sí: más profesores significa más clases en horas valle, y más jugadores en el club.",
 		"nodes": [
-			{ "title": "Más profesores", "body": "La libertad multi-club lleva nuevas clases a cada pista." },
-			{ "title": "Horas valle más llenas", "body": "Las clases convierten horas vacías en ingresos y nuevos socios." },
-			{ "title": "Más jugadores", "body": "Más profesores y horarios cerca, con pagos divididos al instante." }
+			{
+				"title": "Más profesores",
+				"body": "La libertad multi-club lleva nuevas clases a cada pista."
+			},
+			{
+				"title": "Horas valle más llenas",
+				"body": "Las clases convierten horas vacías en ingresos y nuevos socios."
+			},
+			{
+				"title": "Más jugadores",
+				"body": "Más profesores y horarios cerca, con pagos divididos al instante."
+			}
 		],
 		"loop": "Más jugadores, más demanda de profesores, más clases en horas valle — y el ciclo sigue creciendo."
 	},

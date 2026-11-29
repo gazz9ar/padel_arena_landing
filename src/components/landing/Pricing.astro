@@ -50,8 +50,8 @@ const plans = [
 ];
 ---
 
-<section id="pricing" class="border-t border-line bg-ink">
-	<div class="mx-auto max-w-[1168px] px-4 py-20 md:px-6 md:py-28">
+<section data-key="pricing" id="pricing" class="border-t border-line bg-ink">
+	<div class="mx-auto max-w-[1168px] px-4 py-20 md:px-6 md:py-[104px]">
 		<div class="text-center">
 			<h2 class="text-[2.5rem] font-bold tracking-[-0.035em] text-[#e2e2ea] md:text-5xl">
 				{p.title1} <span class="text-gradient">{p.title2}</span>
@@ -66,16 +66,24 @@ const plans = [
 					return (
 						<article
 							class:list={[
-								'flex flex-col px-6 pb-10 pt-11 sm:px-10',
+								'group flex flex-col px-6 pb-11 pt-11 sm:px-8',
 								active ? 'bg-surface-2 ring-1 ring-line' : 'border border-line md:border-0',
 								!active && i > 0 && plans[i - 1].key !== audience && 'md:border-l md:border-line',
+								// Hover takes the highlighted look instantly (no transition).
+								'hover:bg-surface-2 hover:ring-1 hover:ring-[var(--plan)]/50',
 							]}
+							style={`--plan:${plan.color}`}
 						>
-							<span
-								class="block h-px w-full"
-								style={active ? 'background:linear-gradient(90deg,#00e296,#6ec8f5,#c9a8ff)' : 'background:rgb(120 160 255 / 0.18)'}
-								aria-hidden="true"
-							/>
+							<span class="relative block h-px w-full" aria-hidden="true">
+								<span
+									class="absolute inset-0"
+									style={active ? 'background:linear-gradient(90deg,#00e296,#6ec8f5,#c9a8ff)' : 'background:rgb(120 160 255 / 0.18)'}
+								/>
+								<span
+									class="absolute inset-0 hidden group-hover:block"
+									style="background:linear-gradient(90deg,#00e296,#6ec8f5,#c9a8ff)"
+								/>
+							</span>
 							<h3 class="mt-7 flex items-center gap-3">
 								<span class="eyebrow" style={`color:${plan.color}`}>{plan.copy.label}</span>
 								{plan.badge && (
@@ -100,8 +108,14 @@ const plans = [
 								))}
 							</ul>
 							{plan.platformNote && <p class="mt-3 text-sm text-muted">{plan.platformNote}</p>}
-							<div class="mt-auto pt-10">
-								<a href={plan.cta.href} class:list={['btn', active ? 'btn-primary' : 'btn-ghost']}>
+							<div class="mt-auto pt-4">
+								<a
+									href={plan.cta.href}
+									class:list={[
+										'btn',
+										active ? 'btn-primary' : 'btn-ghost group-hover:border-brand group-hover:bg-brand group-hover:text-[#06261b]',
+									]}
+								>
 									{plan.cta.label}
 								</a>
 							</div>

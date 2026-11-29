@@ -1,0 +1,157 @@
+---
+/**
+ * Small UI vignettes for the Coach / Club progression cards, drawn after the
+ * Figma "Coach Progression" and "Club Progression" frames. Pure markup + CSS.
+ */
+interface Props {
+	audience: 'coaches' | 'clubs';
+	index: number;
+}
+
+const { audience, index } = Astro.props;
+const c =
+	audience === 'coaches'
+		? { strong: '#d8b9ff', mid: '#8f7bb0', soft: 'rgb(216 185 255 / 0.22)', line: '#a9a3c9' }
+		: { strong: '#7ad0ff', mid: '#4f86a8', soft: 'rgb(122 208 255 / 0.22)', line: '#a9b9d0' };
+const key = `${audience}-${index}`;
+const days = ['M', 'T', 'W', 'T', 'F'];
+// 1 = filled, 0 = empty, per Figma.
+const agenda = [1, 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 1, 0, 1, 0];
+const clubGrid = [1, 0, 0, 1, 0, 1, 1, 0, 1, 0, 1, 1];
+---
+
+<div
+	class="flex h-[98px] w-[114px] flex-col items-center justify-center gap-2 rounded-xl border border-white/15 bg-[#17192d] px-3"
+	style={`--strong:${c.strong};--mid:${c.mid};--soft:${c.soft};--line:${c.line}`}
+	aria-hidden="true"
+>
+	{
+		key === 'coaches-0' && (
+			<>
+				<div class="flex w-full items-center gap-2">
+					<span class="h-7 w-7 rounded-full border border-[var(--line)]/60 bg-[var(--mid)]" />
+					<span class="flex flex-1 flex-col gap-1.5">
+						<span class="h-1.5 w-11 rounded-full bg-[var(--line)]" />
+						<span class="h-1.5 w-8 rounded-full bg-[var(--line)]/60" />
+					</span>
+				</div>
+				<div class="mt-1 flex gap-1.5">
+					{['EN', 'ES', 'NL'].map((l) => (
+						<span class="rounded-full border border-[var(--line)]/60 bg-[var(--soft)] px-1.5 py-0.5 text-[9px] font-semibold text-[#e4e0f5]">{l}</span>
+					))}
+				</div>
+			</>
+		)
+	}
+	{
+		key === 'coaches-1' && (
+			<div class="grid grid-cols-5 gap-1">
+				{days.map((d) => (
+					<span class="text-center text-[8px] font-semibold text-[var(--line)]">{d}</span>
+				))}
+				{agenda.map((on) => (
+					<span class:list={['h-3.5 w-3.5 rounded-[3px]', on ? 'bg-[var(--mid)]' : 'border border-[var(--line)]/40']} />
+				))}
+			</div>
+		)
+	}
+	{
+		key === 'coaches-2' && (
+			<>
+				<span class="flex gap-0.5 text-lg leading-none tracking-[0.12em] text-[var(--strong)]">★★★★★</span>
+				<span class="flex w-full flex-col gap-1.5">
+					<span class="h-1.5 w-full rounded-full bg-[var(--line)]" />
+					<span class="h-1.5 w-4/5 rounded-full bg-[var(--line)]/60" />
+					<span class="h-1.5 w-1/2 rounded-full bg-[var(--line)]/40" />
+				</span>
+			</>
+		)
+	}
+	{
+		key === 'coaches-3' && (
+			<>
+				<span class="rounded-full border border-[var(--line)]/60 bg-[var(--soft)] px-2.5 py-0.5 text-[11px] font-semibold text-[#ece6fb]">★ 4.5+</span>
+				<span class="rounded-full bg-[var(--strong)] px-3 py-1 text-[11px] font-semibold text-[#1d1a33]">Top rated</span>
+			</>
+		)
+	}
+	{
+		key === 'coaches-4' &&
+			[true, true, false].map((on) => (
+				<span class="flex w-full items-center gap-2 rounded-full border border-white/15 px-1.5 py-1">
+					<span class="h-2 w-2 rounded-full bg-[var(--strong)]" />
+					<span class="h-1.5 flex-1 rounded-full bg-[var(--line)]" />
+					<span class:list={['h-3 w-3 rounded-full', on ? 'bg-[var(--strong)]' : 'border border-[var(--line)]']} />
+				</span>
+			))
+	}
+
+	{
+		key === 'clubs-0' && (
+			<>
+				<span class="grid h-11 w-[92px] grid-cols-2 grid-rows-2 overflow-hidden rounded-sm border border-[var(--strong)]">
+					<span class="border-b border-r border-[var(--strong)]/70" />
+					<span class="border-b border-[var(--strong)]/70" />
+					<span class="border-r border-[var(--strong)]/70" />
+					<span />
+				</span>
+				<span class="flex gap-1">
+					{['60', '90', '120'].map((m) => (
+						<span class="rounded-full border border-[var(--line)]/60 bg-[var(--soft)] px-1.5 py-0.5 text-[9px] font-semibold text-[#d6ecf8]">{m}</span>
+					))}
+				</span>
+			</>
+		)
+	}
+	{
+		key === 'clubs-1' && (
+			<>
+				<span class="flex h-6 w-11 items-center justify-end rounded-full bg-[var(--strong)] px-0.5">
+					<span class="h-5 w-5 rounded-full bg-white" />
+				</span>
+				<span class="flex items-center gap-1.5 rounded-full border border-[var(--strong)]/70 bg-[var(--soft)] px-2.5 py-0.5 text-[11px] font-medium text-[#d6ecf8]">
+					<span class="h-1.5 w-1.5 rounded-full bg-[var(--strong)]" />
+					Listed
+				</span>
+			</>
+		)
+	}
+	{
+		key === 'clubs-2' && (
+			<div class="grid grid-cols-4 gap-1.5">
+				{clubGrid.map((on) => (
+					<span class:list={['h-[18px] w-[18px] rounded-[4px]', on ? 'bg-[var(--mid)]' : 'border border-[var(--line)]/40']} />
+				))}
+			</div>
+		)
+	}
+	{
+		key === 'clubs-3' && (
+			<>
+				<div class="flex w-full items-center gap-2">
+					<span class="h-6 w-6 rounded-full border border-[var(--line)]/60 bg-[var(--mid)]" />
+					<span class="flex flex-1 flex-col gap-1.5">
+						<span class="h-1.5 w-11 rounded-full bg-[var(--line)]" />
+						<span class="h-1.5 w-8 rounded-full bg-[var(--line)]/60" />
+					</span>
+				</div>
+				<span class="mt-1 flex w-full justify-between px-0.5">
+					{[1, 1, 1, 0].map((on) => (
+						<span class:list={['h-4 w-4 rounded-full', on ? 'bg-[var(--strong)]/80' : 'border border-[var(--line)]']} />
+					))}
+				</span>
+			</>
+		)
+	}
+	{
+		key === 'clubs-4' && (
+			<>
+				<span class="flex h-12 w-[92px] flex-col justify-center gap-1.5 rounded-md border border-[var(--strong)]/60 bg-gradient-to-br from-[#4f86a8] to-[#203a55] px-2.5">
+					<span class="h-1.5 w-9 rounded-full bg-white/70" />
+					<span class="h-1.5 w-6 rounded-full bg-white/50" />
+				</span>
+				<span class="rounded-full border border-[var(--line)]/60 bg-[var(--soft)] px-2.5 py-0.5 text-[10px] font-semibold text-[#d6ecf8]">14 days</span>
+			</>
+		)
+	}
+</div>

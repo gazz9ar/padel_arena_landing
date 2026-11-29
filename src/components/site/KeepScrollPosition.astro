@@ -1,24 +1,34 @@
 ---
-// Switching audience (Players / Coaches / Clubs) loads another page, but all
-// three share the same section order. Remember which section the visitor is in
-// and how far into it, then restore that spot on the next page — instantly.
+// Switching audience (Players / Coaches / Clubs) loads another page. The pages
+// share most sections (tagged with data-key), so remember which section the
+// visitor is in and how far into it, then restore that spot on the next page —
+// instantly. If the next page lacks that section (e.g. the Players-only ranking
+// tiers), land at the start of the section that followed it.
 ---
 
 <script is:inline>
 	(function () {
 		var KEY = 'pa-audience-scroll';
 		var sections = function () {
-			return document.querySelectorAll('main > section');
+			return Array.prototype.slice.call(document.querySelectorAll('main > section[data-key]'));
 		};
 
 		try {
 			var saved = JSON.parse(sessionStorage.getItem(KEY) || 'null');
 			sessionStorage.removeItem(KEY);
 			if (saved && !location.hash) {
-				var target = sections()[saved.i];
+				var byKey = function (k) {
+					return document.querySelector('main > section[data-key="' + k + '"]');
+				};
+				var target = byKey(saved.key);
+				var ratio = saved.r;
+				if (!target && saved.next) {
+					target = byKey(saved.next);
+					ratio = 0;
+				}
 				if (target) {
 					var top = target.getBoundingClientRect().top + window.scrollY;
-					window.scrollTo({ top: top + saved.r * target.offsetHeight, behavior: 'instant' });
+					window.scrollTo({ top: top + ratio * target.offsetHeight, behavior: 'instant' });
 				}
 			}
 		} catch (e) {}
@@ -30,8 +40,12 @@
 				for (var i = list.length - 1; i >= 0; i--) {
 					var rect = list[i].getBoundingClientRect();
 					if (rect.top <= 1) {
+						var next = list[i + 1] ? list[i + 1].getAttribute('data-key') : null;
 						try {
-							sessionStorage.setItem(KEY, JSON.stringify({ i: i, r: Math.min(1, -rect.top / rect.height) }));
+							sessionStorage.setItem(
+								KEY,
+								JSON.stringify({ key: list[i].getAttribute('data-key'), next: next, r: Math.min(1, -rect.top / rect.height) }),
+							);
 						} catch (e) {}
 						return;
 					}

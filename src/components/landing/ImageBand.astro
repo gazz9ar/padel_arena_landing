@@ -11,7 +11,7 @@ interface Props {
 const { t } = Astro.props;
 ---
 
-<section class="relative isolate overflow-hidden bg-ink">
+<section data-key="band" class="relative isolate overflow-hidden bg-ink">
 	<Picture
 		src={arena}
 		alt=""
@@ -21,19 +21,18 @@ const { t } = Astro.props;
 		loading="lazy"
 		class="absolute inset-0 -z-20 h-full w-full object-cover"
 	/>
-	<div class="absolute inset-0 -z-10 bg-[#0e1124]/55"></div>
-	<div class="absolute inset-0 -z-10 bg-gradient-to-b from-ink via-transparent to-ink"></div>
+	<div class="absolute inset-0 -z-10 bg-[#0e1124]/75"></div>
 
-	<div class="mx-auto flex min-h-[560px] max-w-[1168px] flex-col items-center justify-end px-4 pb-24 pt-40 text-center md:min-h-[720px] md:px-6">
+	<div class="mx-auto flex min-h-[560px] max-w-[1168px] flex-col items-center justify-center px-4 py-24 text-center md:min-h-[781px] md:px-6">
 		<h2 class="text-[3rem] font-bold leading-[1.02] tracking-[-0.05em] text-[#e4e4ec] md:text-[4.5rem]">
 			{t.band.title1}
-			<span class="text-gradient block pb-1">{t.band.title2}</span>
+			<span class="text-gradient mx-auto block w-fit pb-1">{t.band.title2}</span>
 		</h2>
 		<p class="mt-4 text-xl text-[#dcdde8]">{t.band.line.join(' · ')}</p>
 		<div class="mt-8 flex flex-wrap justify-center gap-3">
 			<a href={LINKS.appLogin} class="btn btn-primary">{t.common.startPlaying}</a>
-			<a href={LINKS.becomeCoach} class="btn btn-ghost">{t.common.applyCoach}</a>
-			<a href={LINKS.clubPortal} class="btn btn-ghost">{t.common.registerClub}</a>
+			<a href={LINKS.becomeCoach} class="btn btn-ghost !bg-transparent !border-white/25">{t.common.applyCoach}</a>
+			<a href={LINKS.clubPortal} class="btn btn-ghost !bg-transparent !border-white/25">{t.common.registerClub}</a>
 		</div>
 	</div>
 </section>

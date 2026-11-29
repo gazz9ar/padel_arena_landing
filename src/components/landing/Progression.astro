@@ -1,0 +1,89 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import ProgressionArt from './ProgressionArt.astro';
+import type { Translations } from '../../i18n/translations';
+import { audienceConfig, type Audience } from '../../lib/audiences';
+import { LINKS } from '../../lib/links';
+import initiate from '../../assets/landing/ranks/initiate.png';
+import intermediate from '../../assets/landing/ranks/intermediate.png';
+import proficient from '../../assets/landing/ranks/proficient.png';
+import advanced from '../../assets/landing/ranks/advanced.png';
+import pro from '../../assets/landing/ranks/pro.png';
+
+interface Props {
+	audience: Audience;
+	t: Translations;
+}
+
+const { audience, t } = Astro.props;
+const copy = t.audiences[audience].progression;
+const config = audienceConfig[audience];
+const isPlayers = audience === 'players';
+// Players get their own "Claim Your Rank"; coaches and clubs reuse their main CTA.
+const cta = isPlayers
+	? { label: (copy as Translations['audiences']['players']['progression']).cta, href: LINKS.appLogin }
+	: { label: t.common[config.ctaKey], href: config.ctaHref };
+
+// Player rank art, in card order (Initiate → Pro); thresholds mirror the backend ranks.
+const ranks: { src: ImageMetadata; glow: string }[] = [
+	{ src: initiate, glow: '#b8935a' },
+	{ src: intermediate, glow: '#d9dce6' },
+	{ src: proficient, glow: '#f2c14e' },
+	{ src: advanced, glow: '#c2bce0' },
+	{ src: pro, glow: '#a46bff' },
+];
+---
+
+<section data-key="progression" class="bg-ink">
+	<div class="mx-auto max-w-[1168px] px-4 py-20 md:px-6 md:py-[104px]">
+		<div class="text-center">
+			<p class="eyebrow" style={`color:${config.accent}`}>{copy.eyebrow}</p>
+			<h2 class="mt-4 text-[2.25rem] font-bold leading-[1.1] tracking-[-0.035em] text-fg md:text-5xl">{copy.title}</h2>
+			<p class="mt-1 text-lg text-muted md:text-xl">{copy.subtitle}</p>
+		</div>
+
+		<ol class="mt-12 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-5 lg:gap-5">
+			{
+				copy.cards.map((item, i) => (
+					<li
+						class:list={[
+							'rounded-2xl border border-white/10 px-4 pb-6 pt-2.5 sm:px-5 sm:pb-7',
+							isPlayers && i === 0 ? 'bg-surface-2' : 'bg-[#121426]',
+						]}
+					>
+						<div class="relative flex h-[110px] items-center justify-center sm:h-[150px]">
+							{isPlayers ? (
+								<>
+									<span
+										class="absolute h-28 w-28 rounded-full opacity-30 blur-2xl"
+										style={`background:${ranks[i].glow}`}
+										aria-hidden="true"
+									/>
+									<Image
+										src={ranks[i].src}
+										alt=""
+										widths={[150, 300]}
+										sizes="150px"
+										loading="lazy"
+										class="relative h-[110px] w-[110px] object-contain sm:h-[150px] sm:w-[150px]"
+									/>
+								</>
+							) : (
+								<ProgressionArt audience={audience as 'coaches' | 'clubs'} index={i} />
+							)}
+						</div>
+						<h3 class="mt-5 text-xl font-semibold tracking-[-0.02em] text-fg sm:mt-6 sm:text-2xl">{item.name}</h3>
+						<p class="text-[0.9375rem] text-muted">{item.label}</p>
+						<p class="mt-2.5 text-[0.9375rem] leading-snug text-[#d4d5e2]">{item.body}</p>
+					</li>
+				))
+			}
+		</ol>
+
+		<div class="mt-10 flex flex-col items-start gap-5 rounded-2xl border border-white/10 bg-surface px-6 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-7 sm:py-5">
+			<p class="text-xl font-medium text-[#e4e4ec] md:text-[1.375rem]">{copy.banner}</p>
+			<a href={cta.href} class="btn btn-primary shrink-0">{cta.label}</a>
+		</div>
+	</div>
+</section>

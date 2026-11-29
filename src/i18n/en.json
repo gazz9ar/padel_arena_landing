@@ -35,31 +35,38 @@
 		"startPlaying": "Start Playing Free",
 		"applyCoach": "Apply as a Coach",
 		"registerClub": "Register Your Club",
-		"seeHowItWorks": "See how it works",
 		"downloadOn": "Download on the",
 		"appStore": "App Store",
 		"getItOn": "Get it on",
 		"googlePlay": "Google Play",
-		"orUseWebApp": "Or use the web app",
-		"appLogin": "App Login",
-		"erpOnWeb": "The club ERP runs on the web.",
-		"erpOnWebPwa": "The club ERP runs on the web (PWA).",
-		"alreadyPartner": "Already a partner?",
-		"clubPortal": "Club Portal",
 		"howTitle": "How it works",
-		"howSubtitle": "Three steps and you’re in."
+		"howSubtitle": "Three steps and you’re in.",
+		"faqTitle1": "Frequently asked",
+		"faqTitle2": "questions"
 	},
 	"audiences": {
 		"players": {
-			"badge": "For players · Free on Web, iOS and Android",
+			"badge": "Available wherever you pay in euros · Free for players",
 			"title1": "Find your next match",
 			"title2": "or lesson - instantly.",
 			"subtitle": "Join open matches at your level, book coaches at clubs near you and split the cost in one tap.",
 			"stats": [
-				{ "value": "€0", "label": "Free for players on Web, iOS and Android" },
-				{ "value": "Any club", "label": "More coaches and time slots near you, across every club" },
-				{ "value": "Split", "label": "Everyone pays only their share, instantly" },
-				{ "value": "Direct", "label": "Payments go straight to coaches and clubs" }
+				{
+					"value": "€0",
+					"label": "Free for players on Web, iOS and Android"
+				},
+				{
+					"value": "Any club",
+					"label": "More coaches and time slots near you, across every club"
+				},
+				{
+					"value": "Split",
+					"label": "Everyone pays only their share, instantly"
+				},
+				{
+					"value": "Direct",
+					"label": "Payments go straight to coaches and clubs"
+				}
 			],
 			"showcase": {
 				"eyebrow": "Built for players",
@@ -74,10 +81,26 @@
 				],
 				"imgAlt": "Padel player checking the Padel Arena app next to the court",
 				"notifications": [
-					{ "title": "+25 points earned", "detail": "You moved up to Advanced", "time": "now" },
-					{ "title": "Match confirmed", "detail": "4/4 paid · €25", "time": "2m ago" },
-					{ "title": "Open match nearby", "detail": "Thu 19:00 · 1 spot left", "time": "5m ago" },
-					{ "title": "New lesson slot", "detail": "Diego · Sat 10:00 · €35", "time": "8m ago" }
+					{
+						"title": "+25 points earned",
+						"detail": "You moved up to Advanced",
+						"time": "now"
+					},
+					{
+						"title": "Match confirmed",
+						"detail": "4/4 paid · €25",
+						"time": "2m ago"
+					},
+					{
+						"title": "Open match nearby",
+						"detail": "Thu 19:00 · 1 spot left",
+						"time": "5m ago"
+					},
+					{
+						"title": "New lesson slot",
+						"detail": "Coach · Sat 10:00 · €35",
+						"time": "8m ago"
+					}
 				]
 			},
 			"features": {
@@ -86,31 +109,127 @@
 				"title2": "play better",
 				"subtitle": "Everything you need to play more, and better.",
 				"items": [
-					{ "title": "Split payments", "body": "Every player pays only their share, instantly and securely." },
-					{ "title": "Open matches and lessons", "body": "More coaches and club time slots nearby, one tap to join." },
-					{ "title": "Ranking and stats", "body": "Confirmed scores move you through five ranks, from Initiate to Pro." },
-					{ "title": "Spot replacement", "body": "If a player drops out, the spot reopens so someone else can take it." }
+					{
+						"title": "Split payments",
+						"body": "Every player pays only their share, instantly and securely."
+					},
+					{
+						"title": "Open matches and lessons",
+						"body": "More coaches and club time slots nearby, one tap to join."
+					},
+					{
+						"title": "Ranking and stats",
+						"body": "Confirmed scores move you through five ranks, from Initiate to Pro."
+					},
+					{
+						"title": "Spot replacement",
+						"body": "If a player drops out, the spot reopens so someone else can take it."
+					}
 				]
 			},
 			"how": {
 				"eyebrow": "Players",
 				"steps": [
-					{ "title": "Create your free account", "body": "Sign up on Web, iOS or Android and set your level and city." },
-					{ "title": "Find a match or a coach", "body": "Join open matches or book a coach at clubs near you." },
-					{ "title": "Pay your share and play", "body": "Everyone pays their part instantly. Play, upload the score and climb the ranks." }
+					{
+						"title": "Create your free account",
+						"body": "Sign up on Web, iOS or Android and set your level and city."
+					},
+					{
+						"title": "Find a match or a coach",
+						"body": "Join open matches or book a coach at clubs near you."
+					},
+					{
+						"title": "Pay your share and play",
+						"body": "Everyone pays their part instantly. Play, upload the score and climb the ranks."
+					}
 				]
+			},
+			"faq": {
+				"subtitle": "Quick answers for players.",
+				"items": [
+					{
+						"q": "Is Padel Arena free for players?",
+						"a": "Yes. Creating an account is free, and you only pay for the sessions you book, and only your own share."
+					},
+					{
+						"q": "How do open matches work?",
+						"a": "Browse open matches by date, time, duration, court type and level, and join with one tap. Private matches never appear in listings: only people with your share code can join."
+					},
+					{
+						"q": "What if not everyone pays in time?",
+						"a": "Each player pays their share. If the deadline passes before everyone has paid, the booking becomes invalid and everyone who already paid is refunded automatically."
+					},
+					{
+						"q": "Can I cancel and get a refund?",
+						"a": "Matches between players can be cancelled up to 1 hour before the start. Club bookings and coach lessons follow the cancellation window of the club or coach (12, 24 or 48 hours), shown before you book. Refunds are issued within 10 days."
+					},
+					{
+						"q": "How does the ranking work?",
+						"a": "Every match earns points, with a bonus for beating higher-ranked opponents. You move through five ranks: Initiate, Intermediate, Proficient, Advanced and Pro. Only scores confirmed by the other players count."
+					},
+					{
+						"q": "Where can I use it?",
+						"a": "Anywhere payments are made in euros, on the web (installable on your home screen) or in the iOS and Android apps. Coaches, clubs and open matches appear as each area grows."
+					}
+				]
+			},
+			"progression": {
+				"eyebrow": "Player progression",
+				"title": "Climb the ranks on every court",
+				"subtitle": "Match-verified progression across every club",
+				"cards": [
+					{
+						"name": "Initiate",
+						"label": "0–99 points",
+						"body": "Learn the basics: build control, positioning, and steady rallies."
+					},
+					{
+						"name": "Intermediate",
+						"label": "100–299 points",
+						"body": "Play with control: use volleys, rebounds, and solid positioning."
+					},
+					{
+						"name": "Proficient",
+						"label": "300–699 points",
+						"body": "Compete with precision: defend strong shots and build attacks."
+					},
+					{
+						"name": "Advanced",
+						"label": "700–1499 points",
+						"body": "Read the game: anticipate shots and control the pace of play."
+					},
+					{
+						"name": "Pro",
+						"label": "1500+ points",
+						"body": "Master every phase: compete at the top of regional rankings."
+					}
+				],
+				"banner": "Start at Initiate. Win matches, earn points, and climb the ranks.",
+				"cta": "Claim Your Rank"
 			}
 		},
 		"coaches": {
-			"badge": "For coaches · 30 days free, then €10/month",
+			"badge": "Available wherever you pay in euros · 30 days free",
 			"title1": "Coach at any club.",
 			"title2": "Get paid directly.",
 			"subtitle": "Join as many clubs as you like, set your own rates and sessions, and receive payments straight to your own account.",
 			"stats": [
-				{ "value": "30 days", "label": "Free trial, then €10 a month" },
-				{ "value": "Any club", "label": "Teach where you choose — no exclusive contracts" },
-				{ "value": "2 rates", "label": "One when you play, another when you coach" },
-				{ "value": "Direct", "label": "Paid straight to your own account" }
+				{
+					"value": "30 days",
+					"label": "Free trial, then €10 a month"
+				},
+				{
+					"value": "Any club",
+					"label": "Teach where you choose — no exclusive contracts"
+				},
+				{
+					"value": "2 rates",
+					"label": "One when you play, another when you coach"
+				},
+				{
+					"value": "Direct",
+					"label": "Paid straight to your own account"
+				}
 			],
 			"showcase": {
 				"eyebrow": "Built for coaches",
@@ -125,10 +244,26 @@
 				],
 				"imgAlt": "Padel coach checking new bookings on the Padel Arena app",
 				"notifications": [
-					{ "title": "Request accepted", "detail": "Padel Club Zuidoost", "time": "now" },
-					{ "title": "Payout sent", "detail": "Paid out directly", "time": "2m ago" },
-					{ "title": "New booking", "detail": "Sat 10:00 · 2 players", "time": "5m ago" },
-					{ "title": "Weekly earnings", "detail": "+€210 this week", "time": "8m ago" }
+					{
+						"title": "Request accepted",
+						"detail": "Padel Club",
+						"time": "now"
+					},
+					{
+						"title": "Payout sent",
+						"detail": "Paid out directly",
+						"time": "2m ago"
+					},
+					{
+						"title": "New booking",
+						"detail": "Sat 10:00 · 2 players",
+						"time": "5m ago"
+					},
+					{
+						"title": "Weekly earnings",
+						"detail": "+€210 this week",
+						"time": "8m ago"
+					}
 				]
 			},
 			"features": {
@@ -137,31 +272,126 @@
 				"title2": "admin less",
 				"subtitle": "Everything to run your coaching, club by club.",
 				"items": [
-					{ "title": "Multi-club freedom", "body": "Request to teach at any club or accept invitations. No exclusive contracts." },
-					{ "title": "Dual rates", "body": "Set one rate when you play and another when you coach from the side." },
-					{ "title": "Your own sessions", "body": "Run sessions for 1 to 4 players on your own schedule." },
-					{ "title": "Your gear or the club’s", "body": "Bring your own equipment or use the club’s stock — your own gear never blocks a booking." }
+					{
+						"title": "Multi-club freedom",
+						"body": "Request to teach at any club or accept invitations. No exclusive contracts."
+					},
+					{
+						"title": "Dual rates",
+						"body": "Set one rate when you play and another when you coach from the side."
+					},
+					{
+						"title": "Your own sessions",
+						"body": "Run sessions for 1 to 4 players on your own schedule."
+					},
+					{
+						"title": "Your gear or the club’s",
+						"body": "Bring your own equipment or use the club’s stock — your own gear never blocks a booking."
+					}
 				]
 			},
 			"how": {
 				"eyebrow": "Coaches",
 				"steps": [
-					{ "title": "Apply and set up payouts", "body": "Create your coach profile, verify your identity and set up payouts. 30 days free." },
-					{ "title": "Join clubs and set your sessions", "body": "Request to teach at clubs or accept invitations, then set rates, group size and equipment." },
-					{ "title": "Teach and get paid directly", "body": "Players book you and pay straight to your own account." }
+					{
+						"title": "Apply and set up payouts",
+						"body": "Create your coach profile, verify your identity and set up payouts. 30 days free."
+					},
+					{
+						"title": "Join clubs and set your sessions",
+						"body": "Request to teach at clubs or accept invitations, then set rates, group size and equipment."
+					},
+					{
+						"title": "Teach and get paid directly",
+						"body": "Players book you and pay straight to your own account."
+					}
 				]
+			},
+			"faq": {
+				"subtitle": "Quick answers for coaches.",
+				"items": [
+					{
+						"q": "How much does it cost?",
+						"a": "Your first 30 days are free, with no card needed. After that it’s €10/month, €45 for 6 months or €75 for a year (VAT excluded). If your subscription lapses, your profile stops accepting new bookings, but your account, reviews and history are kept."
+					},
+					{
+						"q": "How do I get paid?",
+						"a": "Directly to your own payout account: Padel Arena never holds your money. You connect your account during sign-up, where your identity and bank details are verified (you must be 18 or older). A processing fee is deducted from each payment."
+					},
+					{
+						"q": "Can I set my own rates?",
+						"a": "Yes. Set your hourly rate, with a different price depending on whether you play the match or coach from the side, plus your weekly availability, cities, languages and cancellation policy (12, 24 or 48 hours)."
+					},
+					{
+						"q": "Can I coach at clubs?",
+						"a": "Yes. Send a request to a club or accept its invitation. Once accepted, the club can create lessons with you, and only the club can remove you from its roster. In club lessons you always coach from outside the court."
+					},
+					{
+						"q": "Am I employed by Padel Arena?",
+						"a": "No. You’re an independent professional with your own brand, rates and clients, and you’re responsible for your qualifications, insurance and taxes. Players can leave one review per coach, based on a real session."
+					},
+					{
+						"q": "Where can I use it?",
+						"a": "Anywhere payments are made in euros. You choose the cities you cover, and you can manage everything from the web app or the iOS and Android apps."
+					}
+				]
+			},
+			"progression": {
+				"eyebrow": "Coach progression",
+				"title": "Grow your coaching business",
+				"subtitle": "From first profile to multi-club coaching",
+				"cards": [
+					{
+						"name": "Discovered",
+						"label": "Your profile",
+						"body": "Add your cities, languages and rates so players can find you."
+					},
+					{
+						"name": "Booked",
+						"label": "Your agenda",
+						"body": "Set your weekly availability and let players book your sessions."
+					},
+					{
+						"name": "Reviewed",
+						"label": "Your reputation",
+						"body": "After real sessions, players leave one review each: your rating is the average."
+					},
+					{
+						"name": "Top rated",
+						"label": "Your visibility",
+						"body": "Players filter by minimum rating or use the top-rated shortcut."
+					},
+					{
+						"name": "Multi-club",
+						"label": "Your network",
+						"body": "Request to teach at clubs or accept invitations, and fill court time."
+					}
+				],
+				"banner": "Start free for 30 days. Build your profile and get booked."
 			}
 		},
 		"clubs": {
-			"badge": "For clubs · Free to set up · Web ERP",
+			"badge": "Available wherever you pay in euros · Free to set up",
 			"title1": "Turn empty off-peak courts",
 			"title2": "into revenue.",
 			"subtitle": "Fill valley hours with independent coaches and run your club from a full web ERP. Set-up is free, subscribe when you’re ready to go live.",
 			"stats": [
-				{ "value": "Off-peak", "label": "Turn empty valley hours into revenue" },
-				{ "value": "€0", "label": "To set up your full web ERP" },
-				{ "value": "Any coach", "label": "Invite coaches or accept their requests — no hiring costs" },
-				{ "value": "Direct", "label": "Courts and memberships paid straight to your account" }
+				{
+					"value": "Off-peak",
+					"label": "Turn empty valley hours into revenue"
+				},
+				{
+					"value": "€0",
+					"label": "To set up your full web ERP"
+				},
+				{
+					"value": "Any coach",
+					"label": "Invite coaches or accept their requests — no hiring costs"
+				},
+				{
+					"value": "Direct",
+					"label": "Courts and memberships paid straight to your account"
+				}
 			],
 			"showcase": {
 				"eyebrow": "Built for clubs",
@@ -176,10 +406,26 @@
 				],
 				"imgAlt": "Padel club manager celebrating club revenue in the Padel Arena web ERP",
 				"notifications": [
-					{ "title": "Off-peak slot filled", "detail": "Tue 14:00 · Coach Diego", "time": "now" },
-					{ "title": "Court revenue", "detail": "+€48 today", "time": "2m ago" },
-					{ "title": "New coach request", "detail": "Coach Diego", "time": "5m ago" },
-					{ "title": "Equipment alert", "detail": "Only 2 rackets left", "time": "8m ago" }
+					{
+						"title": "Off-peak slot filled",
+						"detail": "Tue 14:00 · Coach",
+						"time": "now"
+					},
+					{
+						"title": "Court revenue",
+						"detail": "+€48 today",
+						"time": "2m ago"
+					},
+					{
+						"title": "New coach request",
+						"detail": "Independent coach",
+						"time": "5m ago"
+					},
+					{
+						"title": "Equipment alert",
+						"detail": "Only 2 rackets left",
+						"time": "8m ago"
+					}
 				]
 			},
 			"features": {
@@ -188,19 +434,102 @@
 				"title2": "work less",
 				"subtitle": "A web ERP built to fill your courts.",
 				"items": [
-					{ "title": "Off-peak monetization", "body": "Turn empty valley hours into revenue, with no fixed hiring costs." },
-					{ "title": "Web ERP", "body": "Courts, hours, prices, peak hours, memberships and employees in one place." },
-					{ "title": "Coach requests and invitations", "body": "Invite coaches or accept their requests, and exclude peak hours when you need them." },
-					{ "title": "Equipment inventory", "body": "Track stock per lesson. If it runs out, classes pause — coaches with their own gear are exempt." }
+					{
+						"title": "Off-peak monetization",
+						"body": "Turn empty valley hours into revenue, with no fixed hiring costs."
+					},
+					{
+						"title": "Web ERP",
+						"body": "Courts, hours, prices, peak hours, memberships and employees in one place. Import your existing data and export it anytime."
+					},
+					{
+						"title": "Coach requests and invitations",
+						"body": "Invite coaches or accept their requests, and exclude peak hours when you need them."
+					},
+					{
+						"title": "Equipment inventory",
+						"body": "Track stock per lesson. If it runs out, classes pause — coaches with their own gear are exempt."
+					}
 				]
 			},
 			"how": {
 				"eyebrow": "Clubs",
 				"steps": [
-					{ "title": "Register and set up for free", "body": "Create your club account and configure courts, hours, prices and peak hours in the web ERP." },
-					{ "title": "Set up payouts and subscribe", "body": "Set up payouts, then activate your subscription to go live in the app." },
-					{ "title": "Fill off-peak hours", "body": "Accept coach requests, publish lessons and let players book and pay." }
+					{
+						"title": "Register and set up for free",
+						"body": "Create your club account and configure courts, hours, prices and peak hours in the web ERP."
+					},
+					{
+						"title": "Set up payouts and subscribe",
+						"body": "Set up payouts, then activate your subscription to go live in the app."
+					},
+					{
+						"title": "Fill off-peak hours",
+						"body": "Accept coach requests, publish lessons and let players book and pay."
+					}
 				]
+			},
+			"faq": {
+				"subtitle": "Quick answers for clubs.",
+				"items": [
+					{
+						"q": "Does it cost anything to set up?",
+						"a": "No. Setting up your full ERP on the web is free. You only subscribe (from €19.99) when you want to be visible and bookable in the app; there’s no trial period. Padel Arena also keeps a percentage of the memberships you sell."
+					},
+					{
+						"q": "Why isn’t my club listed yet?",
+						"a": "A club appears in the app once its opening hours, durations, courts and payout account are set up and its subscription is active. You can configure everything for free beforehand."
+					},
+					{
+						"q": "How do I get paid?",
+						"a": "Directly to your club’s own payout account: Padel Arena never holds your money. Choose whether court bookings are paid split between players, in full by the organizer, or both. A processing fee is deducted from each payment."
+					},
+					{
+						"q": "Can I bring my existing club data?",
+						"a": "Yes. Import courts, hours, prices, members and upcoming bookings from CSV, Excel or JSON files, and export all your data whenever you want."
+					},
+					{
+						"q": "How do coaches and lessons work?",
+						"a": "Invite coaches or accept their requests, then create lessons with price, coach share, duration, court and visibility (open or private) for 1 to 4 players. You can also track equipment stock so lessons are only offered when it’s available."
+					},
+					{
+						"q": "Where and how do I run my club?",
+						"a": "Anywhere payments are made in euros. The ERP runs in your browser and can be installed on desktop, tablet or phone; it isn’t part of the iOS and Android apps. Invite employees and choose which modules each can view or edit."
+					}
+				]
+			},
+			"progression": {
+				"eyebrow": "Club progression",
+				"title": "Grow your club step by step",
+				"subtitle": "From first setup to loyal members",
+				"cards": [
+					{
+						"name": "Set up",
+						"label": "Free",
+						"body": "Add courts, opening hours and durations. Configuring the ERP costs nothing."
+					},
+					{
+						"name": "Go live",
+						"label": "Subscription",
+						"body": "Subscribe to be visible and bookable, with payouts straight to your account."
+					},
+					{
+						"name": "Booked",
+						"label": "Reservations",
+						"body": "Players see real availability, book and pay in the app: split or in full."
+					},
+					{
+						"name": "Coaching",
+						"label": "Lessons",
+						"body": "Invite coaches and create lessons for 1 to 4 players to fill valley hours."
+					},
+					{
+						"name": "Loyalty",
+						"label": "Memberships",
+						"body": "Sell monthly or annual plans with a 14-day booking window instead of 7."
+					}
+				],
+				"banner": "Set it all up for free. Subscribe only when you’re ready to go live."
 			}
 		}
 	},
@@ -208,29 +537,55 @@
 		"title1": "Payments go",
 		"title2": "straight to the source",
 		"subtitle": "Padel Arena never holds your money. Every payment goes directly from the player to the coach or club.",
-		"player": { "title": "Player", "body": "Pays only their share at checkout." },
-		"secure": { "title": "Secure payments", "body": "Split payments with no custody of funds." },
-		"coach": { "title": "Coach", "body": "Paid directly to their own account." },
-		"club": { "title": "Club", "body": "Courts and memberships paid directly." },
+		"player": {
+			"title": "Player",
+			"body": "Pays only their share at checkout."
+		},
+		"secure": {
+			"title": "Secure payments",
+			"body": "Split payments with no custody of funds."
+		},
+		"coach": {
+			"title": "Coach",
+			"body": "Paid directly to their own account."
+		},
+		"club": {
+			"title": "Club",
+			"body": "Courts and memberships paid directly."
+		},
 		"chips": [
 			"No custody of funds",
 			"Split payments per player",
 			"Automatic refunds when a booking is cancelled or displaced"
-		]
+		],
+		"eyebrow": "Payments"
 	},
 	"band": {
 		"title1": "One account",
 		"title2": "Every court",
-		"line": ["Players", "Coaches", "Clubs"]
+		"line": [
+			"Players",
+			"Coaches",
+			"Clubs"
+		]
 	},
 	"ecosystem": {
 		"title1": "One ecosystem",
 		"title2": "Everyone wins",
 		"subtitle": "Coaches, clubs and players feed each other: more coaches mean more lessons in off-peak hours, and more players at the club.",
 		"nodes": [
-			{ "title": "More coaches", "body": "Multi-club freedom brings new lessons to every court." },
-			{ "title": "Fuller off-peak courts", "body": "Lessons turn empty valley hours into revenue and new members." },
-			{ "title": "More players", "body": "More coaches and time slots nearby, with instant split payments." }
+			{
+				"title": "More coaches",
+				"body": "Multi-club freedom brings new lessons to every court."
+			},
+			{
+				"title": "Fuller off-peak courts",
+				"body": "Lessons turn empty valley hours into revenue and new members."
+			},
+			{
+				"title": "More players",
+				"body": "More coaches and time slots nearby, with instant split payments."
+			}
 		],
 		"loop": "More players, more demand for coaches, more lessons in off-peak hours — and the cycle keeps growing."
 	},
