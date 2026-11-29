@@ -46,7 +46,6 @@
 	},
 	"audiences": {
 		"players": {
-			"badge": "Available wherever you pay in euros · Free for players",
 			"title1": "Find your next match",
 			"title2": "or lesson - instantly.",
 			"subtitle": "Join open matches at your level, book coaches at clubs near you and split the cost in one tap.",
@@ -209,7 +208,6 @@
 			}
 		},
 		"coaches": {
-			"badge": "Available wherever you pay in euros · 30 days free",
 			"title1": "Coach at any club.",
 			"title2": "Get paid directly.",
 			"subtitle": "Join as many clubs as you like, set your own rates and sessions, and receive payments straight to your own account.",
@@ -223,8 +221,8 @@
 					"label": "Teach where you choose — no exclusive contracts"
 				},
 				{
-					"value": "2 rates",
-					"label": "One when you play, another when you coach"
+					"value": "Stats",
+					"label": "Earnings, classes, court time and students"
 				},
 				{
 					"value": "Direct",
@@ -239,7 +237,7 @@
 				"checks": [
 					"Request to teach at any club",
 					"Accept club invitations",
-					"Dual rates and 1–4 player sessions",
+					"A dashboard for your earnings and 1–4 player sessions",
 					"Bring your own equipment or use the club’s"
 				],
 				"imgAlt": "Padel coach checking new bookings on the Padel Arena app",
@@ -277,8 +275,8 @@
 						"body": "Request to teach at any club or accept invitations. No exclusive contracts."
 					},
 					{
-						"title": "Dual rates",
-						"body": "Set one rate when you play and another when you coach from the side."
+						"title": "Dashboard",
+						"body": "See your money earned, total classes, time on court and students at each club — plus your busiest day, returning students, most booked group size and expected earnings."
 					},
 					{
 						"title": "Your own sessions",
@@ -320,7 +318,7 @@
 					},
 					{
 						"q": "Can I set my own rates?",
-						"a": "Yes. Set your hourly rate, with a different price depending on whether you play the match or coach from the side, plus your weekly availability, cities, languages and cancellation policy (12, 24 or 48 hours)."
+						"a": "Yes. Set your hourly rate, plus your weekly availability, cities, languages and cancellation policy (12, 24 or 48 hours)."
 					},
 					{
 						"q": "Can I coach at clubs?",
@@ -371,7 +369,6 @@
 			}
 		},
 		"clubs": {
-			"badge": "Available wherever you pay in euros · Free to set up",
 			"title1": "Turn empty off-peak courts",
 			"title2": "into revenue.",
 			"subtitle": "Fill valley hours with independent coaches and run your club from a full web ERP. Set-up is free, subscribe when you’re ready to go live.",
@@ -482,7 +479,7 @@
 					},
 					{
 						"q": "How do I get paid?",
-						"a": "Directly to your club’s own payout account: Padel Arena never holds your money. Choose whether court bookings are paid split between players, in full by the organizer, or both. A processing fee is deducted from each payment."
+						"a": "Through Stripe, straight to your club’s own payout account: Padel Arena never holds your money. Set up automatic payouts every week or every month, or pay out manually whenever you want."
 					},
 					{
 						"q": "Can I bring my existing club data?",
@@ -616,7 +613,7 @@
 			"note": "30 days free - or €45 / 6 months · €75 / year (VAT Excluded).",
 			"items": [
 				"Request to teach at any club",
-				"Dual rates and your own sessions",
+				"Coach dashboard and your own sessions",
 				"Direct payouts to your own account"
 			]
 		},
@@ -719,7 +716,7 @@
 					},
 					{
 						"q": "How much does a lesson cost?",
-						"a": "Prices are shown before you book. At partner clubs, the club and coach agree an hourly lesson price (court included) that is split between the players. Coaches can also set different rates for playing in the match or coaching from the side."
+						"a": "Prices are shown before you book. At partner clubs, the club and coach agree an hourly lesson price (court included) that is split between the players."
 					},
 					{
 						"q": "Can I cancel a match or a lesson?",
@@ -813,7 +810,7 @@
 					},
 					{
 						"q": "How do clubs get paid?",
-						"a": "Through your own Stripe payout account. Court payments and memberships go to your account, and your share of lesson payments is transferred to it automatically."
+						"a": "Through your own Stripe payout account. Court payments and memberships go to your account, and your share of lesson payments is transferred to it automatically. Set up automatic weekly or monthly payouts, or pay out manually."
 					},
 					{
 						"q": "Can we bring our players and bookings from our old system?",

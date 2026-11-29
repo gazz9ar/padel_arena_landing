@@ -46,7 +46,6 @@
 	},
 	"audiences": {
 		"players": {
-			"badge": "Disponible donde pagues en euros · Gratis para jugadores",
 			"title1": "Encontrá tu próximo partido",
 			"title2": "o clase de pádel - al instante.",
 			"subtitle": "Sumate a partidos abiertos de tu nivel, reservá profesores en clubes cerca tuyo y dividí el costo con un toque.",
@@ -209,7 +208,6 @@
 			}
 		},
 		"coaches": {
-			"badge": "Disponible donde pagues en euros · 30 días gratis",
 			"title1": "Enseñá en cualquier club.",
 			"title2": "Cobrá directo.",
 			"subtitle": "Sumate a todos los clubes que quieras, definí tus tarifas y sesiones y recibí los pagos directo en tu propia cuenta.",
@@ -223,8 +221,8 @@
 					"label": "Enseñá donde elijas — sin contratos de exclusividad"
 				},
 				{
-					"value": "2 tarifas",
-					"label": "Una cuando jugás, otra cuando dirigís"
+					"value": "Panel",
+					"label": "Ingresos, clases, horas en pista y alumnos"
 				},
 				{
 					"value": "Directo",
@@ -239,7 +237,7 @@
 				"checks": [
 					"Pedí enseñar en cualquier club",
 					"Aceptá invitaciones de clubes",
-					"Dos tarifas y sesiones de 1 a 4 jugadores",
+					"Un panel con tus ingresos y sesiones de 1 a 4 jugadores",
 					"Llevá tu propio material o usá el del club"
 				],
 				"imgAlt": "Profesor de pádel revisando nuevas reservas en la app de Padel Arena",
@@ -277,8 +275,8 @@
 						"body": "Pedí enseñar en cualquier club o aceptá invitaciones. Sin contratos de exclusividad."
 					},
 					{
-						"title": "Dos tarifas",
-						"body": "Una tarifa cuando jugás y otra cuando dirigís desde afuera."
+						"title": "Panel",
+						"body": "Mirá cuánto ganaste, tus clases totales, las horas en pista y tus alumnos en cada club — además de tu día con más clases, los alumnos que repiten, el tamaño de grupo más reservado y los ingresos previstos."
 					},
 					{
 						"title": "Tus propias sesiones",
@@ -320,7 +318,7 @@
 					},
 					{
 						"q": "¿Puedo definir mis tarifas?",
-						"a": "Sí. Definí tu tarifa por hora, con un precio distinto si jugás el partido o dirigís desde afuera, además de tu disponibilidad semanal, ciudades, idiomas y política de cancelación (12, 24 o 48 horas)."
+						"a": "Sí. Definí tu tarifa por hora, además de tu disponibilidad semanal, ciudades, idiomas y política de cancelación (12, 24 o 48 horas)."
 					},
 					{
 						"q": "¿Puedo dar clases en clubes?",
@@ -371,7 +369,6 @@
 			}
 		},
 		"clubs": {
-			"badge": "Disponible donde pagues en euros · Configuración gratis",
 			"title1": "Convertí las horas valle vacías",
 			"title2": "en ingresos.",
 			"subtitle": "Llená las horas valle con profesores independientes y gestioná tu club desde un ERP web completo. La configuración es gratis; suscribite cuando estés listo para salir en vivo.",
@@ -482,7 +479,7 @@
 					},
 					{
 						"q": "¿Cómo cobro?",
-						"a": "Directo en la cuenta de cobro de tu club: Padel Arena nunca retiene tu dinero. Elegí si las reservas de pistas se pagan divididas entre los jugadores, completas por el organizador, o ambas. De cada pago se descuenta una comisión de procesamiento."
+						"a": "A través de Stripe, directo en la cuenta de cobro de tu club: Padel Arena nunca retiene tu dinero. Configurá transferencias automáticas cada semana o cada mes, o hacelas manualmente cuando quieras."
 					},
 					{
 						"q": "¿Puedo traer los datos actuales de mi club?",
@@ -616,7 +613,7 @@
 			"note": "30 días gratis - o €45 / 6 meses · €75 / año (IVA no incluido).",
 			"items": [
 				"Pedí enseñar en cualquier club",
-				"Dos tarifas y tus propias sesiones",
+				"Panel de profesor y tus propias sesiones",
 				"Cobros directos en tu propia cuenta"
 			]
 		},
@@ -719,7 +716,7 @@
 					},
 					{
 						"q": "¿Cuánto cuesta una clase de pádel?",
-						"a": "Ves el precio antes de reservar. En clubes asociados, el club y el profesor acuerdan un precio por hora de clase (pista incluida) que se divide entre los jugadores. Los profesores también pueden tener tarifas distintas para jugar el partido o dirigir desde afuera."
+						"a": "Ves el precio antes de reservar. En clubes asociados, el club y el profesor acuerdan un precio por hora de clase (pista incluida) que se divide entre los jugadores."
 					},
 					{
 						"q": "¿Puedo cancelar un partido o una clase?",
@@ -813,7 +810,7 @@
 					},
 					{
 						"q": "¿Cómo cobra un club?",
-						"a": "A través de tu propia cuenta de cobro de Stripe. Los pagos de pistas y membresías van a tu cuenta, y tu parte de las clases se transfiere automáticamente."
+						"a": "A través de tu propia cuenta de cobro de Stripe. Los pagos de pistas y membresías van a tu cuenta, y tu parte de las clases se transfiere automáticamente. Configurá transferencias automáticas semanales o mensuales, o hacelas manualmente."
 					},
 					{
 						"q": "¿Podemos traer jugadores y reservas de nuestro sistema anterior?",

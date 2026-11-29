@@ -46,7 +46,6 @@
 	},
 	"audiences": {
 		"players": {
-			"badge": "Beschikbaar overal waar je in euro’s betaalt · Gratis voor spelers",
 			"title1": "Vind je volgende partij",
 			"title2": "of padelles - meteen.",
 			"subtitle": "Doe mee aan open partijen op jouw niveau, boek coaches bij clubs in de buurt en deel de kosten met één tik.",
@@ -209,7 +208,6 @@
 			}
 		},
 		"coaches": {
-			"badge": "Beschikbaar overal waar je in euro’s betaalt · 30 dagen gratis",
 			"title1": "Coach bij elke club.",
 			"title2": "Direct betaald.",
 			"subtitle": "Sluit je aan bij zoveel clubs als je wilt, bepaal je eigen tarieven en sessies en ontvang betalingen direct op je eigen rekening.",
@@ -223,8 +221,8 @@
 					"label": "Geef les waar jij wilt — geen exclusieve contracten"
 				},
 				{
-					"value": "2 tarieven",
-					"label": "Eén als je meespeelt, een ander als je coacht"
+					"value": "Stats",
+					"label": "Inkomsten, lessen, baantijd en leerlingen"
 				},
 				{
 					"value": "Direct",
@@ -239,7 +237,7 @@
 				"checks": [
 					"Vraag aan om les te geven bij elke club",
 					"Accepteer uitnodigingen van clubs",
-					"Twee tarieven en sessies voor 1–4 spelers",
+					"Een dashboard met je inkomsten en sessies voor 1–4 spelers",
 					"Neem je eigen materiaal mee of gebruik dat van de club"
 				],
 				"imgAlt": "Padelcoach bekijkt nieuwe boekingen in de Padel Arena-app",
@@ -277,8 +275,8 @@
 						"body": "Vraag aan om les te geven bij elke club of accepteer uitnodigingen. Geen exclusieve contracten."
 					},
 					{
-						"title": "Twee tarieven",
-						"body": "Eén tarief als je meespeelt en een ander als je vanaf de zijkant coacht."
+						"title": "Dashboard",
+						"body": "Bekijk per club je inkomsten, totale aantal lessen, uren op de baan en leerlingen — plus je drukste dag, terugkerende leerlingen, meest geboekte groepsgrootte en verwachte inkomsten."
 					},
 					{
 						"title": "Je eigen sessies",
@@ -320,7 +318,7 @@
 					},
 					{
 						"q": "Kan ik mijn eigen tarieven bepalen?",
-						"a": "Ja. Stel je uurtarief in, met een andere prijs voor meespelen of coachen vanaf de zijkant, plus je wekelijkse beschikbaarheid, steden, talen en annuleringsbeleid (12, 24 of 48 uur)."
+						"a": "Ja. Stel je uurtarief in, plus je wekelijkse beschikbaarheid, steden, talen en annuleringsbeleid (12, 24 of 48 uur)."
 					},
 					{
 						"q": "Kan ik bij clubs lesgeven?",
@@ -371,7 +369,6 @@
 			}
 		},
 		"clubs": {
-			"badge": "Beschikbaar overal waar je in euro’s betaalt · Gratis inrichten",
 			"title1": "Maak van lege daluren",
 			"title2": "omzet.",
 			"subtitle": "Vul daluren met onafhankelijke coaches en beheer je club vanuit een volledig web-ERP. Inrichten is gratis, abonneer je pas als je live wilt gaan.",
@@ -482,7 +479,7 @@
 					},
 					{
 						"q": "Hoe word ik betaald?",
-						"a": "Rechtstreeks op de eigen uitbetalingsrekening van je club: Padel Arena beheert nooit je geld. Kies of baanreserveringen gedeeld door de spelers, volledig door de organisator, of allebei worden betaald. Van elke betaling gaan transactiekosten af."
+						"a": "Via Stripe, rechtstreeks op de eigen uitbetalingsrekening van je club: Padel Arena beheert nooit je geld. Stel automatische uitbetalingen in, elke week of elke maand, of betaal handmatig uit wanneer je wilt."
 					},
 					{
 						"q": "Kan ik mijn bestaande clubgegevens meenemen?",
@@ -616,7 +613,7 @@
 			"note": "30 dagen gratis - of €45 / 6 maanden · €75 / jaar (excl. btw).",
 			"items": [
 				"Vraag aan om les te geven bij elke club",
-				"Twee tarieven en je eigen sessies",
+				"Coachdashboard en je eigen sessies",
 				"Directe uitbetaling op je eigen rekening"
 			]
 		},
@@ -719,7 +716,7 @@
 					},
 					{
 						"q": "Wat kost een padelles?",
-						"a": "Je ziet de prijs voordat je boekt. Bij partnerclubs spreken club en coach een lesprijs per uur af (baan inbegrepen) die over de spelers wordt verdeeld. Coaches kunnen ook verschillende tarieven hanteren voor meespelen of coachen vanaf de zijkant."
+						"a": "Je ziet de prijs voordat je boekt. Bij partnerclubs spreken club en coach een lesprijs per uur af (baan inbegrepen) die over de spelers wordt verdeeld."
 					},
 					{
 						"q": "Kan ik een partij of les annuleren?",
@@ -813,7 +810,7 @@
 					},
 					{
 						"q": "Hoe wordt een club betaald?",
-						"a": "Via je eigen Stripe-uitbetalingsrekening. Baanbetalingen en lidmaatschappen gaan naar je rekening, en jouw deel van lesbetalingen wordt er automatisch naar overgemaakt."
+						"a": "Via je eigen Stripe-uitbetalingsrekening. Baanbetalingen en lidmaatschappen gaan naar je rekening, en jouw deel van lesbetalingen wordt er automatisch naar overgemaakt. Stel automatische wekelijkse of maandelijkse uitbetalingen in, of betaal handmatig uit."
 					},
 					{
 						"q": "Kunnen we spelers en boekingen uit ons oude systeem meenemen?",

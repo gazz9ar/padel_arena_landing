@@ -240,8 +240,8 @@ export const privacyPolicy: LegalDocument = {
 
 export const termsAndConditions: LegalDocument = {
 	title: 'Terms & Conditions',
-	lastUpdated: '20 November 2026',
-	lastUpdatedIso: '2026-11-20',
+	lastUpdated: '29 November 2026',
+	lastUpdatedIso: '2026-11-29',
 	sections: [
 		{
 			title: '1. Introduction & Acceptance',
@@ -316,7 +316,7 @@ export const termsAndConditions: LegalDocument = {
 			title: '6. Lessons',
 			blocks: [
 				h('6.1 Lessons with Coaches'),
-				p("Each Coach sets a cancellation window of 12, 24 or 48 hours before the start, shown on the Coach's profile and when booking. The Coach's availability shows how close to the start a lesson can be booked. Coaches can set different rates for playing in a match and for coaching from the side."),
+				p("Each Coach sets a cancellation window of 12, 24 or 48 hours before the start, shown on the Coach's profile and when booking. The Coach's availability shows how close to the start a lesson can be booked."),
 				h('6.2 Lessons at Clubs'),
 				list(
 					'Lessons at a Club are priced per hour, court included, under the terms agreed between the Club and the Coach, and the price is split between the Players taking part;',

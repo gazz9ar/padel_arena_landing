@@ -18,6 +18,8 @@ export interface AudienceConfig {
 	ctaKey: 'startPlaying' | 'applyCoach' | 'registerClub';
 	ctaHref: string;
 	photo: ImageMetadata;
+	/** Extra crop from `sm` up, where the notification cards overlap the photo. */
+	photoClass?: string;
 	featureIcons: [IconName, IconName, IconName, IconName];
 	notificationIcons: [IconName, IconName, IconName, IconName];
 	/** Muted accent the Figma frames use for notification-card icons. */
@@ -41,7 +43,7 @@ export const audienceConfig: Record<Audience, AudienceConfig> = {
 		ctaKey: 'applyCoach',
 		ctaHref: LINKS.becomeCoach,
 		photo: coachPhoto,
-		featureIcons: ['building', 'scale', 'users', 'racket'],
+		featureIcons: ['building', 'chart', 'users', 'racket'],
 		notificationIcons: ['done', 'card', 'calendarRight', 'chart'],
 		notificationColor: 'rgb(216 185 255 / 0.5)',
 	},
@@ -51,6 +53,8 @@ export const audienceConfig: Record<Audience, AudienceConfig> = {
 		ctaKey: 'registerClub',
 		ctaHref: LINKS.clubPortal,
 		photo: clubPhoto,
+		// Zooming from the left edge moves the owner's face clear of the cards.
+		photoClass: 'sm:origin-[0%_64%] sm:scale-[1.3]',
 		featureIcons: ['chart', 'layout', 'userPlus', 'racket'],
 		notificationIcons: ['checks', 'card', 'userPlus', 'equipment'],
 		notificationColor: '#004c69',

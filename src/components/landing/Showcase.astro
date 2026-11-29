@@ -40,14 +40,18 @@ const titleAccent = audience === 'players' ? undefined : config.accent;
 		</div>
 
 		<div class="relative mx-auto w-full max-w-[420px] lg:mr-[3.75rem]">
-			<Image
-				src={config.photo}
-				alt={copy.imgAlt}
-				widths={[420, 840]}
-				sizes="(min-width: 480px) 420px, calc(100vw - 2rem)"
-				loading="lazy"
-				class="aspect-[420/520] w-full rounded-3xl border-[1.5px] border-[var(--accent)] object-cover shadow-[0_0_60px_-12px_var(--accent)]"
-			/>
+			<div class="overflow-hidden rounded-3xl border-[1.5px] border-[var(--accent)] shadow-[0_0_60px_-12px_var(--accent)]">
+				<Image
+					src={config.photo}
+					alt={copy.imgAlt}
+					widths={[420, 840]}
+					sizes={config.photoClass
+						? '(min-width: 640px) 546px, (min-width: 480px) 420px, calc(100vw - 2rem)'
+						: '(min-width: 480px) 420px, calc(100vw - 2rem)'}
+					loading="lazy"
+					class:list={['aspect-[420/520] w-full object-cover', config.photoClass]}
+				/>
+			</div>
 			<ul class="mt-4 space-y-2.5 sm:absolute sm:-left-[6.875rem] sm:top-[13.75rem] sm:mt-0 sm:w-[300px]">
 				{
 					copy.notifications.map((n, i) => (
