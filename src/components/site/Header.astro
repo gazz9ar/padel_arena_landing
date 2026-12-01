@@ -3,7 +3,7 @@ import Icon from './Icon.astro';
 import { localeLabels, localeNames, localePath, type Locale } from '../../i18n/locales';
 import type { Translations } from '../../i18n/translations';
 import { audiences, audienceConfig, type Audience } from '../../lib/audiences';
-import { LINKS } from '../../lib/links';
+import { ctaUrl } from '../../lib/links';
 
 interface Props {
 	locale: Locale;
@@ -27,7 +27,7 @@ const navLinks = [
 	{ label: t.nav.pricing, href: anchor('pricing') },
 ];
 const langOrder: Locale[] = ['en', 'es', 'nl'];
-const cta = { label: t.common[current.ctaKey], href: current.ctaHref };
+const cta = { label: t.common[current.ctaKey], href: ctaUrl(audience ?? 'players', locale) };
 ---
 
 <header class="sticky top-0 z-50 border-b border-line bg-ink/95 backdrop-blur">
@@ -73,7 +73,7 @@ const cta = { label: t.common[current.ctaKey], href: current.ctaHref };
 					))
 				}
 			</ul>
-			<a href={LINKS.appLogin} class="text-[15px] text-muted hover:text-fg">{t.nav.login}</a>
+			<a href={ctaUrl('players', locale)} class="text-[15px] text-muted hover:text-fg">{t.nav.login}</a>
 			<a href={cta.href} class="btn btn-primary">{cta.label}</a>
 		</div>
 
@@ -117,7 +117,7 @@ const cta = { label: t.common[current.ctaKey], href: current.ctaHref };
 				</ul>
 				<div class="mt-5 flex flex-col gap-3">
 					<a href={cta.href} class="btn btn-primary w-full">{cta.label}</a>
-					<a href={LINKS.appLogin} class="btn btn-ghost w-full">{t.nav.login}</a>
+					<a href={ctaUrl('players', locale)} class="btn btn-ghost w-full">{t.nav.login}</a>
 				</div>
 			</div>
 		</details>

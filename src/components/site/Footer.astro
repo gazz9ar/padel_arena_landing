@@ -1,7 +1,7 @@
 ---
 import { locales, localePath, type Locale } from '../../i18n/locales';
 import type { Translations } from '../../i18n/translations';
-import { LINKS } from '../../lib/links';
+import { LINKS, ctaUrl } from '../../lib/links';
 
 interface Props {
 	locale: Locale;
@@ -35,7 +35,7 @@ const linkClass = 'text-[15px] text-muted hover:text-fg';
 					<ul class="space-y-2.5">
 						<li><a class={linkClass} href={localePath(locale, '/#features')}>{t.features}</a></li>
 						<li><a class={linkClass} href={localePath(locale, '/#how-it-works')}>{t.howItWorks}</a></li>
-						<li><a class={linkClass} href={LINKS.appLogin}>{t.signUp}</a></li>
+						<li><a class={linkClass} href={ctaUrl('players', locale)}>{t.signUp}</a></li>
 						<li><a class={linkClass} href={localePath(locale, '/faq')}>{t.faq}</a></li>
 					</ul>
 				</div>

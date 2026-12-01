@@ -2,9 +2,10 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import ProgressionArt from './ProgressionArt.astro';
+import type { Locale } from '../../i18n/locales';
 import type { Translations } from '../../i18n/translations';
 import { audienceConfig, type Audience } from '../../lib/audiences';
-import { LINKS } from '../../lib/links';
+import { ctaUrl } from '../../lib/links';
 import initiate from '../../assets/landing/ranks/initiate.png';
 import intermediate from '../../assets/landing/ranks/intermediate.png';
 import proficient from '../../assets/landing/ranks/proficient.png';
@@ -12,18 +13,19 @@ import advanced from '../../assets/landing/ranks/advanced.png';
 import pro from '../../assets/landing/ranks/pro.png';
 
 interface Props {
+	locale: Locale;
 	audience: Audience;
 	t: Translations;
 }
 
-const { audience, t } = Astro.props;
+const { locale, audience, t } = Astro.props;
 const copy = t.audiences[audience].progression;
 const config = audienceConfig[audience];
 const isPlayers = audience === 'players';
 // Players get their own "Claim Your Rank"; coaches and clubs reuse their main CTA.
 const cta = isPlayers
-	? { label: (copy as Translations['audiences']['players']['progression']).cta, href: LINKS.appLogin }
-	: { label: t.common[config.ctaKey], href: config.ctaHref };
+	? { label: (copy as Translations['audiences']['players']['progression']).cta, href: ctaUrl(audience, locale) }
+	: { label: t.common[config.ctaKey], href: ctaUrl(audience, locale) };
 
 // Player rank art, in card order (Initiate → Pro); thresholds mirror the backend ranks.
 const ranks: { src: ImageMetadata; glow: string }[] = [

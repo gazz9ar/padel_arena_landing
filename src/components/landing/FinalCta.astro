@@ -1,15 +1,17 @@
 ---
 import { Picture } from 'astro:assets';
 import StoreBadges from '../site/StoreBadges.astro';
+import type { Locale } from '../../i18n/locales';
 import type { Translations } from '../../i18n/translations';
-import { LINKS } from '../../lib/links';
+import { COMING_SOON, ctaUrl } from '../../lib/links';
 import community from '../../assets/landing/cta-community.jpg';
 
 interface Props {
+	locale: Locale;
 	t: Translations;
 }
 
-const { t } = Astro.props;
+const { locale, t } = Astro.props;
 ---
 
 <section data-key="cta" class="relative isolate overflow-hidden bg-[#02050f]">
@@ -33,12 +35,16 @@ const { t } = Astro.props;
 		</h2>
 		<p class="mt-5 max-w-[42rem] text-lg text-[#d6d7e4] md:text-xl">{t.cta.subtitle}</p>
 		<div class="mt-8 flex flex-wrap justify-center gap-3">
-			<a href={LINKS.appLogin} class="btn btn-primary">{t.common.startPlaying}</a>
-			<a href={LINKS.becomeCoach} class="btn btn-ghost">{t.common.applyCoach}</a>
-			<a href={LINKS.clubPortal} class="btn btn-ghost">{t.common.registerClub}</a>
+			<a href={ctaUrl('players', locale)} class="btn btn-primary">{t.common.startPlaying}</a>
+			<a href={ctaUrl('coaches', locale)} class="btn btn-ghost">{t.common.applyCoach}</a>
+			<a href={ctaUrl('clubs', locale)} class="btn btn-ghost">{t.common.registerClub}</a>
 		</div>
-		<div class="mt-6">
-			<StoreBadges t={t.common} />
-		</div>
+		{
+			!COMING_SOON && (
+				<div class="mt-6">
+					<StoreBadges t={t.common} />
+				</div>
+			)
+		}
 	</div>
 </section>

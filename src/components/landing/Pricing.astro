@@ -1,16 +1,18 @@
 ---
 import Icon from '../site/Icon.astro';
+import type { Locale } from '../../i18n/locales';
 import type { Translations } from '../../i18n/translations';
 import type { Audience } from '../../lib/audiences';
-import { LINKS } from '../../lib/links';
+import { ctaUrl } from '../../lib/links';
 
 interface Props {
+	locale: Locale;
 	/** The card for this audience is highlighted. */
 	audience: Audience;
 	t: Translations;
 }
 
-const { audience, t } = Astro.props;
+const { locale, audience, t } = Astro.props;
 const p = t.pricing;
 
 const plans = [
@@ -23,7 +25,7 @@ const plans = [
 		note: undefined,
 		platforms: [p.web, p.ios, p.android],
 		platformNote: undefined,
-		cta: { label: t.common.startPlaying, href: LINKS.appLogin },
+		cta: { label: t.common.startPlaying, href: ctaUrl('players', locale) },
 	},
 	{
 		key: 'coaches' as const,
@@ -34,7 +36,7 @@ const plans = [
 		note: p.coaches.note,
 		platforms: [p.web, p.ios, p.android],
 		platformNote: undefined,
-		cta: { label: t.common.applyCoach, href: LINKS.becomeCoach },
+		cta: { label: t.common.applyCoach, href: ctaUrl('coaches', locale) },
 	},
 	{
 		key: 'clubs' as const,
@@ -45,7 +47,7 @@ const plans = [
 		note: p.clubs.note,
 		platforms: [p.webPwa],
 		platformNote: p.clubs.platformNote,
-		cta: { label: t.common.registerClub, href: LINKS.clubPortal },
+		cta: { label: t.common.registerClub, href: ctaUrl('clubs', locale) },
 	},
 ];
 ---

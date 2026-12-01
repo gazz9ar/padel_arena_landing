@@ -1,14 +1,16 @@
 ---
 import { Picture } from 'astro:assets';
+import type { Locale } from '../../i18n/locales';
 import type { Translations } from '../../i18n/translations';
-import { LINKS } from '../../lib/links';
+import { ctaUrl } from '../../lib/links';
 import arena from '../../assets/landing/arena-band.jpg';
 
 interface Props {
+	locale: Locale;
 	t: Translations;
 }
 
-const { t } = Astro.props;
+const { locale, t } = Astro.props;
 ---
 
 <section data-key="band" class="relative isolate overflow-hidden bg-ink">
@@ -30,9 +32,9 @@ const { t } = Astro.props;
 		</h2>
 		<p class="mt-4 text-xl text-[#dcdde8]">{t.band.line.join(' · ')}</p>
 		<div class="mt-8 flex flex-wrap justify-center gap-3">
-			<a href={LINKS.appLogin} class="btn btn-primary">{t.common.startPlaying}</a>
-			<a href={LINKS.becomeCoach} class="btn btn-ghost !bg-transparent !border-white/25">{t.common.applyCoach}</a>
-			<a href={LINKS.clubPortal} class="btn btn-ghost !bg-transparent !border-white/25">{t.common.registerClub}</a>
+			<a href={ctaUrl('players', locale)} class="btn btn-primary">{t.common.startPlaying}</a>
+			<a href={ctaUrl('coaches', locale)} class="btn btn-ghost !bg-transparent !border-white/25">{t.common.applyCoach}</a>
+			<a href={ctaUrl('clubs', locale)} class="btn btn-ghost !bg-transparent !border-white/25">{t.common.registerClub}</a>
 		</div>
 	</div>
 </section>

@@ -28,13 +28,13 @@ const list = (...items: string[]): LegalBlock => ({ type: 'list', items });
 
 export const privacyPolicy: LegalDocument = {
 	title: 'Privacy Policy',
-	lastUpdated: '20 November 2026',
-	lastUpdatedIso: '2026-11-20',
+	lastUpdated: '1 December 2026',
+	lastUpdatedIso: '2026-12-01',
 	sections: [
 		{
 			title: '1. Who We Are',
 			blocks: [
-				p('This Privacy Policy explains how Padel Arena ("we", "us", "our"), established in the Netherlands, collects, uses and protects personal data when you use Padel Arena: the website padelxarena.com, the web app at app.padelxarena.com, the Padel Arena apps for iOS and Android, and the club management web application (the "Club ERP") — together, the "Platform".'),
+				p('This Privacy Policy explains how Padel Arena ("we", "us", "our"), established in the Netherlands, collects, uses and protects personal data when you use Padel Arena: the website padelxarena.com, the web app at app.padelxarena.com, including its sign-up forms, the Padel Arena apps for iOS and Android, and the club management web application (the "Club ERP") — together, the "Platform". It also applies if you only send us one of those forms and do not have an account.'),
 				p('The Platform connects players ("Players"), independent padel coaches ("Coaches") and padel clubs, including their owners and the staff they invite ("Clubs"). Players, Coaches and Clubs are together referred to as "Users".'),
 				p('Padel Arena is the data controller for the personal data described in this policy for the purposes of the EU General Data Protection Regulation (GDPR) and Dutch data protection law, except where Section 8 explains that a Club is the controller and we act on its behalf.'),
 			],
@@ -88,6 +88,14 @@ export const privacyPolicy: LegalDocument = {
 				p('A Club moving from another system may import its players and bookings into the Platform. For imported players this includes email address, name, level, preferred language and booking history. See Section 8.'),
 				h('2.11 Technical data'),
 				p('Our servers log technical information such as IP address, device and browser type, and request details, to keep the Platform secure and to diagnose errors. We do not use advertising or analytics trackers. See Section 14 for cookies and local storage.'),
+				h('2.12 Beta, Founding Coach and club demo forms'),
+				p('Before launch, you can send us one of these forms without creating an account. Each one is optional:'),
+				list(
+					'Player beta: your email address and country;',
+					'Founding Coach program: your email address and country. If you registered through an earlier version of the form, also your name, city and coaching level;',
+					'Club demo: your first and last name, email address, phone number, club name, club country and city, and any notes you add. Please do not include sensitive information in the notes.',
+				),
+				p('We also store the date you sent the form and the language of the page, and email you a confirmation in that language.'),
 			],
 		},
 		{
@@ -102,6 +110,9 @@ export const privacyPolicy: LegalDocument = {
 					'Send transactional emails, in-app notifications and push notifications about your account, bookings, payments, chats and court alerts;',
 					'Give Clubs and Coaches the information they need to run the bookings, lessons and memberships you take part in;',
 					'Provide the Club ERP, including occupancy and revenue overviews and data imports;',
+					'Manage the player beta: invite you to it and email you about the beta and the launch;',
+					'Run the Founding Coach program: email you about the program and the launch, and match your email address to your account so you can receive its benefits (free subscription period, badge and position in coach search);',
+					'Answer club demo requests: contact you by email or phone to arrange the demo and share our offer for your Club;',
 					'Handle support requests and reports, moderate content and prevent fraud and abuse;',
 					'Keep the Platform secure and working, and improve it;',
 					'Comply with legal obligations, such as tax and bookkeeping requirements.',
@@ -112,7 +123,7 @@ export const privacyPolicy: LegalDocument = {
 			title: '4. Legal Basis for Processing',
 			blocks: [
 				list(
-					'Performance of a contract — to provide the Platform and the services you request, such as your account, bookings, payments, lessons, memberships, chats and notifications;',
+					'Performance of a contract — to provide the Platform and the services you request, such as your account, bookings, payments, lessons, memberships, chats and notifications — and to take the steps you ask for before that, such as joining the beta or the Founding Coach program or answering your club demo request;',
 					'Legitimate interests — to keep the Platform safe, investigate reports, prevent fraud and misuse, enforce our Terms, and improve our services, where these interests are not overridden by your rights;',
 					'Consent — for device location and push notifications (which you control through your device permissions) and for optional profile details such as your phone number. You can withdraw consent at any time;',
 					'Legal obligation — where we must keep or disclose data by law, for example financial records.',
@@ -140,7 +151,7 @@ export const privacyPolicy: LegalDocument = {
 					'Stripe (payments, payouts, subscriptions and tax) — processes all payments, refunds and payouts, verifies the identity of Coaches and Clubs who receive payouts, and stores billing details. Stripe acts as an independent controller for the payment data it processes; see Stripe\'s privacy policy;',
 					'Google — Google Sign-In (if you use it), Google Cloud Storage for uploaded images, and Firebase Cloud Messaging to deliver push notifications;',
 					'Apple — Sign in with Apple (if you use it) and delivery of push notifications to iOS devices;',
-					'Resend — sends our transactional emails;',
+					'Resend — sends our emails, including club demo requests to our team;',
 					'Render — hosts our website, application servers and database;',
 					'Clubs and Coaches — the information described in Section 5 when you book, take a lesson or hold a membership with them. Clubs use it to run their facilities and are responsible for their own further use;',
 					'Authorities — where required by law, regulation or a valid legal request, or to protect the safety of Users.',
@@ -175,6 +186,10 @@ export const privacyPolicy: LegalDocument = {
 					'We keep your personal data while your account is active;',
 					'When you delete your account, we end your subscriptions, delete your push tokens, login codes and notifications, and anonymise your account: your email address, password, names, phone number, Google and Apple IDs and playing profile are removed. Bookings and payments stay in our records without being linked to you, so other participants, Coaches and Clubs keep an accurate history;',
 					'Messages you sent remain visible to the other participants of those chats, shown as from a deleted account;',
+					'Beta signups are kept until the beta and launch communications are finished, and for at most 12 months after you sign up;',
+					'Founding Coach signups are kept while the program and its benefits run. If you do not become a Coach on the Platform, we delete yours at most 12 months after you sign up;',
+					'Club demo requests are kept for at most 12 months after our last contact with you, unless your Club becomes a customer;',
+					'You can ask us to delete a form you sent at any time, using the details in Section 16;',
 					'Financial and tax records are kept for as long as Dutch law requires (generally seven years);',
 					'Reports and moderation records are kept as long as needed to handle them and to prevent repeated abuse;',
 					'Server logs are kept for a limited period for security purposes.',
@@ -194,7 +209,7 @@ export const privacyPolicy: LegalDocument = {
 				list(
 					'Access the personal data we hold about you;',
 					'Correct inaccurate or incomplete data — most of it directly in the app;',
-					'Have your data deleted — you can delete your account in the app\'s settings, once upcoming bookings are settled;',
+					'Have your data deleted — you can delete your account in the app\'s settings, once upcoming bookings are settled. If you only sent us a form, email us and we will delete it;',
 					'Restrict or object to certain processing;',
 					'Receive your data in a portable format;',
 					'Withdraw consent at any time, without affecting processing before the withdrawal;',
@@ -212,13 +227,14 @@ export const privacyPolicy: LegalDocument = {
 		{
 			title: '14. Cookies and Local Storage',
 			blocks: [
-				p('The padelxarena.com website does not set cookies. The web app stores your sign-in session and language preference in your browser\'s local storage, which is strictly necessary for it to work. We do not use advertising or analytics cookies. Stripe and Google may use their own cookies inside their payment or sign-in forms, under their own policies.'),
+				p('The padelxarena.com website does not set cookies. The web app stores your sign-in session and language and theme preferences in your browser\'s local storage, which is strictly necessary for it to work. We do not use advertising or analytics cookies. Stripe and Google may use their own cookies inside their payment or sign-in forms, under their own policies.'),
 			],
 		},
 		{
 			title: '15. Push Notifications and Emails',
 			blocks: [
 				p('We send emails and notifications that are part of the service, such as booking confirmations, payment receipts, cancellations, chat messages and court alerts you set up. You can switch push notifications off in your device settings and remove court alerts in the app. Payment receipts may also be sent by Stripe.'),
+				p('If you joined the player beta or the Founding Coach program, we only email you about that program and the launch. You can stop these emails at any time with the unsubscribe link in each of them, or by emailing us. We keep a record of your choice.'),
 			],
 		},
 		{

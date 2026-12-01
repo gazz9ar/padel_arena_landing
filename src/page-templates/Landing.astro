@@ -71,15 +71,15 @@ const schema = [...landingSchema({ audience, locale, t }), faqSchema];
 		<Hero locale={locale} audience={audience} t={t} image={heroImage} />
 		<Stats audience={audience} t={t} />
 		<Showcase audience={audience} t={t} />
-		<Features audience={audience} t={t} />
+		<Features locale={locale} audience={audience} t={t} />
 		<HowItWorks audience={audience} t={t} />
-		<Progression audience={audience} t={t} />
+		<Progression locale={locale} audience={audience} t={t} />
 		<Payments t={t.payments} />
-		<ImageBand t={t} />
+		<ImageBand locale={locale} t={t} />
 		<Ecosystem t={t.ecosystem} />
-		<Pricing audience={audience} t={t} />
+		<Pricing locale={locale} audience={audience} t={t} />
 		<LandingFaq audience={audience} t={t} />
-		<FinalCta t={t} />
+		<FinalCta locale={locale} t={t} />
 	</main>
 	<Footer locale={locale} t={t.footer} homeUrls={localeUrls} />
 	<KeepScrollPosition />
