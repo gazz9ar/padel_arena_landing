@@ -20,7 +20,7 @@ export interface LegalDocument {
 	sections: LegalSection[];
 }
 
-export const CONTACT_EMAIL = 'contact@contact.padelxarena.com';
+export const CONTACT_EMAIL = 'contact@padelxarena.com';
 
 const p = (text: string): LegalBlock => ({ type: 'p', text });
 const h = (text: string): LegalBlock => ({ type: 'subheading', text });
