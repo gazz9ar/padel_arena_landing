@@ -10,7 +10,7 @@
 		},
 		"clubs": {
 			"title": "Software para clubes de pádel — Reservas y gestión | Padel Arena",
-			"description": "Gestioná tu club de pádel desde un ERP web: pistas, precios, horas pico, membresías, empleados y profesores. Llená las horas valle. Configuración gratis, desde €19,99/mes."
+			"description": "Gestioná tu club de pádel desde un ERP web: pistas, precios, horas pico, membresías, empleados y profesores. Llená las horas muertas. Configuración gratis, desde €19,99/mes."
 		},
 		"faqTitle": "Preguntas frecuentes — Padel Arena",
 		"faqDescription": "Respuestas sobre reservar pistas y clases de pádel, sumarte a partidos, pagos y reembolsos, suscripciones para profesores y clubes, las apps y tus datos."
@@ -35,6 +35,11 @@
 		"startPlaying": "Empezá gratis",
 		"applyCoach": "Sumate como profesor",
 		"registerClub": "Registrá tu club",
+		"heroCta": {
+			"players": "Unite a la beta",
+			"coaches": "Sumate como coach fundador",
+			"clubs": "Pedí una demo"
+		},
 		"downloadOn": "Descargalo en el",
 		"appStore": "App Store",
 		"getItOn": "Disponible en",
@@ -369,12 +374,12 @@
 			}
 		},
 		"clubs": {
-			"title1": "Convertí las horas valle vacías",
+			"title1": "Convertí las horas muertas vacías",
 			"title2": "en ingresos.",
-			"subtitle": "Llená las horas valle con profesores independientes y gestioná tu club desde un ERP web completo. La configuración es gratis; suscribite cuando estés listo para salir en vivo.",
+			"subtitle": "Llená las horas muertas con profesores independientes y gestioná tu club desde un ERP web completo. La configuración es gratis; suscribite cuando estés listo para salir en vivo.",
 			"stats": [
 				{
-					"value": "Horas valle",
+					"value": "Horas muertas",
 					"label": "Convertí las horas vacías en ingresos"
 				},
 				{
@@ -394,9 +399,9 @@
 				"eyebrow": "Hecho para clubes",
 				"title1": "Tu club,",
 				"title2": "siempre lleno",
-				"body": "Llená las horas valle con profesores independientes y gestioná cada pista, precio, socio y empleado desde un ERP web — configuración gratis.",
+				"body": "Llená las horas muertas con profesores independientes y gestioná cada pista, precio, socio y empleado desde un ERP web — configuración gratis.",
 				"checks": [
-					"Monetizá las horas valle",
+					"Monetizá las horas muertas",
 					"Excluí las horas pico de las solicitudes de profesores",
 					"Control de inventario de material",
 					"Membresías y permisos del equipo"
@@ -404,7 +409,7 @@
 				"imgAlt": "Gerente de un club de pádel celebrando los ingresos en el ERP web de Padel Arena",
 				"notifications": [
 					{
-						"title": "Hora valle cubierta",
+						"title": "Hora muerta cubierta",
 						"detail": "Mar 14:00 · Profe",
 						"time": "ahora"
 					},
@@ -432,7 +437,7 @@
 				"subtitle": "Un ERP web pensado para llenar tus pistas.",
 				"items": [
 					{
-						"title": "Monetización de horas valle",
+						"title": "Monetización de horas muertas",
 						"body": "Convertí las horas vacías en ingresos, sin costos fijos de contratación."
 					},
 					{
@@ -461,7 +466,7 @@
 						"body": "Configurá tus cobros y activá tu suscripción para salir en vivo en la app."
 					},
 					{
-						"title": "Llená las horas valle",
+						"title": "Llená las horas muertas",
 						"body": "Aceptá solicitudes de profesores, publicá clases y dejá que los jugadores reserven y paguen."
 					}
 				]
@@ -518,7 +523,7 @@
 					{
 						"name": "Clases",
 						"label": "Profesores",
-						"body": "Invitá profesores y creá clases de 1 a 4 jugadores para llenar las horas valle."
+						"body": "Invitá profesores y creá clases de 1 a 4 jugadores para llenar las horas muertas."
 					},
 					{
 						"name": "Fidelidad",
@@ -569,14 +574,14 @@
 	"ecosystem": {
 		"title1": "Un ecosistema",
 		"title2": "Todos ganan",
-		"subtitle": "Profesores, clubes y jugadores se potencian entre sí: más profesores significa más clases en horas valle, y más jugadores en el club.",
+		"subtitle": "Profesores, clubes y jugadores se potencian entre sí: más profesores significa más clases en horas muertas, y más jugadores en el club.",
 		"nodes": [
 			{
 				"title": "Más profesores",
 				"body": "La libertad multi-club lleva nuevas clases a cada pista."
 			},
 			{
-				"title": "Horas valle más llenas",
+				"title": "Horas muertas más llenas",
 				"body": "Las clases convierten horas vacías en ingresos y nuevos socios."
 			},
 			{
@@ -584,7 +589,7 @@
 				"body": "Más profesores y horarios cerca, con pagos divididos al instante."
 			}
 		],
-		"loop": "Más jugadores, más demanda de profesores, más clases en horas valle — y el ciclo sigue creciendo."
+		"loop": "Más jugadores, más demanda de profesores, más clases en horas muertas — y el ciclo sigue creciendo."
 	},
 	"pricing": {
 		"title1": "Precios",
@@ -754,7 +759,7 @@
 					},
 					{
 						"q": "¿Las membresías de club tienen descuento?",
-						"a": "Sí. Los clubes pueden ofrecer membresías mensuales o anuales con descuento en las reservas de pistas, a veces solo en horas valle. El descuento se aplica solo cuando pagás una pista en ese club."
+						"a": "Sí. Los clubes pueden ofrecer membresías mensuales o anuales con descuento en las reservas de pistas, a veces solo en horas muertas. El descuento se aplica solo cuando pagás una pista en ese club."
 					},
 					{
 						"q": "¿Cuándo me devuelven la plata?",

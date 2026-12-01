@@ -35,6 +35,11 @@
 		"startPlaying": "Gratis beginnen",
 		"applyCoach": "Word coach",
 		"registerClub": "Registreer je club",
+		"heroCta": {
+			"players": "Doe mee aan de bèta",
+			"coaches": "Word founding coach",
+			"clubs": "Vraag een demo aan"
+		},
 		"downloadOn": "Download in de",
 		"appStore": "App Store",
 		"getItOn": "Ontdek het op",

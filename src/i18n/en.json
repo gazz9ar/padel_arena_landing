@@ -35,6 +35,11 @@
 		"startPlaying": "Start Playing Free",
 		"applyCoach": "Apply as a Coach",
 		"registerClub": "Register Your Club",
+		"heroCta": {
+			"players": "Join the beta",
+			"coaches": "Become a founding coach",
+			"clubs": "Request a demo"
+		},
 		"downloadOn": "Download on the",
 		"appStore": "App Store",
 		"getItOn": "Get it on",
