@@ -34,7 +34,7 @@ export const privacyPolicy: LegalDocument = {
 		{
 			title: '1. Who We Are',
 			blocks: [
-				p('This Privacy Policy explains how Padel Arena ("we", "us", "our"), established in the Netherlands, collects, uses and protects personal data when you use Padel Arena: the website padelxarena.com, the web app at app.padelxarena.com, including its sign-up forms, the Padel Arena apps for iOS and Android, and the club management web application (the "Club ERP") — together, the "Platform". It also applies if you only send us one of those forms and do not have an account.'),
+				p('This Privacy Policy explains how Padel Arena ("we", "us", "our"), established in the Netherlands, collects, uses and protects personal data when you use Padel Arena: the website padelxarena.com, the web app at app.padelxarena.com, including its sign-up forms, the Padel Arena apps for iOS and Android, and the club management web application (the "Club Manager") — together, the "Platform". It also applies if you only send us one of those forms and do not have an account.'),
 				p('The Platform connects players ("Players"), independent padel coaches ("Coaches") and padel clubs, including their owners and the staff they invite ("Clubs"). Players, Coaches and Clubs are together referred to as "Users".'),
 				p('Padel Arena is the data controller for the personal data described in this policy for the purposes of the EU General Data Protection Regulation (GDPR) and Dutch data protection law, except where Section 8 explains that a Club is the controller and we act on its behalf.'),
 			],
@@ -109,7 +109,7 @@ export const privacyPolicy: LegalDocument = {
 					'Run chats, deliver messages and enforce blocks;',
 					'Send transactional emails, in-app notifications and push notifications about your account, bookings, payments, chats and court alerts;',
 					'Give Clubs and Coaches the information they need to run the bookings, lessons and memberships you take part in;',
-					'Provide the Club ERP, including occupancy and revenue overviews and data imports;',
+					'Provide the Club Manager, including occupancy and revenue overviews and data imports;',
 					'Manage the player beta: invite you to it and email you about the beta and the launch;',
 					'Run the Founding Coach program: email you about the program and the launch, and match your email address to your account so you can receive its benefits (free subscription period, badge and position in coach search);',
 					'Answer club demo requests: contact you by email or phone to arrange the demo and share our offer for your Club;',
@@ -262,7 +262,7 @@ export const termsAndConditions: LegalDocument = {
 		{
 			title: '1. Introduction & Acceptance',
 			blocks: [
-				p('These Terms & Conditions ("Terms") govern your access to and use of Padel Arena — the website padelxarena.com, the web app at app.padelxarena.com, the Padel Arena apps for iOS and Android, and the club management web application (the "Club ERP"), together the "Platform" — operated by Padel Arena, established in the Netherlands ("we", "us", "our").'),
+				p('These Terms & Conditions ("Terms") govern your access to and use of Padel Arena — the website padelxarena.com, the web app at app.padelxarena.com, the Padel Arena apps for iOS and Android, and the club management web application (the "Club Manager"), together the "Platform" — operated by Padel Arena, established in the Netherlands ("we", "us", "our").'),
 				p('The Platform connects players ("Players"), independent padel coaches ("Coaches") and padel clubs, including their owners and the staff they invite ("Clubs"), so they can organise matches, book courts and lessons, buy club memberships and manage clubs. Players, Coaches and Clubs are together "Users".'),
 				p('By creating an account or using the Platform you confirm that you have read and agree to these Terms and our Privacy Policy. If you do not agree, you must not use the Platform. Where you use the Platform on behalf of a club or business, you confirm that you are authorised to bind it to these Terms.'),
 			],
@@ -285,7 +285,7 @@ export const termsAndConditions: LegalDocument = {
 				p('There is no minimum age to create a general Player account. You must be at least 18 years old to receive payments as a Coach or to own a Club account. We may ask for proof of age or identity before enabling payouts.'),
 				p('If we become aware that a child has provided personal data without appropriate parental or guardian consent, we will take reasonable steps to delete it and, where necessary, suspend the account. Parents or guardians may contact us using the details in Section 18.'),
 				p('You can sign up with an email address and password, with Google or with Sign in with Apple. Accounts without a password sign in with a one-time code sent by email. Each account is personal. You must provide accurate information, keep your login details and codes confidential, and are responsible for activity under your account.'),
-				p('Club owners can invite employees and give them access to some or all Club ERP modules and clubs. The club owner is responsible for the actions of the staff they invite and for removing access that is no longer needed.'),
+				p('Club owners can invite employees and give them access to some or all Club Manager modules and clubs. The club owner is responsible for the actions of the staff they invite and for removing access that is no longer needed.'),
 			],
 		},
 		{
@@ -396,11 +396,11 @@ export const termsAndConditions: LegalDocument = {
 		{
 			title: '10. Clubs',
 			blocks: [
-				h('10.1 Club ERP and subscription'),
+				h('10.1 Club Manager and subscription'),
 				list(
-					'Setting up and using the Club ERP is free. A Club is shown to Players and can take bookings only once it is fully configured, has a working Stripe payout account and has an active Club subscription, starting from €19.99 per month (excluding VAT). Current plans and prices are shown in the Club ERP before you subscribe;',
+					'Setting up and using the Club Manager is free. A Club is shown to Players and can take bookings only once it is fully configured, has a working Stripe payout account and has an active Club subscription, starting from €19.99 per month (excluding VAT). Current plans and prices are shown in the Club Manager before you subscribe;',
 					'Club subscriptions renew automatically unless cancelled and can be managed through the Stripe customer portal. Cancellation takes effect at the end of the paid period, after which the Club is no longer listed for new bookings;',
-					'The Club ERP is a web application and is not available in the iOS and Android apps.',
+					'The Club Manager is a web application and is not available in the iOS and Android apps.',
 				),
 				h('10.2 Fees'),
 				p('On court bookings the Player pays the service fee and the Club receives the full court price. On lessons, the Club receives its agreed share. On membership payments, Padel Arena keeps a platform fee of 5% of each payment, and the Club receives the rest. Stripe\'s own fees for payouts and the Club\'s account may apply under Stripe\'s terms.'),

@@ -9,8 +9,8 @@
 			"description": "Coach padel at as many clubs as you like, set your own rates and sessions, and get paid straight to your own account. 30 days free, then €10/month."
 		},
 		"clubs": {
-			"title": "Padel Club Software — Court Booking & Management ERP | Padel Arena",
-			"description": "Run your padel club from one web ERP: courts, prices, peak hours, memberships, employees and coaches. Fill off-peak hours. Free to set up, from €19.99/month."
+			"title": "Padel Club Software — Court Booking & Club Manager | Padel Arena",
+			"description": "Run your padel club with Club Manager: courts, prices, peak hours, memberships, employees and coaches. Fill off-peak hours. Free to set up, from €19.99/month."
 		},
 		"faqTitle": "FAQ — Padel Arena",
 		"faqDescription": "Answers about booking courts and padel lessons, joining matches, payments and refunds, coach and club subscriptions, the apps and your data."
@@ -376,7 +376,7 @@
 		"clubs": {
 			"title1": "Turn empty off-peak courts",
 			"title2": "into revenue.",
-			"subtitle": "Fill valley hours with independent coaches and run your club from a full web ERP. Set-up is free, subscribe when you’re ready to go live.",
+			"subtitle": "Fill valley hours with independent coaches and run your club with Club Manager. Set-up is free, subscribe when you’re ready to go live.",
 			"stats": [
 				{
 					"value": "Off-peak",
@@ -384,7 +384,7 @@
 				},
 				{
 					"value": "€0",
-					"label": "To set up your full web ERP"
+					"label": "To set up your Club Manager"
 				},
 				{
 					"value": "Any coach",
@@ -399,14 +399,14 @@
 				"eyebrow": "Built for clubs",
 				"title1": "Your club,",
 				"title2": "fully booked",
-				"body": "Fill valley hours with independent coaches and run every court, price, member and employee from one web ERP — free to set up.",
+				"body": "Fill valley hours with independent coaches and run every court, price, member and employee from Club Manager — free to set up.",
 				"checks": [
 					"Monetize off-peak hours",
 					"Exclude peak hours from coach requests",
 					"Equipment inventory control",
 					"Memberships and team permissions"
 				],
-				"imgAlt": "Padel club manager celebrating club revenue in the Padel Arena web ERP",
+				"imgAlt": "Padel club manager celebrating club revenue in Padel Arena Club Manager",
 				"notifications": [
 					{
 						"title": "Off-peak slot filled",
@@ -434,14 +434,14 @@
 				"eyebrow": "Core value",
 				"title1": "Fill more courts,",
 				"title2": "work less",
-				"subtitle": "A web ERP built to fill your courts.",
+				"subtitle": "A club manager built to fill your courts.",
 				"items": [
 					{
 						"title": "Off-peak monetization",
 						"body": "Turn empty valley hours into revenue, with no fixed hiring costs."
 					},
 					{
-						"title": "Web ERP",
+						"title": "Club Manager",
 						"body": "Courts, hours, prices, peak hours, memberships and employees in one place. Import your existing data and export it anytime."
 					},
 					{
@@ -459,7 +459,7 @@
 				"steps": [
 					{
 						"title": "Register and set up for free",
-						"body": "Create your club account and configure courts, hours, prices and peak hours in the web ERP."
+						"body": "Create your club account and configure courts, hours, prices and peak hours in Club Manager."
 					},
 					{
 						"title": "Set up payouts and subscribe",
@@ -476,7 +476,7 @@
 				"items": [
 					{
 						"q": "Does it cost anything to set up?",
-						"a": "No. Setting up your full ERP on the web is free. You only subscribe (from €19.99) when you want to be visible and bookable in the app; there’s no trial period. Padel Arena also keeps a percentage of the memberships you sell."
+						"a": "No. Setting up Club Manager on the web is free. You only subscribe (from €19.99) when you want to be visible and bookable in the app; there’s no trial period. Padel Arena also keeps a percentage of the memberships you sell."
 					},
 					{
 						"q": "Why isn’t my club listed yet?",
@@ -496,7 +496,7 @@
 					},
 					{
 						"q": "Where and how do I run my club?",
-						"a": "Anywhere payments are made in euros. The ERP runs in your browser and can be installed on desktop, tablet or phone; it isn’t part of the iOS and Android apps. Invite employees and choose which modules each can view or edit."
+						"a": "Anywhere payments are made in euros. Club Manager runs in your browser and can be installed on desktop, tablet or phone; it isn’t part of the iOS and Android apps. Invite employees and choose which modules each can view or edit."
 					}
 				]
 			},
@@ -508,7 +508,7 @@
 					{
 						"name": "Set up",
 						"label": "Free",
-						"body": "Add courts, opening hours and durations. Configuring the ERP costs nothing."
+						"body": "Add courts, opening hours and durations. Configuring Club Manager costs nothing."
 					},
 					{
 						"name": "Go live",
@@ -628,11 +628,11 @@
 			"price": "€19.99",
 			"note": "Subscribe only when you’re ready to go live",
 			"items": [
-				"Full web ERP, configured at no cost",
+				"Full Club Manager, configured at no cost",
 				"Listed in the app once subscribed",
 				"Direct payouts for courts and memberships"
 			],
-			"platformNote": "The club ERP isn’t in the mobile apps."
+			"platformNote": "Club Manager isn’t in the mobile apps."
 		}
 	},
 	"cta": {
@@ -653,15 +653,15 @@
 				"items": [
 					{
 						"q": "What is Padel Arena?",
-						"a": "Padel Arena brings players, coaches and clubs together on one account. Players join open matches at their level, book lessons and courts at partner clubs and split the cost. Independent coaches teach at as many clubs as they like and get paid directly. Clubs run courts, prices, memberships, employees and coaches from a web ERP."
+						"a": "Padel Arena brings players, coaches and clubs together on one account. Players join open matches at their level, book lessons and courts at partner clubs and split the cost. Independent coaches teach at as many clubs as they like and get paid directly. Clubs run courts, prices, memberships, employees and coaches from Club Manager on the web."
 					},
 					{
 						"q": "Is Padel Arena free?",
-						"a": "It's free for players: creating an account, finding matches and coaches costs nothing — you only pay for what you book. Club court bookings include a small service fee, always shown before you pay. Coaches get 30 days free, then €10 a month (or €45 for 6 months, €75 a year, VAT excluded). Clubs set up the ERP for free and subscribe from €19.99 a month when they're ready to go live."
+						"a": "It's free for players: creating an account, finding matches and coaches costs nothing — you only pay for what you book. Club court bookings include a small service fee, always shown before you pay. Coaches get 30 days free, then €10 a month (or €45 for 6 months, €75 a year, VAT excluded). Clubs set up Club Manager for free and subscribe from €19.99 a month when they're ready to go live."
 					},
 					{
 						"q": "Is there an app for iPhone and Android?",
-						"a": "Yes. Padel Arena is available on iOS and Android and as a web app at [app.padelxarena.com](https://app.padelxarena.com) — it's the same account everywhere. The club ERP for club owners and staff runs on the web only."
+						"a": "Yes. Padel Arena is available on iOS and Android and as a web app at [app.padelxarena.com](https://app.padelxarena.com) — it's the same account everywhere. Club Manager, for club owners and staff, runs on the web only."
 					},
 					{
 						"q": "How do I create an account?",
@@ -806,12 +806,12 @@
 				"title": "For clubs",
 				"items": [
 					{
-						"q": "What can I manage in the club ERP?",
+						"q": "What can I manage in Club Manager?",
 						"a": "Courts and photos, opening hours and exceptions, booking durations, prices and peak hours, cancellation and reservation rules, memberships, court alerts, fixed weekly bookings, equipment, employees with permissions, coaches and lessons — plus an overview of occupancy and revenue."
 					},
 					{
 						"q": "What does it cost for a club?",
-						"a": "Setting up the ERP is free. Your club appears in the app for players once you've set up payouts and activated a subscription, from €19.99 a month. Membership payments carry a 5% platform fee; on court bookings the player pays the service fee."
+						"a": "Setting up Club Manager is free. Your club appears in the app for players once you've set up payouts and activated a subscription, from €19.99 a month. Membership payments carry a 5% platform fee; on court bookings the player pays the service fee."
 					},
 					{
 						"q": "How do clubs get paid?",
@@ -822,8 +822,8 @@
 						"a": "Yes. Import players and bookings from a CSV file, review the preview and commit. You confirm you have your players' consent before importing; imported players can sign in with a login code."
 					},
 					{
-						"q": "Is the club ERP available in the mobile app?",
-						"a": "No, the club ERP runs on the web (as a PWA) on any computer or tablet. Players and coaches use the iOS, Android or web app."
+						"q": "Is Club Manager available in the mobile app?",
+						"a": "No, Club Manager runs on the web (as a PWA) on any computer or tablet. Players and coaches use the iOS, Android or web app."
 					}
 				]
 			},

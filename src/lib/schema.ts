@@ -96,7 +96,7 @@ export function landingSchema({ audience, locale, t }: { audience: Audience; loc
 		{
 			'@context': 'https://schema.org',
 			'@type': 'WebApplication',
-			name: 'Padel Arena Club ERP',
+			name: 'Padel Arena Club Manager',
 			applicationCategory: 'BusinessApplication',
 			operatingSystem: 'Web',
 			browserRequirements: 'Requires a modern web browser',

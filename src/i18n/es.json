@@ -10,7 +10,7 @@
 		},
 		"clubs": {
 			"title": "Software para clubes de pádel — Reservas y gestión | Padel Arena",
-			"description": "Gestioná tu club de pádel desde un ERP web: pistas, precios, horas pico, membresías, empleados y profesores. Llená las horas muertas. Configuración gratis, desde €19,99/mes."
+			"description": "Gestioná tu club de pádel con Club Manager: pistas, precios, horas pico, membresías, empleados y profesores. Llená las horas muertas. Configuración gratis, desde €19,99/mes."
 		},
 		"faqTitle": "Preguntas frecuentes — Padel Arena",
 		"faqDescription": "Respuestas sobre reservar pistas y clases de pádel, sumarte a partidos, pagos y reembolsos, suscripciones para profesores y clubes, las apps y tus datos."
@@ -376,7 +376,7 @@
 		"clubs": {
 			"title1": "Convertí las horas muertas vacías",
 			"title2": "en ingresos.",
-			"subtitle": "Llená las horas muertas con profesores independientes y gestioná tu club desde un ERP web completo. La configuración es gratis; suscribite cuando estés listo para salir en vivo.",
+			"subtitle": "Llená las horas muertas con profesores independientes y gestioná tu club con Club Manager. La configuración es gratis; suscribite cuando estés listo para salir en vivo.",
 			"stats": [
 				{
 					"value": "Horas muertas",
@@ -384,7 +384,7 @@
 				},
 				{
 					"value": "€0",
-					"label": "Para configurar tu ERP web completo"
+					"label": "Para configurar tu Club Manager"
 				},
 				{
 					"value": "Cualquier profe",
@@ -399,14 +399,14 @@
 				"eyebrow": "Hecho para clubes",
 				"title1": "Tu club,",
 				"title2": "siempre lleno",
-				"body": "Llená las horas muertas con profesores independientes y gestioná cada pista, precio, socio y empleado desde un ERP web — configuración gratis.",
+				"body": "Llená las horas muertas con profesores independientes y gestioná cada pista, precio, socio y empleado desde Club Manager — configuración gratis.",
 				"checks": [
 					"Monetizá las horas muertas",
 					"Excluí las horas pico de las solicitudes de profesores",
 					"Control de inventario de material",
 					"Membresías y permisos del equipo"
 				],
-				"imgAlt": "Gerente de un club de pádel celebrando los ingresos en el ERP web de Padel Arena",
+				"imgAlt": "Gerente de un club de pádel celebrando los ingresos en Padel Arena Club Manager",
 				"notifications": [
 					{
 						"title": "Hora muerta cubierta",
@@ -434,14 +434,14 @@
 				"eyebrow": "Valor central",
 				"title1": "Llená más pistas,",
 				"title2": "trabajá menos",
-				"subtitle": "Un ERP web pensado para llenar tus pistas.",
+				"subtitle": "Un gestor de clubes pensado para llenar tus pistas.",
 				"items": [
 					{
 						"title": "Monetización de horas muertas",
 						"body": "Convertí las horas vacías en ingresos, sin costos fijos de contratación."
 					},
 					{
-						"title": "ERP web",
+						"title": "Club Manager",
 						"body": "Pistas, horarios, precios, horas pico, membresías y empleados en un solo lugar. Importá tus datos actuales y exportalos cuando quieras."
 					},
 					{
@@ -459,7 +459,7 @@
 				"steps": [
 					{
 						"title": "Registrate y configurá gratis",
-						"body": "Creá la cuenta de tu club y configurá pistas, horarios, precios y horas pico en el ERP web."
+						"body": "Creá la cuenta de tu club y configurá pistas, horarios, precios y horas pico en Club Manager."
 					},
 					{
 						"title": "Configurá cobros y suscribite",
@@ -476,7 +476,7 @@
 				"items": [
 					{
 						"q": "¿Cuesta algo configurarlo?",
-						"a": "No. Configurar tu ERP completo en la web es gratis. Solo te suscribís (desde €19,99) cuando querés ser visible y reservable en la app; no hay período de prueba. Padel Arena también se queda con un porcentaje de las membresías que vendés."
+						"a": "No. Configurar Club Manager en la web es gratis. Solo te suscribís (desde €19,99) cuando querés ser visible y reservable en la app; no hay período de prueba. Padel Arena también se queda con un porcentaje de las membresías que vendés."
 					},
 					{
 						"q": "¿Por qué mi club todavía no aparece?",
@@ -496,7 +496,7 @@
 					},
 					{
 						"q": "¿Dónde y cómo gestiono mi club?",
-						"a": "En cualquier lugar donde se pague en euros. El ERP funciona en tu navegador y se puede instalar en computadora, tablet o teléfono; no forma parte de las apps de iOS y Android. Invitá empleados y elegí qué módulos puede ver o editar cada uno."
+						"a": "En cualquier lugar donde se pague en euros. Club Manager funciona en tu navegador y se puede instalar en computadora, tablet o teléfono; no forma parte de las apps de iOS y Android. Invitá empleados y elegí qué módulos puede ver o editar cada uno."
 					}
 				]
 			},
@@ -508,7 +508,7 @@
 					{
 						"name": "Configurá",
 						"label": "Gratis",
-						"body": "Agregá pistas, horarios y duraciones. Configurar el ERP no cuesta nada."
+						"body": "Agregá pistas, horarios y duraciones. Configurar Club Manager no cuesta nada."
 					},
 					{
 						"name": "Salí en vivo",
@@ -628,11 +628,11 @@
 			"price": "€19,99",
 			"note": "Suscribite solo cuando estés listo para salir en vivo",
 			"items": [
-				"ERP web completo, configurado sin costo",
+				"Club Manager completo, configurado sin costo",
 				"Visible en la app una vez suscripto",
 				"Cobros directos de pistas y membresías"
 			],
-			"platformNote": "El ERP para clubes no está en las apps móviles."
+			"platformNote": "Club Manager no está en las apps móviles."
 		}
 	},
 	"cta": {
@@ -653,15 +653,15 @@
 				"items": [
 					{
 						"q": "¿Qué es Padel Arena?",
-						"a": "Padel Arena reúne a jugadores, profesores y clubes en una sola cuenta. Los jugadores se suman a partidos abiertos de su nivel, reservan clases y pistas en clubes asociados y dividen el costo. Los profesores independientes enseñan en todos los clubes que quieran y cobran directo. Los clubes gestionan pistas, precios, membresías, empleados y profesores desde un ERP web."
+						"a": "Padel Arena reúne a jugadores, profesores y clubes en una sola cuenta. Los jugadores se suman a partidos abiertos de su nivel, reservan clases y pistas en clubes asociados y dividen el costo. Los profesores independientes enseñan en todos los clubes que quieran y cobran directo. Los clubes gestionan pistas, precios, membresías, empleados y profesores desde Club Manager en la web."
 					},
 					{
 						"q": "¿Padel Arena es gratis?",
-						"a": "Para los jugadores sí: crear una cuenta y buscar partidos y profesores no cuesta nada — solo pagás lo que reservás. Las reservas de pistas en clubes incluyen una pequeña tarifa de servicio, que siempre ves antes de pagar. Los profesores tienen 30 días gratis y después €10 por mes (o €45 por 6 meses, €75 por año, IVA no incluido). Los clubes configuran el ERP gratis y se suscriben desde €19,99 por mes cuando quieren salir en vivo."
+						"a": "Para los jugadores sí: crear una cuenta y buscar partidos y profesores no cuesta nada — solo pagás lo que reservás. Las reservas de pistas en clubes incluyen una pequeña tarifa de servicio, que siempre ves antes de pagar. Los profesores tienen 30 días gratis y después €10 por mes (o €45 por 6 meses, €75 por año, IVA no incluido). Los clubes configuran Club Manager gratis y se suscriben desde €19,99 por mes cuando quieren salir en vivo."
 					},
 					{
 						"q": "¿Hay app para iPhone y Android?",
-						"a": "Sí. Padel Arena está disponible en iOS y Android y como app web en [app.padelxarena.com](https://app.padelxarena.com) — es la misma cuenta en todos lados. El ERP para dueños y empleados de clubes funciona solo en la web."
+						"a": "Sí. Padel Arena está disponible en iOS y Android y como app web en [app.padelxarena.com](https://app.padelxarena.com) — es la misma cuenta en todos lados. Club Manager, para dueños y empleados de clubes, funciona solo en la web."
 					},
 					{
 						"q": "¿Cómo creo una cuenta?",
@@ -806,12 +806,12 @@
 				"title": "Para clubes",
 				"items": [
 					{
-						"q": "¿Qué puedo gestionar en el ERP del club?",
+						"q": "¿Qué puedo gestionar en Club Manager?",
 						"a": "Pistas y fotos, horarios y excepciones, duración de reservas, precios y horas pico, reglas de cancelación y retención, membresías, alertas de pista, reservas fijas semanales, material, empleados con permisos, profesores y clases — además de un panel de ocupación e ingresos."
 					},
 					{
 						"q": "¿Cuánto le cuesta a un club?",
-						"a": "Configurar el ERP es gratis. Tu club aparece en la app para los jugadores una vez que configurás los cobros y activás una suscripción, desde €19,99 por mes. Los pagos de membresías tienen una comisión de plataforma del 5%; en las reservas de pistas, la tarifa de servicio la paga el jugador."
+						"a": "Configurar Club Manager es gratis. Tu club aparece en la app para los jugadores una vez que configurás los cobros y activás una suscripción, desde €19,99 por mes. Los pagos de membresías tienen una comisión de plataforma del 5%; en las reservas de pistas, la tarifa de servicio la paga el jugador."
 					},
 					{
 						"q": "¿Cómo cobra un club?",
@@ -822,8 +822,8 @@
 						"a": "Sí. Importá jugadores y reservas desde un archivo CSV, revisá la vista previa y confirmá. Antes de importar confirmás que tenés el consentimiento de tus jugadores; los jugadores importados pueden ingresar con un código de acceso."
 					},
 					{
-						"q": "¿El ERP del club está en la app móvil?",
-						"a": "No, el ERP funciona en la web (como PWA) en cualquier computadora o tablet. Jugadores y profesores usan la app de iOS, Android o web."
+						"q": "¿Club Manager está en la app móvil?",
+						"a": "No, Club Manager funciona en la web (como PWA) en cualquier computadora o tablet. Jugadores y profesores usan la app de iOS, Android o web."
 					}
 				]
 			},

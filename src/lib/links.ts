@@ -16,7 +16,7 @@ export const LINKS = {
 	appLogin: `${APP_URL}/login`,
 	/** Coach onboarding (asks to log in first when needed). */
 	becomeCoach: `${APP_URL}/platform/become-coach`,
-	/** Club ERP sign-up / log-in. The ERP is web-only (PWA). */
+	/** Club Manager sign-up / log-in. Club Manager is web-only (PWA). */
 	clubPortal: `${APP_URL}/club/login`,
 	/** Android package id from capacitor.config.ts (com.padelxarena.app). */
 	googlePlay:

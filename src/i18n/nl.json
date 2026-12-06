@@ -10,7 +10,7 @@
 		},
 		"clubs": {
 			"title": "Padelclub software — Baanreservering & clubbeheer | Padel Arena",
-			"description": "Beheer je padelclub vanuit één web-ERP: banen, prijzen, piekuren, lidmaatschappen, medewerkers en coaches. Vul daluren. Gratis inrichten, vanaf €19,99 per maand."
+			"description": "Beheer je padelclub met Club Manager: banen, prijzen, piekuren, lidmaatschappen, medewerkers en coaches. Vul daluren. Gratis inrichten, vanaf €19,99 per maand."
 		},
 		"faqTitle": "Veelgestelde vragen — Padel Arena",
 		"faqDescription": "Antwoorden over banen en padelles boeken, meedoen aan partijen, betalingen en terugbetalingen, abonnementen voor coaches en clubs, de apps en je gegevens."
@@ -376,7 +376,7 @@
 		"clubs": {
 			"title1": "Maak van lege daluren",
 			"title2": "omzet.",
-			"subtitle": "Vul daluren met onafhankelijke coaches en beheer je club vanuit een volledig web-ERP. Inrichten is gratis, abonneer je pas als je live wilt gaan.",
+			"subtitle": "Vul daluren met onafhankelijke coaches en beheer je club met Club Manager. Inrichten is gratis, abonneer je pas als je live wilt gaan.",
 			"stats": [
 				{
 					"value": "Daluren",
@@ -384,7 +384,7 @@
 				},
 				{
 					"value": "€0",
-					"label": "Om je volledige web-ERP in te richten"
+					"label": "Om je Club Manager in te richten"
 				},
 				{
 					"value": "Elke coach",
@@ -399,14 +399,14 @@
 				"eyebrow": "Gemaakt voor clubs",
 				"title1": "Je club,",
 				"title2": "volgeboekt",
-				"body": "Vul daluren met onafhankelijke coaches en beheer elke baan, prijs, elk lid en elke medewerker vanuit één web-ERP — gratis in te richten.",
+				"body": "Vul daluren met onafhankelijke coaches en beheer elke baan, prijs, elk lid en elke medewerker vanuit Club Manager — gratis in te richten.",
 				"checks": [
 					"Verdien aan daluren",
 					"Sluit piekuren uit voor coachaanvragen",
 					"Beheer van materiaalvoorraad",
 					"Lidmaatschappen en teamrechten"
 				],
-				"imgAlt": "Padelclubmanager viert de clubomzet in het Padel Arena web-ERP",
+				"imgAlt": "Padelclubmanager viert de clubomzet in Padel Arena Club Manager",
 				"notifications": [
 					{
 						"title": "Dalmoment gevuld",
@@ -434,14 +434,14 @@
 				"eyebrow": "Kernwaarde",
 				"title1": "Meer banen vullen,",
 				"title2": "minder werk",
-				"subtitle": "Een web-ERP gebouwd om je banen te vullen.",
+				"subtitle": "Een clubmanager gebouwd om je banen te vullen.",
 				"items": [
 					{
 						"title": "Verdienen aan daluren",
 						"body": "Maak van lege daluren omzet, zonder vaste personeelskosten."
 					},
 					{
-						"title": "Web-ERP",
+						"title": "Club Manager",
 						"body": "Banen, openingstijden, prijzen, piekuren, lidmaatschappen en medewerkers op één plek. Importeer je bestaande gegevens en exporteer ze wanneer je wilt."
 					},
 					{
@@ -459,7 +459,7 @@
 				"steps": [
 					{
 						"title": "Registreer en richt gratis in",
-						"body": "Maak je clubaccount en stel banen, openingstijden, prijzen en piekuren in het web-ERP in."
+						"body": "Maak je clubaccount en stel banen, openingstijden, prijzen en piekuren in Club Manager in."
 					},
 					{
 						"title": "Regel uitbetalingen en abonneer",
@@ -476,7 +476,7 @@
 				"items": [
 					{
 						"q": "Kost het inrichten iets?",
-						"a": "Nee. Je volledige ERP op het web inrichten is gratis. Je abonneert je pas (vanaf €19,99) als je zichtbaar en boekbaar wilt zijn in de app; er is geen proefperiode. Padel Arena houdt ook een percentage in van de lidmaatschappen die je verkoopt."
+						"a": "Nee. Club Manager op het web inrichten is gratis. Je abonneert je pas (vanaf €19,99) als je zichtbaar en boekbaar wilt zijn in de app; er is geen proefperiode. Padel Arena houdt ook een percentage in van de lidmaatschappen die je verkoopt."
 					},
 					{
 						"q": "Waarom staat mijn club er nog niet in?",
@@ -496,7 +496,7 @@
 					},
 					{
 						"q": "Waar en hoe beheer ik mijn club?",
-						"a": "Overal waar in euro’s wordt betaald. Het ERP draait in je browser en is te installeren op desktop, tablet of telefoon; het zit niet in de apps voor iOS en Android. Nodig medewerkers uit en kies welke modules elk kan bekijken of bewerken."
+						"a": "Overal waar in euro’s wordt betaald. Club Manager draait in je browser en is te installeren op desktop, tablet of telefoon; het zit niet in de apps voor iOS en Android. Nodig medewerkers uit en kies welke modules elk kan bekijken of bewerken."
 					}
 				]
 			},
@@ -508,7 +508,7 @@
 					{
 						"name": "Inrichten",
 						"label": "Gratis",
-						"body": "Voeg banen, openingstijden en boekingsduur toe. Het ERP instellen kost niets."
+						"body": "Voeg banen, openingstijden en boekingsduur toe. Club Manager instellen kost niets."
 					},
 					{
 						"name": "Live gaan",
@@ -628,11 +628,11 @@
 			"price": "€19,99",
 			"note": "Abonneer je pas als je klaar bent om live te gaan",
 			"items": [
-				"Volledig web-ERP, kosteloos ingericht",
+				"Volledige Club Manager, kosteloos ingericht",
 				"Zichtbaar in de app zodra je geabonneerd bent",
 				"Directe uitbetaling voor banen en lidmaatschappen"
 			],
-			"platformNote": "Het club-ERP zit niet in de mobiele apps."
+			"platformNote": "Club Manager zit niet in de mobiele apps."
 		}
 	},
 	"cta": {
@@ -653,15 +653,15 @@
 				"items": [
 					{
 						"q": "Wat is Padel Arena?",
-						"a": "Padel Arena brengt spelers, coaches en clubs samen in één account. Spelers doen mee aan open partijen op hun niveau, boeken lessen en banen bij partnerclubs en delen de kosten. Onafhankelijke coaches geven les bij zoveel clubs als ze willen en worden direct betaald. Clubs beheren banen, prijzen, lidmaatschappen, medewerkers en coaches vanuit een web-ERP."
+						"a": "Padel Arena brengt spelers, coaches en clubs samen in één account. Spelers doen mee aan open partijen op hun niveau, boeken lessen en banen bij partnerclubs en delen de kosten. Onafhankelijke coaches geven les bij zoveel clubs als ze willen en worden direct betaald. Clubs beheren banen, prijzen, lidmaatschappen, medewerkers en coaches vanuit Club Manager op het web."
 					},
 					{
 						"q": "Is Padel Arena gratis?",
-						"a": "Voor spelers wel: een account maken en partijen en coaches zoeken kost niets — je betaalt alleen wat je boekt. Voor baanreserveringen bij clubs betaal je kleine servicekosten, die je altijd ziet voordat je betaalt. Coaches krijgen 30 dagen gratis, daarna €10 per maand (of €45 voor 6 maanden, €75 per jaar, excl. btw). Clubs richten het ERP gratis in en abonneren zich vanaf €19,99 per maand zodra ze live willen gaan."
+						"a": "Voor spelers wel: een account maken en partijen en coaches zoeken kost niets — je betaalt alleen wat je boekt. Voor baanreserveringen bij clubs betaal je kleine servicekosten, die je altijd ziet voordat je betaalt. Coaches krijgen 30 dagen gratis, daarna €10 per maand (of €45 voor 6 maanden, €75 per jaar, excl. btw). Clubs richten Club Manager gratis in en abonneren zich vanaf €19,99 per maand zodra ze live willen gaan."
 					},
 					{
 						"q": "Is er een app voor iPhone en Android?",
-						"a": "Ja. Padel Arena is beschikbaar op iOS en Android en als web-app op [app.padelxarena.com](https://app.padelxarena.com) — overal hetzelfde account. Het club-ERP voor clubeigenaren en medewerkers draait alleen op het web."
+						"a": "Ja. Padel Arena is beschikbaar op iOS en Android en als web-app op [app.padelxarena.com](https://app.padelxarena.com) — overal hetzelfde account. Club Manager voor clubeigenaren en medewerkers draait alleen op het web."
 					},
 					{
 						"q": "Hoe maak ik een account?",
@@ -806,12 +806,12 @@
 				"title": "Voor clubs",
 				"items": [
 					{
-						"q": "Wat kan ik beheren in het club-ERP?",
+						"q": "Wat kan ik beheren in Club Manager?",
 						"a": "Banen en foto's, openingstijden en uitzonderingen, boekingsduur, prijzen en piekuren, annulerings- en reserveringsregels, lidmaatschappen, baanmeldingen, vaste wekelijkse boekingen, materiaal, medewerkers met rechten, coaches en lessen — plus een overzicht van bezetting en omzet."
 					},
 					{
 						"q": "Wat kost het voor een club?",
-						"a": "Het ERP inrichten is gratis. Je club verschijnt in de app voor spelers zodra je uitbetalingen hebt ingesteld en een abonnement hebt geactiveerd, vanaf €19,99 per maand. Op betalingen voor lidmaatschappen geldt 5% platformkosten; bij baanreserveringen betaalt de speler de servicekosten."
+						"a": "Club Manager inrichten is gratis. Je club verschijnt in de app voor spelers zodra je uitbetalingen hebt ingesteld en een abonnement hebt geactiveerd, vanaf €19,99 per maand. Op betalingen voor lidmaatschappen geldt 5% platformkosten; bij baanreserveringen betaalt de speler de servicekosten."
 					},
 					{
 						"q": "Hoe wordt een club betaald?",
@@ -822,8 +822,8 @@
 						"a": "Ja. Importeer spelers en boekingen uit een CSV-bestand, controleer het voorbeeld en bevestig. Je bevestigt dat je toestemming van je spelers hebt voordat je importeert; geïmporteerde spelers kunnen inloggen met een inlogcode."
 					},
 					{
-						"q": "Zit het club-ERP in de mobiele app?",
-						"a": "Nee, het club-ERP draait op het web (als PWA) op elke computer of tablet. Spelers en coaches gebruiken de app voor iOS, Android of het web."
+						"q": "Zit Club Manager in de mobiele app?",
+						"a": "Nee, Club Manager draait op het web (als PWA) op elke computer of tablet. Spelers en coaches gebruiken de app voor iOS, Android of het web."
 					}
 				]
 			},
