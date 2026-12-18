@@ -256,8 +256,8 @@ export const privacyPolicy: LegalDocument = {
 
 export const termsAndConditions: LegalDocument = {
 	title: 'Terms & Conditions',
-	lastUpdated: '29 November 2026',
-	lastUpdatedIso: '2026-11-29',
+	lastUpdated: '18 December 2026',
+	lastUpdatedIso: '2026-12-18',
 	sections: [
 		{
 			title: '1. Introduction & Acceptance',
@@ -350,7 +350,7 @@ export const termsAndConditions: LegalDocument = {
 				h('7.1 Payment processing'),
 				p('All payments on the Platform are processed by our payment provider, Stripe. Card and bank details are entered directly with Stripe; Padel Arena never collects or stores them. By paying, you also agree to the terms Stripe applies to the payment.'),
 				h('7.2 Court bookings'),
-				p("Court payments are made to the Club's own Stripe payout account. On top of the court price, the Player pays a service fee to Padel Arena, which covers payment processing and our platform service and includes Dutch VAT. The service fee is shown in the price breakdown before you pay. Club membership discounts are applied to the court price, and the service fee is calculated on the discounted amount."),
+				p("Court payments are made to the Club's own Stripe payout account. On top of the court price, the Player pays a service fee to Padel Arena, which covers payment processing and our platform service. It is made up of the payment processing cost (1.5% of the total amount plus €0.25) and a platform fee of 1% of the court price, plus 21% Dutch VAT on both. The exact service fee is shown in the price breakdown before you pay. Club membership discounts are applied to the court price, and the service fee is calculated on the discounted amount."),
 				h('7.3 Lessons'),
 				p('For lessons at Clubs, the Player pays the lesson share and the service fee. Stripe collects the payment and transfers the Club\'s and the Coach\'s agreed shares to their own payout accounts. For lessons with a Coach outside a Club, the payment goes to the Coach\'s payout account and Stripe deducts its processing fee from the amount the Coach receives.'),
 				h('7.4 Refunds'),
